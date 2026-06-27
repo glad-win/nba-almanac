@@ -1,0 +1,166 @@
+{
+  "team": "Detroit Pistons",
+  "slug": "detroit-pistons",
+  "season": "2023-24",
+  "record": {
+    "wins": 14,
+    "losses": 68
+  },
+  "conference_rank": 15,
+  "division_rank": 5,
+  "off_rating": 107.2,
+  "def_rating": 116.1,
+  "net_rating": -8.9,
+  "pace": 102.1,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Cade Cunningham",
+      "value": 22.7
+    },
+    "rebounds_leader": {
+      "name": "Jalen Duren",
+      "value": 11.6
+    },
+    "assists_leader": {
+      "name": "Cade Cunningham",
+      "value": 7.5
+    },
+    "steals_leader": {
+      "name": "Chimezie Metu",
+      "value": 1.7
+    },
+    "blocks_leader": {
+      "name": "Ausar Thompson",
+      "value": 0.9
+    }
+  },
+  "roster": [
+    {
+      "name": "Cade Cunningham",
+      "number": "2",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Isaiah Stewart",
+      "number": "28",
+      "position": "F-C",
+      "age": 23
+    },
+    {
+      "name": "Simone Fontecchio",
+      "number": "19",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Chimezie Metu",
+      "number": "4",
+      "position": "F-C",
+      "age": 27
+    },
+    {
+      "name": "Jalen Duren",
+      "number": "0",
+      "position": "C",
+      "age": 20
+    },
+    {
+      "name": "Jaden Ivey",
+      "number": "23",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Ausar Thompson",
+      "number": "9",
+      "position": "G-F",
+      "age": 21
+    },
+    {
+      "name": "Tosan Evbuomwan",
+      "number": "18",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Quentin Grimes",
+      "number": "24",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Marcus Sasser",
+      "number": "25",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Troy Brown Jr.",
+      "number": "7",
+      "position": "G-F",
+      "age": 24
+    },
+    {
+      "name": "Evan Fournier",
+      "number": "31",
+      "position": "G-F",
+      "age": 31
+    },
+    {
+      "name": "James Wiseman",
+      "number": "13",
+      "position": "C",
+      "age": 23
+    },
+    {
+      "name": "Jared Rhoden",
+      "number": "8",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Malachi Flynn",
+      "number": "18",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Stanley Umude",
+      "number": "17",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Taj Gibson",
+      "number": "67",
+      "position": "F",
+      "age": 39
+    },
+    {
+      "name": "Buddy Boeheim",
+      "number": "27",
+      "position": "F",
+      "age": 24
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 5,
+      "overall_pick": 5,
+      "player": "Ausar Thompson",
+      "organization": "Overtime Elite"
+    },
+    {
+      "round": 2,
+      "pick": 1,
+      "overall_pick": 31,
+      "player": "James Nnaji",
+      "organization": "FC Barcelona Basquet (Spain)"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

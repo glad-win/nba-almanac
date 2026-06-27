@@ -1,0 +1,164 @@
+{
+  "team": "Detroit Pistons",
+  "slug": "detroit-pistons",
+  "season": "2025-26",
+  "record": {
+    "wins": 60,
+    "losses": 22
+  },
+  "conference_rank": 1,
+  "division_rank": 1,
+  "off_rating": 114.3,
+  "def_rating": 106.3,
+  "net_rating": 7.9,
+  "pace": 102.4,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Cade Cunningham",
+      "value": 23.9
+    },
+    "rebounds_leader": {
+      "name": "Jalen Duren",
+      "value": 10.5
+    },
+    "assists_leader": {
+      "name": "Cade Cunningham",
+      "value": 9.9
+    },
+    "steals_leader": {
+      "name": "Ausar Thompson",
+      "value": 2.0
+    },
+    "blocks_leader": {
+      "name": "Isaiah Stewart",
+      "value": 1.6
+    }
+  },
+  "roster": [
+    {
+      "name": "Cade Cunningham",
+      "number": "2",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Jalen Duren",
+      "number": "0",
+      "position": "C",
+      "age": 22
+    },
+    {
+      "name": "Tobias Harris",
+      "number": "12",
+      "position": "F",
+      "age": 33
+    },
+    {
+      "name": "Duncan Robinson",
+      "number": "55",
+      "position": "F",
+      "age": 32
+    },
+    {
+      "name": "Ausar Thompson",
+      "number": "9",
+      "position": "G-F",
+      "age": 23
+    },
+    {
+      "name": "Isaiah Stewart",
+      "number": "28",
+      "position": "F-C",
+      "age": 25
+    },
+    {
+      "name": "Kevin Huerter",
+      "number": "27",
+      "position": "G-F",
+      "age": 27
+    },
+    {
+      "name": "Daniss Jenkins",
+      "number": "24",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Ronald Holland II",
+      "number": "5",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "Caris LeVert",
+      "number": "8",
+      "position": "G",
+      "age": 31
+    },
+    {
+      "name": "Javonte Green",
+      "number": "31",
+      "position": "G",
+      "age": 32
+    },
+    {
+      "name": "Paul Reed",
+      "number": "7",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Marcus Sasser",
+      "number": "25",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Wendell Moore Jr.",
+      "number": "14",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Tolu Smith",
+      "number": "35",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Chaz Lanier",
+      "number": "20",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Isaac Jones",
+      "number": "3",
+      "position": "F",
+      "age": 25
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 2,
+      "pick": 7,
+      "overall_pick": 37,
+      "player": "Chaz Lanier",
+      "organization": "Tennessee"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Semifinals exit",
+    "series": [
+      {
+        "opponent": "CLE",
+        "result": "L 3-4"
+      },
+      {
+        "opponent": "ORL",
+        "result": "W 4-3"
+      }
+    ]
+  }
+}

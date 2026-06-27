@@ -1,0 +1,192 @@
+{
+  "team": "Indiana Pacers",
+  "slug": "indiana-pacers",
+  "season": "2024-25",
+  "record": {
+    "wins": 50,
+    "losses": 32
+  },
+  "conference_rank": 4,
+  "division_rank": 2,
+  "off_rating": 114.1,
+  "def_rating": 111.9,
+  "net_rating": 2.2,
+  "pace": 101.9,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Pascal Siakam",
+      "value": 20.2
+    },
+    "rebounds_leader": {
+      "name": "Pascal Siakam",
+      "value": 6.9
+    },
+    "assists_leader": {
+      "name": "Tyrese Haliburton",
+      "value": 9.2
+    },
+    "steals_leader": {
+      "name": "Tyrese Haliburton",
+      "value": 1.4
+    },
+    "blocks_leader": {
+      "name": "Myles Turner",
+      "value": 2.0
+    }
+  },
+  "roster": [
+    {
+      "name": "Tyrese Haliburton",
+      "number": "0",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Pascal Siakam",
+      "number": "43",
+      "position": "F",
+      "age": 31
+    },
+    {
+      "name": "Myles Turner",
+      "number": "33",
+      "position": "C-F",
+      "age": 29
+    },
+    {
+      "name": "Bennedict Mathurin",
+      "number": "00",
+      "position": "G-F",
+      "age": 23
+    },
+    {
+      "name": "Andrew Nembhard",
+      "number": "2",
+      "position": "G-F",
+      "age": 25
+    },
+    {
+      "name": "Aaron Nesmith",
+      "number": "23",
+      "position": "G-F",
+      "age": 25
+    },
+    {
+      "name": "Obi Toppin",
+      "number": "1",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Ben Sheppard",
+      "number": "26",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "T.J. McConnell",
+      "number": "9",
+      "position": "G",
+      "age": 33
+    },
+    {
+      "name": "Isaiah Jackson",
+      "number": "22",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Jarace Walker",
+      "number": "5",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Thomas Bryant",
+      "number": "3",
+      "position": "C-F",
+      "age": 27
+    },
+    {
+      "name": "Quenton Jackson",
+      "number": "29",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Enrique Freeman",
+      "number": "8",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Tony Bradley",
+      "number": "13",
+      "position": "C-F",
+      "age": 27
+    },
+    {
+      "name": "Johnny Furphy",
+      "number": "12",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "RayJ Dennis",
+      "number": "10",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "James Johnson",
+      "number": "16",
+      "position": "F",
+      "age": 38
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 2,
+      "pick": 6,
+      "overall_pick": 36,
+      "player": "Juan Nunez",
+      "organization": "Ratiopharm Ulm (Germany)"
+    },
+    {
+      "round": 2,
+      "pick": 19,
+      "overall_pick": 49,
+      "player": "Tristen Newton",
+      "organization": "Connecticut"
+    },
+    {
+      "round": 2,
+      "pick": 20,
+      "overall_pick": 50,
+      "player": "Enrique Freeman",
+      "organization": "Akron"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Finals exit",
+    "series": [
+      {
+        "opponent": "OKC",
+        "result": "L 3-4"
+      },
+      {
+        "opponent": "NYK",
+        "result": "W 4-2"
+      },
+      {
+        "opponent": "CLE",
+        "result": "W 4-1"
+      },
+      {
+        "opponent": "MIL",
+        "result": "W 4-1"
+      }
+    ]
+  }
+}

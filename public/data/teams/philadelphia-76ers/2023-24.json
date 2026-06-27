@@ -1,0 +1,146 @@
+{
+  "team": "Philadelphia 76ers",
+  "slug": "philadelphia-76ers",
+  "season": "2023-24",
+  "record": {
+    "wins": 47,
+    "losses": 35
+  },
+  "conference_rank": 7,
+  "division_rank": 3,
+  "off_rating": 113.8,
+  "def_rating": 110.7,
+  "net_rating": 3.0,
+  "pace": 100.2,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Joel Embiid",
+      "value": 34.7
+    },
+    "rebounds_leader": {
+      "name": "Joel Embiid",
+      "value": 11.0
+    },
+    "assists_leader": {
+      "name": "Tyrese Maxey",
+      "value": 6.2
+    },
+    "steals_leader": {
+      "name": "De'Anthony Melton",
+      "value": 1.6
+    },
+    "blocks_leader": {
+      "name": "Joel Embiid",
+      "value": 1.7
+    }
+  },
+  "roster": [
+    {
+      "name": "Tyrese Maxey",
+      "number": "0",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Tobias Harris",
+      "number": "12",
+      "position": "F",
+      "age": 31
+    },
+    {
+      "name": "Joel Embiid",
+      "number": "21",
+      "position": "C-F",
+      "age": 30
+    },
+    {
+      "name": "Kelly Oubre Jr.",
+      "number": "9",
+      "position": "F-G",
+      "age": 28
+    },
+    {
+      "name": "Kyle Lowry",
+      "number": "7",
+      "position": "G",
+      "age": 38
+    },
+    {
+      "name": "De'Anthony Melton",
+      "number": "8",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Nicolas Batum",
+      "number": "40",
+      "position": "G-F",
+      "age": 35
+    },
+    {
+      "name": "Buddy Hield",
+      "number": "17",
+      "position": "G",
+      "age": 31
+    },
+    {
+      "name": "Cameron Payne",
+      "number": "22",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Paul Reed",
+      "number": "44",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Robert Covington",
+      "number": "33",
+      "position": "F",
+      "age": 33
+    },
+    {
+      "name": "Mo Bamba",
+      "number": "5",
+      "position": "C",
+      "age": 26
+    },
+    {
+      "name": "KJ Martin",
+      "number": "1",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Jeff Dowtin Jr.",
+      "number": "11",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Ricky Council IV",
+      "number": "16",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Terquavion Smith",
+      "number": "23",
+      "position": "G",
+      "age": 21
+    }
+  ],
+  "draft_picks": [],
+  "playoff_result": {
+    "reached": true,
+    "result": "First Round exit",
+    "series": [
+      {
+        "opponent": "NYK",
+        "result": "L 2-4"
+      }
+    ]
+  }
+}

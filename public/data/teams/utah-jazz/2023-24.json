@@ -1,0 +1,173 @@
+{
+  "team": "Utah Jazz",
+  "slug": "utah-jazz",
+  "season": "2023-24",
+  "record": {
+    "wins": 31,
+    "losses": 51
+  },
+  "conference_rank": 12,
+  "division_rank": 4,
+  "off_rating": 112.0,
+  "def_rating": 116.7,
+  "net_rating": -4.7,
+  "pace": 102.6,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Lauri Markkanen",
+      "value": 23.2
+    },
+    "rebounds_leader": {
+      "name": "John Collins",
+      "value": 8.5
+    },
+    "assists_leader": {
+      "name": "Jordan Clarkson",
+      "value": 5.0
+    },
+    "steals_leader": {
+      "name": "Darius Bazley",
+      "value": 1.0
+    },
+    "blocks_leader": {
+      "name": "Walker Kessler",
+      "value": 2.4
+    }
+  },
+  "roster": [
+    {
+      "name": "Lauri Markkanen",
+      "number": "23",
+      "position": "F-C",
+      "age": 27
+    },
+    {
+      "name": "Jordan Clarkson",
+      "number": "00",
+      "position": "G",
+      "age": 32
+    },
+    {
+      "name": "John Collins",
+      "number": "20",
+      "position": "F-C",
+      "age": 26
+    },
+    {
+      "name": "Keyonte George",
+      "number": "3",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Collin Sexton",
+      "number": "2",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Darius Bazley",
+      "number": "26",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Walker Kessler",
+      "number": "24",
+      "position": "C",
+      "age": 22
+    },
+    {
+      "name": "Kenneth Lofton Jr.",
+      "number": "35",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Taylor Hendricks",
+      "number": "0",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "Talen Horton-Tucker",
+      "number": "5",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Kris Dunn",
+      "number": "11",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "Johnny Juzang",
+      "number": "33",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Brice Sensabaugh",
+      "number": "8",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "Micah Potter",
+      "number": "25",
+      "position": "C",
+      "age": 26
+    },
+    {
+      "name": "Omer Yurtseven",
+      "number": "77",
+      "position": "C",
+      "age": 26
+    },
+    {
+      "name": "Jason Preston",
+      "number": "10",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Kira Lewis Jr.",
+      "number": "13",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Luka Samanic",
+      "number": "19",
+      "position": "F",
+      "age": 24
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 9,
+      "overall_pick": 9,
+      "player": "Taylor Hendricks",
+      "organization": "Central Florida"
+    },
+    {
+      "round": 1,
+      "pick": 16,
+      "overall_pick": 16,
+      "player": "Keyonte George",
+      "organization": "Baylor"
+    },
+    {
+      "round": 1,
+      "pick": 28,
+      "overall_pick": 28,
+      "player": "Brice Sensabaugh",
+      "organization": "Ohio State"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

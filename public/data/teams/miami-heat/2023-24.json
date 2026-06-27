@@ -1,0 +1,166 @@
+{
+  "team": "Miami Heat",
+  "slug": "miami-heat",
+  "season": "2023-24",
+  "record": {
+    "wins": 46,
+    "losses": 36
+  },
+  "conference_rank": 8,
+  "division_rank": 2,
+  "off_rating": 111.7,
+  "def_rating": 109.9,
+  "net_rating": 1.8,
+  "pace": 98.3,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Jimmy Butler III",
+      "value": 20.8
+    },
+    "rebounds_leader": {
+      "name": "Bam Adebayo",
+      "value": 10.4
+    },
+    "assists_leader": {
+      "name": "Jimmy Butler III",
+      "value": 5.0
+    },
+    "steals_leader": {
+      "name": "Delon Wright",
+      "value": 1.4
+    },
+    "blocks_leader": {
+      "name": "Bam Adebayo",
+      "value": 0.9
+    }
+  },
+  "roster": [
+    {
+      "name": "Bam Adebayo",
+      "number": "13",
+      "position": "C-F",
+      "age": 26
+    },
+    {
+      "name": "Jimmy Butler III",
+      "number": "22",
+      "position": "F",
+      "age": 34
+    },
+    {
+      "name": "Tyler Herro",
+      "number": "14",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Terry Rozier",
+      "number": "2",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "Jaime Jaquez Jr.",
+      "number": "11",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Duncan Robinson",
+      "number": "55",
+      "position": "F",
+      "age": 30
+    },
+    {
+      "name": "Caleb Martin",
+      "number": "16",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Josh Richardson",
+      "number": "0",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "Haywood Highsmith",
+      "number": "24",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Delon Wright",
+      "number": "4",
+      "position": "G",
+      "age": 32
+    },
+    {
+      "name": "Nikola Jovi\u0107",
+      "number": "5",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Kevin Love",
+      "number": "42",
+      "position": "F-C",
+      "age": 35
+    },
+    {
+      "name": "Patty Mills",
+      "number": "8",
+      "position": "G",
+      "age": 35
+    },
+    {
+      "name": "Thomas Bryant",
+      "number": "31",
+      "position": "C-F",
+      "age": 26
+    },
+    {
+      "name": "Jamal Cain",
+      "number": "8",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Orlando Robinson",
+      "number": "25",
+      "position": "C",
+      "age": 23
+    },
+    {
+      "name": "Cole Swider",
+      "number": "21",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Alondes Williams",
+      "number": "15",
+      "position": "G",
+      "age": 25
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 18,
+      "overall_pick": 18,
+      "player": "Jaime Jaquez Jr.",
+      "organization": "California-Los Angeles"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "First Round exit",
+    "series": [
+      {
+        "opponent": "BOS",
+        "result": "L 1-4"
+      }
+    ]
+  }
+}

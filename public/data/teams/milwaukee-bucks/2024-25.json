@@ -1,0 +1,173 @@
+{
+  "team": "Milwaukee Bucks",
+  "slug": "milwaukee-bucks",
+  "season": "2024-25",
+  "record": {
+    "wins": 48,
+    "losses": 34
+  },
+  "conference_rank": 5,
+  "division_rank": 3,
+  "off_rating": 113.6,
+  "def_rating": 111.2,
+  "net_rating": 2.4,
+  "pace": 101.3,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Giannis Antetokounmpo",
+      "value": 30.4
+    },
+    "rebounds_leader": {
+      "name": "Giannis Antetokounmpo",
+      "value": 11.9
+    },
+    "assists_leader": {
+      "name": "Damian Lillard",
+      "value": 7.1
+    },
+    "steals_leader": {
+      "name": "Kevin Porter Jr.",
+      "value": 1.3
+    },
+    "blocks_leader": {
+      "name": "Brook Lopez",
+      "value": 1.9
+    }
+  },
+  "roster": [
+    {
+      "name": "Damian Lillard",
+      "number": "0",
+      "position": "G",
+      "age": 34
+    },
+    {
+      "name": "Giannis Antetokounmpo",
+      "number": "34",
+      "position": "F",
+      "age": 30
+    },
+    {
+      "name": "Brook Lopez",
+      "number": "11",
+      "position": "C",
+      "age": 37
+    },
+    {
+      "name": "Kyle Kuzma",
+      "number": "18",
+      "position": "F",
+      "age": 29
+    },
+    {
+      "name": "Taurean Prince",
+      "number": "12",
+      "position": "F",
+      "age": 31
+    },
+    {
+      "name": "Gary Trent Jr.",
+      "number": "5",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Bobby Portis",
+      "number": "9",
+      "position": "F",
+      "age": 30
+    },
+    {
+      "name": "AJ Green",
+      "number": "20",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Kevin Porter Jr.",
+      "number": "3",
+      "position": "G-F",
+      "age": 25
+    },
+    {
+      "name": "Jericho Sims",
+      "number": "00",
+      "position": "C",
+      "age": 26
+    },
+    {
+      "name": "Pat Connaughton",
+      "number": "24",
+      "position": "G",
+      "age": 32
+    },
+    {
+      "name": "Ryan Rollins",
+      "number": "13",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Andre Jackson Jr.",
+      "number": "44",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Jamaree Bouyea",
+      "number": "15",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Pete Nance",
+      "number": "35",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Tyler Smith",
+      "number": "21",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "Chris Livingston",
+      "number": "7",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Stanley Umude",
+      "number": "17",
+      "position": "G",
+      "age": 26
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 23,
+      "overall_pick": 23,
+      "player": "AJ Johnson",
+      "organization": "Illawarra (Australia)"
+    },
+    {
+      "round": 2,
+      "pick": 3,
+      "overall_pick": 33,
+      "player": "Tyler Smith",
+      "organization": "Ignite (G League)"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "First Round exit",
+    "series": [
+      {
+        "opponent": "IND",
+        "result": "L 1-4"
+      }
+    ]
+  }
+}

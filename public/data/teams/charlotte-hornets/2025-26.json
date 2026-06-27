@@ -1,0 +1,173 @@
+{
+  "team": "Charlotte Hornets",
+  "slug": "charlotte-hornets",
+  "season": "2025-26",
+  "record": {
+    "wins": 44,
+    "losses": 38
+  },
+  "conference_rank": 9,
+  "division_rank": 3,
+  "off_rating": 114.7,
+  "def_rating": 110.0,
+  "net_rating": 4.8,
+  "pace": 100.7,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Brandon Miller",
+      "value": 20.2
+    },
+    "rebounds_leader": {
+      "name": "Moussa Diabat\u00e9",
+      "value": 8.7
+    },
+    "assists_leader": {
+      "name": "LaMelo Ball",
+      "value": 7.1
+    },
+    "steals_leader": {
+      "name": "LaMelo Ball",
+      "value": 1.2
+    },
+    "blocks_leader": {
+      "name": "Ryan Kalkbrenner",
+      "value": 1.5
+    }
+  },
+  "roster": [
+    {
+      "name": "Kon Knueppel",
+      "number": "7",
+      "position": "G-F",
+      "age": 20
+    },
+    {
+      "name": "Miles Bridges",
+      "number": "0",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Brandon Miller",
+      "number": "24",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "LaMelo Ball",
+      "number": "1",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Moussa Diabat\u00e9",
+      "number": "14",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Sion James",
+      "number": "4",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Ryan Kalkbrenner",
+      "number": "11",
+      "position": "C",
+      "age": 24
+    },
+    {
+      "name": "Grant Williams",
+      "number": "2",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Coby White",
+      "number": "3",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Josh Green",
+      "number": "10",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "PJ Hall",
+      "number": "16",
+      "position": "C",
+      "age": 24
+    },
+    {
+      "name": "Tidjane Sala\u00fcn",
+      "number": "31",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "Tre Mann",
+      "number": "23",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Liam McNeeley",
+      "number": "33",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "Pat Connaughton",
+      "number": "21",
+      "position": "G",
+      "age": 33
+    },
+    {
+      "name": "Antonio Reeves",
+      "number": "12",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Xavier Tillman",
+      "number": "26",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Tosan Evbuomwan",
+      "number": "20",
+      "position": "F",
+      "age": 25
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 4,
+      "overall_pick": 4,
+      "player": "Kon Knueppel",
+      "organization": "Duke"
+    },
+    {
+      "round": 2,
+      "pick": 3,
+      "overall_pick": 33,
+      "player": "Sion James",
+      "organization": "Duke"
+    },
+    {
+      "round": 2,
+      "pick": 4,
+      "overall_pick": 34,
+      "player": "Ryan Kalkbrenner",
+      "organization": "Creighton"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "team": "Minnesota Timberwolves",
+  "slug": "minnesota-timberwolves",
+  "season": "2025-26",
+  "record": {
+    "wins": 49,
+    "losses": 33
+  },
+  "conference_rank": 6,
+  "division_rank": 3,
+  "off_rating": 114.1,
+  "def_rating": 110.9,
+  "net_rating": 3.2,
+  "pace": 102.9,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Anthony Edwards",
+      "value": 28.8
+    },
+    "rebounds_leader": {
+      "name": "Rudy Gobert",
+      "value": 11.5
+    },
+    "assists_leader": {
+      "name": "Julius Randle",
+      "value": 5.0
+    },
+    "steals_leader": {
+      "name": "Anthony Edwards",
+      "value": 1.4
+    },
+    "blocks_leader": {
+      "name": "Rudy Gobert",
+      "value": 1.6
+    }
+  },
+  "roster": [
+    {
+      "name": "Anthony Edwards",
+      "number": "5",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Julius Randle",
+      "number": "30",
+      "position": "F-C",
+      "age": 31
+    },
+    {
+      "name": "Jaden McDaniels",
+      "number": "3",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Rudy Gobert",
+      "number": "27",
+      "position": "C",
+      "age": 33
+    },
+    {
+      "name": "Donte DiVincenzo",
+      "number": "0",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Ayo Dosunmu",
+      "number": "13",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Naz Reid",
+      "number": "11",
+      "position": "C-F",
+      "age": 26
+    },
+    {
+      "name": "Kyle Anderson",
+      "number": "12",
+      "position": "F-G",
+      "age": 32
+    },
+    {
+      "name": "Mike Conley",
+      "number": "10",
+      "position": "G",
+      "age": 38
+    },
+    {
+      "name": "Bones Hyland",
+      "number": "8",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Jaylen Clark",
+      "number": "22",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Terrence Shannon Jr.",
+      "number": "1",
+      "position": "G-F",
+      "age": 25
+    },
+    {
+      "name": "Enrique Freeman",
+      "number": "25",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Zyon Pullin",
+      "number": "15",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Joan Beringer",
+      "number": "19",
+      "position": "F",
+      "age": 19
+    },
+    {
+      "name": "Rocco Zikarsky",
+      "number": "44",
+      "position": "C",
+      "age": 19
+    },
+    {
+      "name": "Julian Phillips",
+      "number": "4",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Joe Ingles",
+      "number": "7",
+      "position": "F-G",
+      "age": 38
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 17,
+      "overall_pick": 17,
+      "player": "Joan Beringer",
+      "organization": "Cedevita Olimpija (Slovenia)"
+    },
+    {
+      "round": 2,
+      "pick": 1,
+      "overall_pick": 31,
+      "player": "Rasheer Fleming",
+      "organization": "Saint Joseph's"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Semifinals exit",
+    "series": [
+      {
+        "opponent": "SAS",
+        "result": "L 2-4"
+      },
+      {
+        "opponent": "DEN",
+        "result": "W 4-2"
+      }
+    ]
+  }
+}

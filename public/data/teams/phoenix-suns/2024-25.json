@@ -1,0 +1,166 @@
+{
+  "team": "Phoenix Suns",
+  "slug": "phoenix-suns",
+  "season": "2024-25",
+  "record": {
+    "wins": 36,
+    "losses": 46
+  },
+  "conference_rank": 11,
+  "division_rank": 5,
+  "off_rating": 113.7,
+  "def_rating": 116.7,
+  "net_rating": -3.0,
+  "pace": 99.2,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Kevin Durant",
+      "value": 26.6
+    },
+    "rebounds_leader": {
+      "name": "Jusuf Nurki\u0107",
+      "value": 9.2
+    },
+    "assists_leader": {
+      "name": "Devin Booker",
+      "value": 7.1
+    },
+    "steals_leader": {
+      "name": "Bradley Beal",
+      "value": 1.1
+    },
+    "blocks_leader": {
+      "name": "Kevin Durant",
+      "value": 1.2
+    }
+  },
+  "roster": [
+    {
+      "name": "Devin Booker",
+      "number": "1",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Kevin Durant",
+      "number": "35",
+      "position": "F",
+      "age": 36
+    },
+    {
+      "name": "Bradley Beal",
+      "number": "3",
+      "position": "G",
+      "age": 32
+    },
+    {
+      "name": "Tyus Jones",
+      "number": "21",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Royce O'Neale",
+      "number": "00",
+      "position": "F",
+      "age": 32
+    },
+    {
+      "name": "Grayson Allen",
+      "number": "8",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Nick Richards",
+      "number": "2",
+      "position": "C",
+      "age": 27
+    },
+    {
+      "name": "Ryan Dunn",
+      "number": "0",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Mason Plumlee",
+      "number": "22",
+      "position": "F-C",
+      "age": 35
+    },
+    {
+      "name": "Oso Ighodaro",
+      "number": "4",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Cody Martin",
+      "number": "17",
+      "position": "F",
+      "age": 29
+    },
+    {
+      "name": "Collin Gillespie",
+      "number": "12",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Mont\u00e9 Morris",
+      "number": "23",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "Bol Bol",
+      "number": "11",
+      "position": "C-F",
+      "age": 25
+    },
+    {
+      "name": "TyTy Washington Jr.",
+      "number": "14",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Damion Lee",
+      "number": "10",
+      "position": "G-F",
+      "age": 32
+    },
+    {
+      "name": "Vasilije Micic",
+      "number": "18",
+      "position": "G",
+      "age": 31
+    },
+    {
+      "name": "Jalen Bridges",
+      "number": "15",
+      "position": "F",
+      "age": 24
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 22,
+      "overall_pick": 22,
+      "player": "DaRon Holmes II",
+      "organization": "Dayton"
+    },
+    {
+      "round": 2,
+      "pick": 26,
+      "overall_pick": 56,
+      "player": "Kevin McCullar Jr.",
+      "organization": "Kansas"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

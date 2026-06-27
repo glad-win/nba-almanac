@@ -1,0 +1,160 @@
+{
+  "team": "Toronto Raptors",
+  "slug": "toronto-raptors",
+  "season": "2024-25",
+  "record": {
+    "wins": 30,
+    "losses": 52
+  },
+  "conference_rank": 11,
+  "division_rank": 3,
+  "off_rating": 107.6,
+  "def_rating": 111.8,
+  "net_rating": -4.2,
+  "pace": 102.3,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "RJ Barrett",
+      "value": 21.1
+    },
+    "rebounds_leader": {
+      "name": "Jakob Poeltl",
+      "value": 9.6
+    },
+    "assists_leader": {
+      "name": "Immanuel Quickley",
+      "value": 5.8
+    },
+    "steals_leader": {
+      "name": "Scottie Barnes",
+      "value": 1.4
+    },
+    "blocks_leader": {
+      "name": "Jakob Poeltl",
+      "value": 1.2
+    }
+  },
+  "roster": [
+    {
+      "name": "Scottie Barnes",
+      "number": "4",
+      "position": "F-G",
+      "age": 23
+    },
+    {
+      "name": "RJ Barrett",
+      "number": "9",
+      "position": "F-G",
+      "age": 25
+    },
+    {
+      "name": "Jakob Poeltl",
+      "number": "19",
+      "position": "C",
+      "age": 29
+    },
+    {
+      "name": "Gradey Dick",
+      "number": "1",
+      "position": "G-F",
+      "age": 21
+    },
+    {
+      "name": "Immanuel Quickley",
+      "number": "5",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Ochai Agbaji",
+      "number": "30",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Colin Castleton",
+      "number": "11",
+      "position": "C",
+      "age": 25
+    },
+    {
+      "name": "Jared Rhoden",
+      "number": "8",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Ja'Kobe Walter",
+      "number": "14",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Jonathan Mogbo",
+      "number": "2",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Jamal Shead",
+      "number": "23",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "A.J. Lawson",
+      "number": "0",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Jamison Battle",
+      "number": "77",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Chris Boucher",
+      "number": "25",
+      "position": "F",
+      "age": 32
+    },
+    {
+      "name": "Garrett Temple",
+      "number": "17",
+      "position": "G-F",
+      "age": 39
+    },
+    {
+      "name": "Ulrich Chomche",
+      "number": "22",
+      "position": "C",
+      "age": 19
+    },
+    {
+      "name": "Brandon Ingram",
+      "number": "3",
+      "position": "F",
+      "age": 27
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 19,
+      "overall_pick": 19,
+      "player": "Ja'Kobe Walter",
+      "organization": "Baylor"
+    },
+    {
+      "round": 2,
+      "pick": 1,
+      "overall_pick": 31,
+      "player": "Jonathan Mogbo",
+      "organization": "San Francisco"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "team": "Washington Wizards",
+  "slug": "washington-wizards",
+  "season": "2023-24",
+  "record": {
+    "wins": 15,
+    "losses": 67
+  },
+  "conference_rank": 14,
+  "division_rank": 5,
+  "off_rating": 108.3,
+  "def_rating": 117.1,
+  "net_rating": -8.8,
+  "pace": 104.8,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Kyle Kuzma",
+      "value": 22.2
+    },
+    "rebounds_leader": {
+      "name": "Marvin Bagley III",
+      "value": 8.1
+    },
+    "assists_leader": {
+      "name": "Tyus Jones",
+      "value": 7.3
+    },
+    "steals_leader": {
+      "name": "Delon Wright",
+      "value": 1.1
+    },
+    "blocks_leader": {
+      "name": "Daniel Gafford",
+      "value": 2.2
+    }
+  },
+  "roster": [
+    {
+      "name": "Kyle Kuzma",
+      "number": "33",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Deni Avdija",
+      "number": "8",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Jordan Poole",
+      "number": "13",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Tyus Jones",
+      "number": "5",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Bilal Coulibaly",
+      "number": "0",
+      "position": "G",
+      "age": 19
+    },
+    {
+      "name": "Corey Kispert",
+      "number": "24",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Marvin Bagley III",
+      "number": "35",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Richaun Holmes",
+      "number": "22",
+      "position": "F",
+      "age": 30
+    },
+    {
+      "name": "Landry Shamet",
+      "number": "20",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Justin Champagnie",
+      "number": "99",
+      "position": "G-F",
+      "age": 23
+    },
+    {
+      "name": "Tristan Vukcevic",
+      "number": "00",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Jared Butler",
+      "number": "4",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Patrick Baldwin Jr.",
+      "number": "7",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Johnny Davis",
+      "number": "1",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Anthony Gill",
+      "number": "16",
+      "position": "F",
+      "age": 31
+    },
+    {
+      "name": "Eugene Omoruyi",
+      "number": "97",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Jules Bernard",
+      "number": "14",
+      "position": "G",
+      "age": 24
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 8,
+      "overall_pick": 8,
+      "player": "Jarace Walker",
+      "organization": "Houston"
+    },
+    {
+      "round": 2,
+      "pick": 12,
+      "overall_pick": 42,
+      "player": "Tristan Vukcevic",
+      "organization": "Real Madrid Baloncesto (Spain)"
+    },
+    {
+      "round": 2,
+      "pick": 27,
+      "overall_pick": 57,
+      "player": "Trayce Jackson-Davis",
+      "organization": "Indiana"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

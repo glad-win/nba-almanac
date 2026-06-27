@@ -1,0 +1,153 @@
+{
+  "team": "Dallas Mavericks",
+  "slug": "dallas-mavericks",
+  "season": "2024-25",
+  "record": {
+    "wins": 39,
+    "losses": 43
+  },
+  "conference_rank": 10,
+  "division_rank": 3,
+  "off_rating": 112.1,
+  "def_rating": 113.3,
+  "net_rating": -1.2,
+  "pace": 101.6,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Luka Don\u010di\u0107",
+      "value": 28.1
+    },
+    "rebounds_leader": {
+      "name": "Anthony Davis",
+      "value": 10.1
+    },
+    "assists_leader": {
+      "name": "Luka Don\u010di\u0107",
+      "value": 7.8
+    },
+    "steals_leader": {
+      "name": "Luka Don\u010di\u0107",
+      "value": 2.0
+    },
+    "blocks_leader": {
+      "name": "Anthony Davis",
+      "value": 2.2
+    }
+  },
+  "roster": [
+    {
+      "name": "Kyrie Irving",
+      "number": "11",
+      "position": "G",
+      "age": 33
+    },
+    {
+      "name": "P.J. Washington",
+      "number": "25",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Max Christie",
+      "number": "00",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Anthony Davis",
+      "number": "3",
+      "position": "F-C",
+      "age": 32
+    },
+    {
+      "name": "Naji Marshall",
+      "number": "13",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Klay Thompson",
+      "number": "31",
+      "position": "G",
+      "age": 35
+    },
+    {
+      "name": "Spencer Dinwiddie",
+      "number": "26",
+      "position": "G",
+      "age": 32
+    },
+    {
+      "name": "Dereck Lively II",
+      "number": "2",
+      "position": "C",
+      "age": 21
+    },
+    {
+      "name": "Kai Jones",
+      "number": "23",
+      "position": "C-F",
+      "age": 24
+    },
+    {
+      "name": "Daniel Gafford",
+      "number": "21",
+      "position": "F-C",
+      "age": 26
+    },
+    {
+      "name": "Caleb Martin",
+      "number": "16",
+      "position": "F",
+      "age": 29
+    },
+    {
+      "name": "Dant\u00e9 Exum",
+      "number": "0",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Jaden Hardy",
+      "number": "1",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Kessler Edwards",
+      "number": "20",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Brandon Williams",
+      "number": "10",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Olivier-Maxence Prosper",
+      "number": "8",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Dwight Powell",
+      "number": "7",
+      "position": "F-C",
+      "age": 33
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 2,
+      "pick": 28,
+      "overall_pick": 58,
+      "player": "Ariel Hukporti",
+      "organization": "MHP Riesen (Germany)"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

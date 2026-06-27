@@ -1,0 +1,171 @@
+{
+  "team": "Boston Celtics",
+  "slug": "boston-celtics",
+  "season": "2024-25",
+  "record": {
+    "wins": 61,
+    "losses": 21
+  },
+  "conference_rank": 2,
+  "division_rank": 1,
+  "off_rating": 117.5,
+  "def_rating": 108.3,
+  "net_rating": 9.2,
+  "pace": 98.2,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Jayson Tatum",
+      "value": 26.8
+    },
+    "rebounds_leader": {
+      "name": "Jayson Tatum",
+      "value": 8.7
+    },
+    "assists_leader": {
+      "name": "Jayson Tatum",
+      "value": 6.0
+    },
+    "steals_leader": {
+      "name": "Jaylen Brown",
+      "value": 1.2
+    },
+    "blocks_leader": {
+      "name": "Kristaps Porzi\u0146\u0123is",
+      "value": 1.5
+    }
+  },
+  "roster": [
+    {
+      "name": "Jayson Tatum",
+      "number": "0",
+      "position": "F-G",
+      "age": 27
+    },
+    {
+      "name": "Jaylen Brown",
+      "number": "7",
+      "position": "G-F",
+      "age": 28
+    },
+    {
+      "name": "Derrick White",
+      "number": "9",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "Jrue Holiday",
+      "number": "4",
+      "position": "G",
+      "age": 35
+    },
+    {
+      "name": "Kristaps Porzi\u0146\u0123is",
+      "number": "8",
+      "position": "F-C",
+      "age": 29
+    },
+    {
+      "name": "Payton Pritchard",
+      "number": "11",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Al Horford",
+      "number": "42",
+      "position": "C-F",
+      "age": 39
+    },
+    {
+      "name": "Sam Hauser",
+      "number": "30",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Luke Kornet",
+      "number": "40",
+      "position": "C-F",
+      "age": 29
+    },
+    {
+      "name": "Neemias Queta",
+      "number": "88",
+      "position": "C",
+      "age": 25
+    },
+    {
+      "name": "Baylor Scheierman",
+      "number": "55",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Torrey Craig",
+      "number": "12",
+      "position": "F",
+      "age": 34
+    },
+    {
+      "name": "Miles Norris",
+      "number": "0",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Jordan Walsh",
+      "number": "27",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Drew Peterson",
+      "number": "13",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Xavier Tillman",
+      "number": "26",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "JD Davison",
+      "number": "20",
+      "position": "G",
+      "age": 22
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 30,
+      "overall_pick": 30,
+      "player": "Baylor Scheierman",
+      "organization": "Creighton"
+    },
+    {
+      "round": 2,
+      "pick": 24,
+      "overall_pick": 54,
+      "player": "Anton Watson",
+      "organization": "Gonzaga"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Semifinals exit",
+    "series": [
+      {
+        "opponent": "NYK",
+        "result": "L 2-4"
+      },
+      {
+        "opponent": "ORL",
+        "result": "W 4-1"
+      }
+    ]
+  }
+}

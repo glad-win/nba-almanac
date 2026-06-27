@@ -1,0 +1,159 @@
+{
+  "team": "Indiana Pacers",
+  "slug": "indiana-pacers",
+  "season": "2025-26",
+  "record": {
+    "wins": 19,
+    "losses": 63
+  },
+  "conference_rank": 14,
+  "division_rank": 5,
+  "off_rating": 108.5,
+  "def_rating": 116.2,
+  "net_rating": -7.7,
+  "pace": 103.2,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Pascal Siakam",
+      "value": 24.0
+    },
+    "rebounds_leader": {
+      "name": "Ivica Zubac",
+      "value": 7.2
+    },
+    "assists_leader": {
+      "name": "Andrew Nembhard",
+      "value": 7.7
+    },
+    "steals_leader": {
+      "name": "Mac McClung",
+      "value": 1.7
+    },
+    "blocks_leader": {
+      "name": "Jay Huff",
+      "value": 1.9
+    }
+  },
+  "roster": [
+    {
+      "name": "Pascal Siakam",
+      "number": "43",
+      "position": "F",
+      "age": 32
+    },
+    {
+      "name": "Andrew Nembhard",
+      "number": "2",
+      "position": "G-F",
+      "age": 26
+    },
+    {
+      "name": "Aaron Nesmith",
+      "number": "23",
+      "position": "G-F",
+      "age": 26
+    },
+    {
+      "name": "Jarace Walker",
+      "number": "5",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Kobe Brown",
+      "number": "24",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Jalen Slawson",
+      "number": "18",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Ivica Zubac",
+      "number": "40",
+      "position": "C",
+      "age": 29
+    },
+    {
+      "name": "Ben Sheppard",
+      "number": "26",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Jay Huff",
+      "number": "32",
+      "position": "C",
+      "age": 28
+    },
+    {
+      "name": "Ethan Thompson",
+      "number": "55",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Micah Potter",
+      "number": "11",
+      "position": "C",
+      "age": 28
+    },
+    {
+      "name": "Johnny Furphy",
+      "number": "12",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Quenton Jackson",
+      "number": "29",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Obi Toppin",
+      "number": "1",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "T.J. McConnell",
+      "number": "9",
+      "position": "G",
+      "age": 34
+    },
+    {
+      "name": "Kam Jones",
+      "number": "7",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Taelon Peter",
+      "number": "4",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Tyrese Haliburton",
+      "number": "0",
+      "position": "G",
+      "age": 26
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 2,
+      "pick": 24,
+      "overall_pick": 54,
+      "player": "Taelon Peter",
+      "organization": "Liberty"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "team": "Phoenix Suns",
+  "slug": "phoenix-suns",
+  "season": "2025-26",
+  "record": {
+    "wins": 45,
+    "losses": 37
+  },
+  "conference_rank": 7,
+  "division_rank": 2,
+  "off_rating": 112.0,
+  "def_rating": 110.5,
+  "net_rating": 1.5,
+  "pace": 100.2,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Devin Booker",
+      "value": 26.1
+    },
+    "rebounds_leader": {
+      "name": "Mark Williams",
+      "value": 8.0
+    },
+    "assists_leader": {
+      "name": "Devin Booker",
+      "value": 6.0
+    },
+    "steals_leader": {
+      "name": "Jordan Goodwin",
+      "value": 1.5
+    },
+    "blocks_leader": {
+      "name": "Mark Williams",
+      "value": 0.9
+    }
+  },
+  "roster": [
+    {
+      "name": "Devin Booker",
+      "number": "1",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Dillon Brooks",
+      "number": "3",
+      "position": "G-F",
+      "age": 30
+    },
+    {
+      "name": "Grayson Allen",
+      "number": "8",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "Collin Gillespie",
+      "number": "12",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Royce O'Neale",
+      "number": "00",
+      "position": "F",
+      "age": 33
+    },
+    {
+      "name": "Jalen Green",
+      "number": "4",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Mark Williams",
+      "number": "15",
+      "position": "C",
+      "age": 24
+    },
+    {
+      "name": "Jordan Goodwin",
+      "number": "23",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Oso Ighodaro",
+      "number": "11",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Ryan Dunn",
+      "number": "0",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Amir Coffey",
+      "number": "2",
+      "position": "G-F",
+      "age": 29
+    },
+    {
+      "name": "Jamaree Bouyea",
+      "number": "17",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Haywood Highsmith",
+      "number": "7",
+      "position": "F",
+      "age": 29
+    },
+    {
+      "name": "Rasheer Fleming",
+      "number": "20",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "CJ Huntley",
+      "number": "22",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Isaiah Livers",
+      "number": "18",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Khaman Maluach",
+      "number": "10",
+      "position": "C",
+      "age": 19
+    },
+    {
+      "name": "Koby Brea",
+      "number": "14",
+      "position": "G",
+      "age": 23
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 29,
+      "overall_pick": 29,
+      "player": "Liam McNeeley",
+      "organization": "Connecticut"
+    },
+    {
+      "round": 2,
+      "pick": 22,
+      "overall_pick": 52,
+      "player": "Alex Toohey",
+      "organization": "Sydney (Australia)"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "First Round exit",
+    "series": [
+      {
+        "opponent": "OKC",
+        "result": "L 0-4"
+      }
+    ]
+  }
+}

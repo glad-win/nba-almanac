@@ -1,0 +1,166 @@
+{
+  "team": "Atlanta Hawks",
+  "slug": "atlanta-hawks",
+  "season": "2023-24",
+  "record": {
+    "wins": 36,
+    "losses": 46
+  },
+  "conference_rank": 10,
+  "division_rank": 3,
+  "off_rating": 114.0,
+  "def_rating": 116.1,
+  "net_rating": -2.1,
+  "pace": 102.8,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Trae Young",
+      "value": 25.7
+    },
+    "rebounds_leader": {
+      "name": "Clint Capela",
+      "value": 10.6
+    },
+    "assists_leader": {
+      "name": "Trae Young",
+      "value": 10.8
+    },
+    "steals_leader": {
+      "name": "Dejounte Murray",
+      "value": 1.4
+    },
+    "blocks_leader": {
+      "name": "Clint Capela",
+      "value": 1.5
+    }
+  },
+  "roster": [
+    {
+      "name": "Trae Young",
+      "number": "11",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Dejounte Murray",
+      "number": "5",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Jalen Johnson",
+      "number": "1",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Saddiq Bey",
+      "number": "41",
+      "position": "G-F",
+      "age": 25
+    },
+    {
+      "name": "Bogdan Bogdanovi\u0107",
+      "number": "13",
+      "position": "G",
+      "age": 31
+    },
+    {
+      "name": "De'Andre Hunter",
+      "number": "12",
+      "position": "F-G",
+      "age": 26
+    },
+    {
+      "name": "Clint Capela",
+      "number": "15",
+      "position": "C",
+      "age": 30
+    },
+    {
+      "name": "Onyeka Okongwu",
+      "number": "17",
+      "position": "F-C",
+      "age": 23
+    },
+    {
+      "name": "V\u00edt Krej\u010d\u00ed",
+      "number": "27",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Bruno Fernando",
+      "number": "24",
+      "position": "F-C",
+      "age": 25
+    },
+    {
+      "name": "Garrison Mathews",
+      "number": "25",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Dylan Windler",
+      "number": "20",
+      "position": "G-F",
+      "age": 27
+    },
+    {
+      "name": "Mouhamed Gueye",
+      "number": "18",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Kobe Bufkin",
+      "number": "4",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Wesley Matthews",
+      "number": "32",
+      "position": "G",
+      "age": 37
+    },
+    {
+      "name": "Trent Forrest",
+      "number": "2",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "AJ Griffin",
+      "number": "14",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "Seth Lundy",
+      "number": "3",
+      "position": "G-F",
+      "age": 24
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 15,
+      "overall_pick": 15,
+      "player": "Kobe Bufkin",
+      "organization": "Michigan"
+    },
+    {
+      "round": 2,
+      "pick": 16,
+      "overall_pick": 46,
+      "player": "Seth Lundy",
+      "organization": "Penn State"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "team": "New Orleans Pelicans",
+  "slug": "new-orleans-pelicans",
+  "season": "2023-24",
+  "record": {
+    "wins": 49,
+    "losses": 33
+  },
+  "conference_rank": 7,
+  "division_rank": 2,
+  "off_rating": 115.0,
+  "def_rating": 110.6,
+  "net_rating": 4.4,
+  "pace": 99.9,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Zion Williamson",
+      "value": 22.9
+    },
+    "rebounds_leader": {
+      "name": "Jonas Valan\u010di\u016bnas",
+      "value": 8.8
+    },
+    "assists_leader": {
+      "name": "Brandon Ingram",
+      "value": 5.7
+    },
+    "steals_leader": {
+      "name": "Dyson Daniels",
+      "value": 1.4
+    },
+    "blocks_leader": {
+      "name": "Herbert Jones",
+      "value": 0.8
+    }
+  },
+  "roster": [
+    {
+      "name": "Brandon Ingram",
+      "number": "14",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "CJ McCollum",
+      "number": "3",
+      "position": "G",
+      "age": 32
+    },
+    {
+      "name": "Zion Williamson",
+      "number": "1",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Herbert Jones",
+      "number": "5",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Trey Murphy III",
+      "number": "25",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Jonas Valan\u010di\u016bnas",
+      "number": "17",
+      "position": "C",
+      "age": 32
+    },
+    {
+      "name": "Dyson Daniels",
+      "number": "11",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Larry Nance Jr.",
+      "number": "22",
+      "position": "F-C",
+      "age": 31
+    },
+    {
+      "name": "Naji Marshall",
+      "number": "8",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Jose Alvarado",
+      "number": "15",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Jordan Hawkins",
+      "number": "24",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Matt Ryan",
+      "number": "37",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Dereon Seabron",
+      "number": "0",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Jeremiah Robinson-Earl",
+      "number": "50",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Cody Zeller",
+      "number": "40",
+      "position": "F-C",
+      "age": 31
+    },
+    {
+      "name": "E.J. Liddell",
+      "number": "32",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Malcolm Hill",
+      "number": "33",
+      "position": "F",
+      "age": 28
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 14,
+      "overall_pick": 14,
+      "player": "Jordan Hawkins",
+      "organization": "Connecticut"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "First Round exit",
+    "series": [
+      {
+        "opponent": "OKC",
+        "result": "L 0-4"
+      }
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "team": "Chicago Bulls",
+  "slug": "chicago-bulls",
+  "season": "2025-26",
+  "record": {
+    "wins": 31,
+    "losses": 51
+  },
+  "conference_rank": 12,
+  "division_rank": 4,
+  "off_rating": 110.5,
+  "def_rating": 115.5,
+  "net_rating": -4.9,
+  "pace": 104.8,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Coby White",
+      "value": 18.6
+    },
+    "rebounds_leader": {
+      "name": "Nikola Vu\u010devi\u0107",
+      "value": 9.0
+    },
+    "assists_leader": {
+      "name": "Josh Giddey",
+      "value": 9.1
+    },
+    "steals_leader": {
+      "name": "Jaden Ivey",
+      "value": 2.0
+    },
+    "blocks_leader": {
+      "name": "Matas Buzelis",
+      "value": 1.5
+    }
+  },
+  "roster": [
+    {
+      "name": "Josh Giddey",
+      "number": "3",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Matas Buzelis",
+      "number": "14",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Anfernee Simons",
+      "number": "22",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Tre Jones",
+      "number": "30",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Isaac Okoro",
+      "number": "35",
+      "position": "F-G",
+      "age": 25
+    },
+    {
+      "name": "Collin Sexton",
+      "number": "2",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Guerschon Yabusele",
+      "number": "28",
+      "position": "F",
+      "age": 30
+    },
+    {
+      "name": "Leonard Miller",
+      "number": "11",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Mouhamadou Gueye",
+      "number": "16",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Nick Richards",
+      "number": "13",
+      "position": "C",
+      "age": 28
+    },
+    {
+      "name": "Rob Dillingham",
+      "number": "7",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Jalen Smith",
+      "number": "25",
+      "position": "F-C",
+      "age": 26
+    },
+    {
+      "name": "Patrick Williams",
+      "number": "44",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Zach Collins",
+      "number": "12",
+      "position": "F-C",
+      "age": 28
+    },
+    {
+      "name": "Mac McClung",
+      "number": "5",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Yuki Kawamura",
+      "number": "8",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Lachlan Olbrich",
+      "number": "47",
+      "position": "C",
+      "age": 22
+    },
+    {
+      "name": "Noa Essengue",
+      "number": "24",
+      "position": "F",
+      "age": 19
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 12,
+      "overall_pick": 12,
+      "player": "Noa Essengue",
+      "organization": "Ratiopharm Ulm (Germany)"
+    },
+    {
+      "round": 2,
+      "pick": 15,
+      "overall_pick": 45,
+      "player": "Rocco Zikarsky",
+      "organization": "Brisbane (Australia)"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

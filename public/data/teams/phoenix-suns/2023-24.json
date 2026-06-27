@@ -1,0 +1,166 @@
+{
+  "team": "Phoenix Suns",
+  "slug": "phoenix-suns",
+  "season": "2023-24",
+  "record": {
+    "wins": 49,
+    "losses": 33
+  },
+  "conference_rank": 6,
+  "division_rank": 2,
+  "off_rating": 114.9,
+  "def_rating": 111.9,
+  "net_rating": 3.0,
+  "pace": 100.7,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Devin Booker",
+      "value": 27.1
+    },
+    "rebounds_leader": {
+      "name": "Jusuf Nurki\u0107",
+      "value": 11.0
+    },
+    "assists_leader": {
+      "name": "Devin Booker",
+      "value": 6.9
+    },
+    "steals_leader": {
+      "name": "Jusuf Nurki\u0107",
+      "value": 1.1
+    },
+    "blocks_leader": {
+      "name": "Kevin Durant",
+      "value": 1.2
+    }
+  },
+  "roster": [
+    {
+      "name": "Kevin Durant",
+      "number": "35",
+      "position": "F",
+      "age": 35
+    },
+    {
+      "name": "Devin Booker",
+      "number": "1",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Grayson Allen",
+      "number": "8",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Bradley Beal",
+      "number": "3",
+      "position": "G",
+      "age": 31
+    },
+    {
+      "name": "Eric Gordon",
+      "number": "23",
+      "position": "G",
+      "age": 35
+    },
+    {
+      "name": "Jusuf Nurki\u0107",
+      "number": "20",
+      "position": "C",
+      "age": 29
+    },
+    {
+      "name": "Royce O'Neale",
+      "number": "00",
+      "position": "F",
+      "age": 31
+    },
+    {
+      "name": "Josh Okogie",
+      "number": "2",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Drew Eubanks",
+      "number": "14",
+      "position": "F-C",
+      "age": 27
+    },
+    {
+      "name": "Bol Bol",
+      "number": "11",
+      "position": "C-F",
+      "age": 24
+    },
+    {
+      "name": "Nassir Little",
+      "number": "25",
+      "position": "F-G",
+      "age": 24
+    },
+    {
+      "name": "Thaddeus Young",
+      "number": "30",
+      "position": "F",
+      "age": 36
+    },
+    {
+      "name": "Saben Lee",
+      "number": "38",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Udoka Azubuike",
+      "number": "27",
+      "position": "C-F",
+      "age": 24
+    },
+    {
+      "name": "Ish Wainright",
+      "number": "12",
+      "position": "F",
+      "age": 29
+    },
+    {
+      "name": "David Roddy",
+      "number": "21",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Isaiah Thomas",
+      "number": "4",
+      "position": "G",
+      "age": 35
+    },
+    {
+      "name": "Damion Lee",
+      "number": "10",
+      "position": "G-F",
+      "age": 31
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 2,
+      "pick": 22,
+      "overall_pick": 52,
+      "player": "Toumani Camara",
+      "organization": "Dayton"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "First Round exit",
+    "series": [
+      {
+        "opponent": "MIN",
+        "result": "L 0-4"
+      }
+    ]
+  }
+}

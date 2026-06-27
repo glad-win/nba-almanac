@@ -1,0 +1,181 @@
+{
+  "team": "Minnesota Timberwolves",
+  "slug": "minnesota-timberwolves",
+  "season": "2024-25",
+  "record": {
+    "wins": 49,
+    "losses": 33
+  },
+  "conference_rank": 6,
+  "division_rank": 3,
+  "off_rating": 113.6,
+  "def_rating": 108.7,
+  "net_rating": 5.0,
+  "pace": 99.8,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Anthony Edwards",
+      "value": 27.6
+    },
+    "rebounds_leader": {
+      "name": "Rudy Gobert",
+      "value": 10.9
+    },
+    "assists_leader": {
+      "name": "Julius Randle",
+      "value": 4.7
+    },
+    "steals_leader": {
+      "name": "Jaden McDaniels",
+      "value": 1.3
+    },
+    "blocks_leader": {
+      "name": "Rudy Gobert",
+      "value": 1.4
+    }
+  },
+  "roster": [
+    {
+      "name": "Anthony Edwards",
+      "number": "5",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Rudy Gobert",
+      "number": "27",
+      "position": "C",
+      "age": 33
+    },
+    {
+      "name": "Julius Randle",
+      "number": "30",
+      "position": "F-C",
+      "age": 30
+    },
+    {
+      "name": "Jaden McDaniels",
+      "number": "3",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Naz Reid",
+      "number": "11",
+      "position": "C-F",
+      "age": 25
+    },
+    {
+      "name": "Donte DiVincenzo",
+      "number": "0",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Nickeil Alexander-Walker",
+      "number": "9",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Mike Conley",
+      "number": "10",
+      "position": "G",
+      "age": 37
+    },
+    {
+      "name": "Jaylen Clark",
+      "number": "22",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Terrence Shannon Jr.",
+      "number": "00",
+      "position": "G-F",
+      "age": 24
+    },
+    {
+      "name": "Rob Dillingham",
+      "number": "4",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Joe Ingles",
+      "number": "7",
+      "position": "F-G",
+      "age": 37
+    },
+    {
+      "name": "Josh Minott",
+      "number": "8",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Luka Garza",
+      "number": "55",
+      "position": "C",
+      "age": 26
+    },
+    {
+      "name": "Bones Hyland",
+      "number": "77",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Tristen Newton",
+      "number": "13",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Leonard Miller",
+      "number": "33",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Jesse Edwards",
+      "number": "14",
+      "position": "C",
+      "age": 25
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 27,
+      "overall_pick": 27,
+      "player": "Terrence Shannon Jr.",
+      "organization": "Illinois"
+    },
+    {
+      "round": 2,
+      "pick": 7,
+      "overall_pick": 37,
+      "player": "Bobi Klintman",
+      "organization": "Cairns Taipans (Australia)"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Conference Finals exit",
+    "series": [
+      {
+        "opponent": "OKC",
+        "result": "L 1-4"
+      },
+      {
+        "opponent": "GSW",
+        "result": "W 4-1"
+      },
+      {
+        "opponent": "LAL",
+        "result": "W 4-1"
+      }
+    ]
+  }
+}

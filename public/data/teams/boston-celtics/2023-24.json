@@ -1,0 +1,172 @@
+{
+  "team": "Boston Celtics",
+  "slug": "boston-celtics",
+  "season": "2023-24",
+  "record": {
+    "wins": 64,
+    "losses": 18
+  },
+  "conference_rank": 1,
+  "division_rank": 1,
+  "off_rating": 120.2,
+  "def_rating": 108.9,
+  "net_rating": 11.3,
+  "pace": 99.6,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Jayson Tatum",
+      "value": 26.9
+    },
+    "rebounds_leader": {
+      "name": "Jayson Tatum",
+      "value": 8.1
+    },
+    "assists_leader": {
+      "name": "Derrick White",
+      "value": 5.2
+    },
+    "steals_leader": {
+      "name": "Jaylen Brown",
+      "value": 1.2
+    },
+    "blocks_leader": {
+      "name": "Kristaps Porzi\u0146\u0123is",
+      "value": 1.9
+    }
+  },
+  "roster": [
+    {
+      "name": "Jayson Tatum",
+      "number": "0",
+      "position": "F-G",
+      "age": 26
+    },
+    {
+      "name": "Jaylen Brown",
+      "number": "7",
+      "position": "G-F",
+      "age": 27
+    },
+    {
+      "name": "Jrue Holiday",
+      "number": "4",
+      "position": "G",
+      "age": 34
+    },
+    {
+      "name": "Derrick White",
+      "number": "9",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Kristaps Porzi\u0146\u0123is",
+      "number": "8",
+      "position": "F-C",
+      "age": 28
+    },
+    {
+      "name": "Al Horford",
+      "number": "42",
+      "position": "C-F",
+      "age": 38
+    },
+    {
+      "name": "Payton Pritchard",
+      "number": "11",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Sam Hauser",
+      "number": "30",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Luke Kornet",
+      "number": "40",
+      "position": "C-F",
+      "age": 28
+    },
+    {
+      "name": "Xavier Tillman",
+      "number": "26",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Neemias Queta",
+      "number": "88",
+      "position": "C",
+      "age": 24
+    },
+    {
+      "name": "Oshae Brissett",
+      "number": "12",
+      "position": "F-G",
+      "age": 26
+    },
+    {
+      "name": "Svi Mykhailiuk",
+      "number": "50",
+      "position": "G-F",
+      "age": 27
+    },
+    {
+      "name": "Jordan Walsh",
+      "number": "27",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Drew Peterson",
+      "number": "13",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Jaden Springer",
+      "number": "44",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "JD Davison",
+      "number": "20",
+      "position": "G",
+      "age": 21
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 2,
+      "pick": 5,
+      "overall_pick": 35,
+      "player": "Julian Phillips",
+      "organization": "Tennessee"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Champion",
+    "series": [
+      {
+        "opponent": "DAL",
+        "result": "W 4-1"
+      },
+      {
+        "opponent": "IND",
+        "result": "W 4-0"
+      },
+      {
+        "opponent": "CLE",
+        "result": "W 4-1"
+      },
+      {
+        "opponent": "MIA",
+        "result": "W 4-1"
+      }
+    ]
+  }
+}

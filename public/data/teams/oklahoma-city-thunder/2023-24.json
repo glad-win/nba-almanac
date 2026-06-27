@@ -1,0 +1,184 @@
+{
+  "team": "Oklahoma City Thunder",
+  "slug": "oklahoma-city-thunder",
+  "season": "2023-24",
+  "record": {
+    "wins": 57,
+    "losses": 25
+  },
+  "conference_rank": 1,
+  "division_rank": 1,
+  "off_rating": 117.0,
+  "def_rating": 109.8,
+  "net_rating": 7.2,
+  "pace": 102.0,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Shai Gilgeous-Alexander",
+      "value": 30.1
+    },
+    "rebounds_leader": {
+      "name": "Chet Holmgren",
+      "value": 7.9
+    },
+    "assists_leader": {
+      "name": "Shai Gilgeous-Alexander",
+      "value": 6.2
+    },
+    "steals_leader": {
+      "name": "Shai Gilgeous-Alexander",
+      "value": 2.0
+    },
+    "blocks_leader": {
+      "name": "Chet Holmgren",
+      "value": 2.3
+    }
+  },
+  "roster": [
+    {
+      "name": "Shai Gilgeous-Alexander",
+      "number": "2",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Jalen Williams",
+      "number": "8",
+      "position": "G-F",
+      "age": 23
+    },
+    {
+      "name": "Chet Holmgren",
+      "number": "7",
+      "position": "C-F",
+      "age": 22
+    },
+    {
+      "name": "Luguentz Dort",
+      "number": "5",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Josh Giddey",
+      "number": "3",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Cason Wallace",
+      "number": "22",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Isaiah Joe",
+      "number": "11",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Gordon Hayward",
+      "number": "33",
+      "position": "F",
+      "age": 34
+    },
+    {
+      "name": "Aaron Wiggins",
+      "number": "21",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Kenrich Williams",
+      "number": "34",
+      "position": "G-F",
+      "age": 29
+    },
+    {
+      "name": "Jaylin Williams",
+      "number": "6",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Ousmane Dieng",
+      "number": "13",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Lindy Waters III",
+      "number": "12",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Keyontae Johnson",
+      "number": "18",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Bismack Biyombo",
+      "number": "15",
+      "position": "C",
+      "age": 31
+    },
+    {
+      "name": "Adam Flagler",
+      "number": "14",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Olivier Sarr",
+      "number": "30",
+      "position": "C",
+      "age": 25
+    },
+    {
+      "name": "Mike Muscala",
+      "number": "50",
+      "position": "F-C",
+      "age": 33
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 12,
+      "overall_pick": 12,
+      "player": "Dereck Lively II",
+      "organization": "Duke"
+    },
+    {
+      "round": 2,
+      "pick": 7,
+      "overall_pick": 37,
+      "player": "Hunter Tyson",
+      "organization": "Clemson"
+    },
+    {
+      "round": 2,
+      "pick": 20,
+      "overall_pick": 50,
+      "player": "Keyontae Johnson",
+      "organization": "Kansas State"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Semifinals exit",
+    "series": [
+      {
+        "opponent": "DAL",
+        "result": "L 2-4"
+      },
+      {
+        "opponent": "NOP",
+        "result": "W 4-0"
+      }
+    ]
+  }
+}

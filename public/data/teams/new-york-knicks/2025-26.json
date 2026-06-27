@@ -1,0 +1,178 @@
+{
+  "team": "New York Knicks",
+  "slug": "new-york-knicks",
+  "season": "2025-26",
+  "record": {
+    "wins": 53,
+    "losses": 29
+  },
+  "conference_rank": 3,
+  "division_rank": 2,
+  "off_rating": 116.8,
+  "def_rating": 110.5,
+  "net_rating": 6.3,
+  "pace": 99.3,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Jalen Brunson",
+      "value": 26.0
+    },
+    "rebounds_leader": {
+      "name": "Karl-Anthony Towns",
+      "value": 11.9
+    },
+    "assists_leader": {
+      "name": "Jalen Brunson",
+      "value": 6.8
+    },
+    "steals_leader": {
+      "name": "OG Anunoby",
+      "value": 1.6
+    },
+    "blocks_leader": {
+      "name": "Mitchell Robinson",
+      "value": 1.2
+    }
+  },
+  "roster": [
+    {
+      "name": "Jalen Brunson",
+      "number": "11",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "OG Anunoby",
+      "number": "8",
+      "position": "F-G",
+      "age": 28
+    },
+    {
+      "name": "Mikal Bridges",
+      "number": "25",
+      "position": "G-F",
+      "age": 29
+    },
+    {
+      "name": "Karl-Anthony Towns",
+      "number": "32",
+      "position": "C-F",
+      "age": 30
+    },
+    {
+      "name": "Josh Hart",
+      "number": "3",
+      "position": "G",
+      "age": 31
+    },
+    {
+      "name": "Miles McBride",
+      "number": "2",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Landry Shamet",
+      "number": "44",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Mitchell Robinson",
+      "number": "23",
+      "position": "C-F",
+      "age": 28
+    },
+    {
+      "name": "Jordan Clarkson",
+      "number": "00",
+      "position": "G",
+      "age": 34
+    },
+    {
+      "name": "Jose Alvarado",
+      "number": "5",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Tyler Kolek",
+      "number": "13",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Mohamed Diawara",
+      "number": "51",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Ariel Hukporti",
+      "number": "55",
+      "position": "C",
+      "age": 24
+    },
+    {
+      "name": "Kevin McCullar Jr.",
+      "number": "9",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Jeremy Sochan",
+      "number": "20",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Trey Jemison III",
+      "number": "50",
+      "position": "C",
+      "age": 26
+    },
+    {
+      "name": "Dillon Jones",
+      "number": "",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Pac\u00f4me Dadiet",
+      "number": "4",
+      "position": "F",
+      "age": 20
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 2,
+      "pick": 20,
+      "overall_pick": 50,
+      "player": "Kobe Sanders",
+      "organization": "Nevada-Reno"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Champion",
+    "series": [
+      {
+        "opponent": "SAS",
+        "result": "W 4-1"
+      },
+      {
+        "opponent": "CLE",
+        "result": "W 4-0"
+      },
+      {
+        "opponent": "PHI",
+        "result": "W 4-0"
+      },
+      {
+        "opponent": "ATL",
+        "result": "W 4-2"
+      }
+    ]
+  }
+}

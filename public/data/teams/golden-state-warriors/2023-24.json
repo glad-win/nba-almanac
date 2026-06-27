@@ -1,0 +1,153 @@
+{
+  "team": "Golden State Warriors",
+  "slug": "golden-state-warriors",
+  "season": "2023-24",
+  "record": {
+    "wins": 46,
+    "losses": 36
+  },
+  "conference_rank": 10,
+  "division_rank": 5,
+  "off_rating": 114.7,
+  "def_rating": 112.2,
+  "net_rating": 2.5,
+  "pace": 101.9,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Stephen Curry",
+      "value": 26.4
+    },
+    "rebounds_leader": {
+      "name": "Draymond Green",
+      "value": 7.2
+    },
+    "assists_leader": {
+      "name": "Chris Paul",
+      "value": 6.8
+    },
+    "steals_leader": {
+      "name": "Chris Paul",
+      "value": 1.2
+    },
+    "blocks_leader": {
+      "name": "Trayce Jackson-Davis",
+      "value": 1.1
+    }
+  },
+  "roster": [
+    {
+      "name": "Stephen Curry",
+      "number": "30",
+      "position": "G",
+      "age": 36
+    },
+    {
+      "name": "Klay Thompson",
+      "number": "11",
+      "position": "G",
+      "age": 34
+    },
+    {
+      "name": "Draymond Green",
+      "number": "23",
+      "position": "F",
+      "age": 34
+    },
+    {
+      "name": "Andrew Wiggins",
+      "number": "22",
+      "position": "F",
+      "age": 29
+    },
+    {
+      "name": "Brandin Podziemski",
+      "number": "2",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Chris Paul",
+      "number": "3",
+      "position": "G",
+      "age": 39
+    },
+    {
+      "name": "Jonathan Kuminga",
+      "number": "00",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Moses Moody",
+      "number": "4",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Dario \u0160ari\u0107",
+      "number": "20",
+      "position": "F-C",
+      "age": 30
+    },
+    {
+      "name": "Trayce Jackson-Davis",
+      "number": "32",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Kevon Looney",
+      "number": "5",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Gary Payton II",
+      "number": "0",
+      "position": "G",
+      "age": 31
+    },
+    {
+      "name": "Lester Quinones",
+      "number": "25",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Gui Santos",
+      "number": "15",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Pat Spencer",
+      "number": "61",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Jerome Robinson",
+      "number": "18",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Usman Garuba",
+      "number": "12",
+      "position": "F",
+      "age": 22
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 19,
+      "overall_pick": 19,
+      "player": "Brandin Podziemski",
+      "organization": "Santa Clara"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

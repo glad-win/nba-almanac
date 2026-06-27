@@ -1,0 +1,180 @@
+{
+  "team": "Portland Trail Blazers",
+  "slug": "portland-trail-blazers",
+  "season": "2024-25",
+  "record": {
+    "wins": 36,
+    "losses": 46
+  },
+  "conference_rank": 12,
+  "division_rank": 4,
+  "off_rating": 108.1,
+  "def_rating": 111.0,
+  "net_rating": -2.9,
+  "pace": 102.1,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Anfernee Simons",
+      "value": 19.3
+    },
+    "rebounds_leader": {
+      "name": "Deandre Ayton",
+      "value": 10.2
+    },
+    "assists_leader": {
+      "name": "Scoot Henderson",
+      "value": 5.1
+    },
+    "steals_leader": {
+      "name": "Matisse Thybulle",
+      "value": 2.2
+    },
+    "blocks_leader": {
+      "name": "Robert Williams III",
+      "value": 1.7
+    }
+  },
+  "roster": [
+    {
+      "name": "Anfernee Simons",
+      "number": "1",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Toumani Camara",
+      "number": "33",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Jerami Grant",
+      "number": "9",
+      "position": "F",
+      "age": 31
+    },
+    {
+      "name": "Shaedon Sharpe",
+      "number": "17",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Deandre Ayton",
+      "number": "2",
+      "position": "C",
+      "age": 26
+    },
+    {
+      "name": "Deni Avdija",
+      "number": "8",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Scoot Henderson",
+      "number": "00",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Matisse Thybulle",
+      "number": "4",
+      "position": "G-F",
+      "age": 28
+    },
+    {
+      "name": "Donovan Clingan",
+      "number": "23",
+      "position": "C",
+      "age": 21
+    },
+    {
+      "name": "Robert Williams III",
+      "number": "35",
+      "position": "C-F",
+      "age": 27
+    },
+    {
+      "name": "Dalano Banton",
+      "number": "5",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Kris Murray",
+      "number": "24",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Jabari Walker",
+      "number": "34",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Sidy Cissoko",
+      "number": "25",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Duop Reath",
+      "number": "26",
+      "position": "C",
+      "age": 29
+    },
+    {
+      "name": "Rayan Rupert",
+      "number": "21",
+      "position": "G-F",
+      "age": 21
+    },
+    {
+      "name": "Justin Minaya",
+      "number": "10",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Bryce McGowens",
+      "number": "11",
+      "position": "G",
+      "age": 22
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 7,
+      "overall_pick": 7,
+      "player": "Donovan Clingan",
+      "organization": "Connecticut"
+    },
+    {
+      "round": 1,
+      "pick": 14,
+      "overall_pick": 14,
+      "player": "Bub Carrington",
+      "organization": "Pittsburgh"
+    },
+    {
+      "round": 2,
+      "pick": 4,
+      "overall_pick": 34,
+      "player": "Tyler Kolek",
+      "organization": "Marquette"
+    },
+    {
+      "round": 2,
+      "pick": 10,
+      "overall_pick": 40,
+      "player": "Oso Ighodaro",
+      "organization": "Marquette"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

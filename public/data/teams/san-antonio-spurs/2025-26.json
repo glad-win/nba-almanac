@@ -1,0 +1,192 @@
+{
+  "team": "San Antonio Spurs",
+  "slug": "san-antonio-spurs",
+  "season": "2025-26",
+  "record": {
+    "wins": 62,
+    "losses": 20
+  },
+  "conference_rank": 2,
+  "division_rank": 1,
+  "off_rating": 116.6,
+  "def_rating": 108.5,
+  "net_rating": 8.1,
+  "pace": 102.5,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Victor Wembanyama",
+      "value": 25.0
+    },
+    "rebounds_leader": {
+      "name": "Victor Wembanyama",
+      "value": 11.5
+    },
+    "assists_leader": {
+      "name": "Stephon Castle",
+      "value": 7.4
+    },
+    "steals_leader": {
+      "name": "De'Aaron Fox",
+      "value": 1.2
+    },
+    "blocks_leader": {
+      "name": "Victor Wembanyama",
+      "value": 3.1
+    }
+  },
+  "roster": [
+    {
+      "name": "De'Aaron Fox",
+      "number": "4",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Devin Vassell",
+      "number": "24",
+      "position": "G-F",
+      "age": 25
+    },
+    {
+      "name": "Stephon Castle",
+      "number": "5",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Victor Wembanyama",
+      "number": "1",
+      "position": "F-C",
+      "age": 22
+    },
+    {
+      "name": "Julian Champagnie",
+      "number": "30",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Harrison Barnes",
+      "number": "40",
+      "position": "F",
+      "age": 34
+    },
+    {
+      "name": "Keldon Johnson",
+      "number": "3",
+      "position": "F-G",
+      "age": 26
+    },
+    {
+      "name": "Dylan Harper",
+      "number": "2",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Luke Kornet",
+      "number": "7",
+      "position": "C-F",
+      "age": 30
+    },
+    {
+      "name": "Carter Bryant",
+      "number": "11",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "Kelly Olynyk",
+      "number": "8",
+      "position": "F-C",
+      "age": 35
+    },
+    {
+      "name": "Mason Plumlee",
+      "number": "45",
+      "position": "F-C",
+      "age": 36
+    },
+    {
+      "name": "Lindy Waters III",
+      "number": "43",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Jordan McLaughlin",
+      "number": "0",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "David Jones Garcia",
+      "number": "25",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Bismack Biyombo",
+      "number": "18",
+      "position": "C",
+      "age": 33
+    },
+    {
+      "name": "Harrison Ingram",
+      "number": "55",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Emanuel Miller",
+      "number": "14",
+      "position": "F",
+      "age": 26
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 2,
+      "overall_pick": 2,
+      "player": "Dylan Harper",
+      "organization": "Rutgers"
+    },
+    {
+      "round": 1,
+      "pick": 14,
+      "overall_pick": 14,
+      "player": "Carter Bryant",
+      "organization": "Arizona"
+    },
+    {
+      "round": 2,
+      "pick": 8,
+      "overall_pick": 38,
+      "player": "Kam Jones",
+      "organization": "Marquette"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Finals exit",
+    "series": [
+      {
+        "opponent": "NYK",
+        "result": "L 1-4"
+      },
+      {
+        "opponent": "OKC",
+        "result": "W 4-3"
+      },
+      {
+        "opponent": "MIN",
+        "result": "W 4-2"
+      },
+      {
+        "opponent": "POR",
+        "result": "W 4-1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Geist';
+  src: url('../node_modules/geist/dist/fonts/geist-sans/Geist-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: dark;
+
+  /* Backgrounds */
+  --bg-0: #0a0a0a;
+  --bg: #0d0d0d;
+  --bg-nav: #0f0f0f;
+  --bg-el: #111;
+  --bg-card: #141414;
+  --bg-dd: #161616;
+  --bg-hb: #181818;
+  --bg-h: #1a1a1a;
+  --bg-champ: #1a1400;
+  --bg-ha: #1c1c1c;
+  --bg-sk: #1e1e1e;
+
+  /* Borders */
+  --bd-f: #1a1a1a;
+  --bd-sk: #1e1e1e;
+  --bd: #222;
+  --bd-s: #2a2a2a;
+  --bd-m: #333;
+  --bd-a: #444;
+  --bd-r: #484848;
+
+  /* Text palette — 1 = brightest, 14 = dimmest */
+  --tx-1: #f0f0f0;
+  --tx-2: #e0e0e0;
+  --tx-3: #d0d0d0;
+  --tx-4: #c0c0c0;
+  --tx-5: #b0b0b0;
+  --tx-6: #a0a0a0;
+  --tx-7: #909090;
+  --tx-8: #808080;
+  --tx-9: #707070;
+  --tx-10: #606060;
+  --tx-11: #525252;
+  --tx-12: #454545;
+  --tx-13: #3a3a3a;
+  --tx-14: #303030;
+
+  /* Semantic text roles — use these in components */
+  --tx-primary: var(--tx-1);   /* headings, key values, names */
+  --tx-label:   var(--tx-6);   /* field labels ("Record", "Conference Rank") */
+  --tx-body:    var(--tx-8);   /* description / body paragraphs */
+  --tx-meta:    var(--tx-9);   /* metadata: dates, timestamps, pick info */
+  --tx-dim:     var(--tx-10);  /* subdued: stat labels, rank notations */
+  --tx-hint:    var(--tx-11);  /* subtle: jersey numbers, sorting hints */
+}
+
+:root.light {
+  color-scheme: light;
+
+  --bg-0: #f6f6f6;
+  --bg: #f2f2f2;
+  --bg-nav: #f8f8f8;
+  --bg-el: #ffffff;
+  --bg-card: #ffffff;
+  --bg-dd: #ffffff;
+  --bg-hb: #f5f5f5;
+  --bg-h: #eeeeee;
+  --bg-champ: #fffbeb;
+  --bg-ha: #e8e8e8;
+  --bg-sk: #e5e5e5;
+
+  --bd-f: #e8e8e8;
+  --bd-sk: #e5e5e5;
+  --bd: #e0e0e0;
+  --bd-s: #d0d0d0;
+  --bd-m: #c0c0c0;
+  --bd-a: #aaaaaa;
+  --bd-r: #999999;
+
+  --tx-1: #111111;
+  --tx-2: #222222;
+  --tx-3: #444444;
+  --tx-4: #555555;
+  --tx-5: #666666;
+  --tx-6: #666666;
+  --tx-7: #777777;
+  --tx-8: #777777;
+  --tx-9: #888888;
+  --tx-10: #999999;
+  --tx-11: #aaaaaa;
+  --tx-12: #bbbbbb;
+  --tx-13: #cccccc;
+  --tx-14: #dddddd;
+}
+
+.no-transition * {
+  transition: none !important;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-0);
+  color: var(--tx-1);
+  font-family: 'Geist', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}

@@ -1,0 +1,167 @@
+{
+  "team": "Los Angeles Lakers",
+  "slug": "los-angeles-lakers",
+  "season": "2024-25",
+  "record": {
+    "wins": 50,
+    "losses": 32
+  },
+  "conference_rank": 3,
+  "division_rank": 1,
+  "off_rating": 113.4,
+  "def_rating": 112.2,
+  "net_rating": 1.2,
+  "pace": 99.7,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Luka Don\u010di\u0107",
+      "value": 28.2
+    },
+    "rebounds_leader": {
+      "name": "Anthony Davis",
+      "value": 11.9
+    },
+    "assists_leader": {
+      "name": "LeBron James",
+      "value": 8.2
+    },
+    "steals_leader": {
+      "name": "Luka Don\u010di\u0107",
+      "value": 1.6
+    },
+    "blocks_leader": {
+      "name": "Anthony Davis",
+      "value": 2.1
+    }
+  },
+  "roster": [
+    {
+      "name": "Luka Don\u010di\u0107",
+      "number": "77",
+      "position": "F-G",
+      "age": 26
+    },
+    {
+      "name": "Austin Reaves",
+      "number": "15",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "LeBron James",
+      "number": "23",
+      "position": "F",
+      "age": 40
+    },
+    {
+      "name": "Rui Hachimura",
+      "number": "28",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Dorian Finney-Smith",
+      "number": "17",
+      "position": "F",
+      "age": 32
+    },
+    {
+      "name": "Gabe Vincent",
+      "number": "7",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Jaxson Hayes",
+      "number": "11",
+      "position": "C-F",
+      "age": 25
+    },
+    {
+      "name": "Dalton Knecht",
+      "number": "4",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Jordan Goodwin",
+      "number": "30",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Jarred Vanderbilt",
+      "number": "2",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Markieff Morris",
+      "number": "88",
+      "position": "F",
+      "age": 35
+    },
+    {
+      "name": "Alex Len",
+      "number": "27",
+      "position": "C",
+      "age": 32
+    },
+    {
+      "name": "Shake Milton",
+      "number": "20",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Trey Jemison III",
+      "number": "55",
+      "position": "C",
+      "age": 25
+    },
+    {
+      "name": "Christian Koloko",
+      "number": "10",
+      "position": "C",
+      "age": 25
+    },
+    {
+      "name": "Bronny James",
+      "number": "9",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Maxi Kleber",
+      "number": "14",
+      "position": "F",
+      "age": 33
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 17,
+      "overall_pick": 17,
+      "player": "Dalton Knecht",
+      "organization": "Tennessee"
+    },
+    {
+      "round": 2,
+      "pick": 25,
+      "overall_pick": 55,
+      "player": "Bronny James",
+      "organization": "Southern California"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "First Round exit",
+    "series": [
+      {
+        "opponent": "MIN",
+        "result": "L 1-4"
+      }
+    ]
+  }
+}

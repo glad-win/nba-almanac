@@ -1,0 +1,159 @@
+{
+  "team": "Dallas Mavericks",
+  "slug": "dallas-mavericks",
+  "season": "2025-26",
+  "record": {
+    "wins": 26,
+    "losses": 56
+  },
+  "conference_rank": 12,
+  "division_rank": 4,
+  "off_rating": 108.5,
+  "def_rating": 113.7,
+  "net_rating": -5.2,
+  "pace": 104.3,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Cooper Flagg",
+      "value": 21.0
+    },
+    "rebounds_leader": {
+      "name": "Anthony Davis",
+      "value": 11.1
+    },
+    "assists_leader": {
+      "name": "Ryan Nembhard",
+      "value": 5.3
+    },
+    "steals_leader": {
+      "name": "Cooper Flagg",
+      "value": 1.2
+    },
+    "blocks_leader": {
+      "name": "Anthony Davis",
+      "value": 1.7
+    }
+  },
+  "roster": [
+    {
+      "name": "Cooper Flagg",
+      "number": "32",
+      "position": "F",
+      "age": 19
+    },
+    {
+      "name": "P.J. Washington",
+      "number": "25",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Naji Marshall",
+      "number": "13",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Max Christie",
+      "number": "00",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Brandon Williams",
+      "number": "10",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Daniel Gafford",
+      "number": "21",
+      "position": "F-C",
+      "age": 27
+    },
+    {
+      "name": "Klay Thompson",
+      "number": "31",
+      "position": "G",
+      "age": 36
+    },
+    {
+      "name": "Marvin Bagley III",
+      "number": "35",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Khris Middleton",
+      "number": "20",
+      "position": "F",
+      "age": 34
+    },
+    {
+      "name": "John Poulakidas",
+      "number": "nan",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Ryan Nembhard",
+      "number": "9",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Dereck Lively II",
+      "number": "2",
+      "position": "C",
+      "age": 22
+    },
+    {
+      "name": "Caleb Martin",
+      "number": "16",
+      "position": "F",
+      "age": 30
+    },
+    {
+      "name": "Dwight Powell",
+      "number": "7",
+      "position": "F-C",
+      "age": 34
+    },
+    {
+      "name": "Moussa Cisse",
+      "number": "30",
+      "position": "C",
+      "age": 23
+    },
+    {
+      "name": "Tyler Smith",
+      "number": "21",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "AJ Johnson",
+      "number": "8",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Kyrie Irving",
+      "number": "11",
+      "position": "G",
+      "age": 34
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 1,
+      "overall_pick": 1,
+      "player": "Cooper Flagg",
+      "organization": "Duke"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

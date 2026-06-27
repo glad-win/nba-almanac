@@ -1,0 +1,178 @@
+{
+  "team": "Oklahoma City Thunder",
+  "slug": "oklahoma-city-thunder",
+  "season": "2024-25",
+  "record": {
+    "wins": 68,
+    "losses": 14
+  },
+  "conference_rank": 1,
+  "division_rank": 1,
+  "off_rating": 117.3,
+  "def_rating": 104.8,
+  "net_rating": 12.5,
+  "pace": 102.6,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Shai Gilgeous-Alexander",
+      "value": 32.7
+    },
+    "rebounds_leader": {
+      "name": "Isaiah Hartenstein",
+      "value": 10.7
+    },
+    "assists_leader": {
+      "name": "Shai Gilgeous-Alexander",
+      "value": 6.4
+    },
+    "steals_leader": {
+      "name": "Cason Wallace",
+      "value": 1.8
+    },
+    "blocks_leader": {
+      "name": "Chet Holmgren",
+      "value": 2.2
+    }
+  },
+  "roster": [
+    {
+      "name": "Shai Gilgeous-Alexander",
+      "number": "2",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Jalen Williams",
+      "number": "8",
+      "position": "G-F",
+      "age": 24
+    },
+    {
+      "name": "Luguentz Dort",
+      "number": "5",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Isaiah Hartenstein",
+      "number": "55",
+      "position": "C-F",
+      "age": 27
+    },
+    {
+      "name": "Cason Wallace",
+      "number": "22",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Chet Holmgren",
+      "number": "7",
+      "position": "C-F",
+      "age": 23
+    },
+    {
+      "name": "Aaron Wiggins",
+      "number": "21",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Isaiah Joe",
+      "number": "11",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Alex Caruso",
+      "number": "9",
+      "position": "G",
+      "age": 31
+    },
+    {
+      "name": "Jaylin Williams",
+      "number": "6",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Ajay Mitchell",
+      "number": "25",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Kenrich Williams",
+      "number": "34",
+      "position": "G-F",
+      "age": 30
+    },
+    {
+      "name": "Ousmane Dieng",
+      "number": "13",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Dillon Jones",
+      "number": "3",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Branden Carlson",
+      "number": "15",
+      "position": "C",
+      "age": 26
+    },
+    {
+      "name": "Alex Ducas",
+      "number": "88",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Adam Flagler",
+      "number": "14",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Nikola Topi\u0107",
+      "number": "44",
+      "position": "G",
+      "age": 19
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 12,
+      "overall_pick": 12,
+      "player": "Nikola Topi\u0107",
+      "organization": "KK Crvena zvezda (Serbia)"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Champion",
+    "series": [
+      {
+        "opponent": "IND",
+        "result": "W 4-3"
+      },
+      {
+        "opponent": "MIN",
+        "result": "W 4-1"
+      },
+      {
+        "opponent": "DEN",
+        "result": "W 4-3"
+      },
+      {
+        "opponent": "MEM",
+        "result": "W 4-0"
+      }
+    ]
+  }
+}

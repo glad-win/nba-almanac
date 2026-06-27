@@ -1,0 +1,173 @@
+{
+  "team": "Brooklyn Nets",
+  "slug": "brooklyn-nets",
+  "season": "2023-24",
+  "record": {
+    "wins": 32,
+    "losses": 50
+  },
+  "conference_rank": 11,
+  "division_rank": 4,
+  "off_rating": 110.4,
+  "def_rating": 113.3,
+  "net_rating": -2.9,
+  "pace": 99.3,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Cam Thomas",
+      "value": 22.5
+    },
+    "rebounds_leader": {
+      "name": "Nic Claxton",
+      "value": 9.9
+    },
+    "assists_leader": {
+      "name": "Dennis Schr\u00f6der",
+      "value": 6.0
+    },
+    "steals_leader": {
+      "name": "Jacob Gilyard",
+      "value": 1.5
+    },
+    "blocks_leader": {
+      "name": "Nic Claxton",
+      "value": 2.1
+    }
+  },
+  "roster": [
+    {
+      "name": "Mikal Bridges",
+      "number": "1",
+      "position": "G-F",
+      "age": 27
+    },
+    {
+      "name": "Dennis Schr\u00f6der",
+      "number": "17",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "Cam Thomas",
+      "number": "24",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Nic Claxton",
+      "number": "33",
+      "position": "C",
+      "age": 25
+    },
+    {
+      "name": "Dorian Finney-Smith",
+      "number": "28",
+      "position": "F",
+      "age": 31
+    },
+    {
+      "name": "Cameron Johnson",
+      "number": "2",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Ben Simmons",
+      "number": "10",
+      "position": "G-F",
+      "age": 27
+    },
+    {
+      "name": "Dennis Smith Jr.",
+      "number": "4",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Lonnie Walker IV",
+      "number": "8",
+      "position": "G-F",
+      "age": 25
+    },
+    {
+      "name": "Noah Clowney",
+      "number": "21",
+      "position": "F",
+      "age": 19
+    },
+    {
+      "name": "Jalen Wilson",
+      "number": "22",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Day'Ron Sharpe",
+      "number": "20",
+      "position": "C",
+      "age": 22
+    },
+    {
+      "name": "Trendon Watford",
+      "number": "9",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Keon Johnson",
+      "number": "45",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Dariq Whitehead",
+      "number": "0",
+      "position": "F",
+      "age": 19
+    },
+    {
+      "name": "Jacob Gilyard",
+      "number": "14",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Keita Bates-Diop",
+      "number": "13",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Jaylen Martin",
+      "number": "16",
+      "position": "G",
+      "age": 20
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 21,
+      "overall_pick": 21,
+      "player": "Noah Clowney",
+      "organization": "Alabama"
+    },
+    {
+      "round": 1,
+      "pick": 22,
+      "overall_pick": 22,
+      "player": "Dariq Whitehead",
+      "organization": "Duke"
+    },
+    {
+      "round": 2,
+      "pick": 21,
+      "overall_pick": 51,
+      "player": "Jalen Wilson",
+      "organization": "Kansas"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

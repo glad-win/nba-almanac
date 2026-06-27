@@ -1,0 +1,153 @@
+{
+  "team": "Toronto Raptors",
+  "slug": "toronto-raptors",
+  "season": "2023-24",
+  "record": {
+    "wins": 25,
+    "losses": 57
+  },
+  "conference_rank": 12,
+  "division_rank": 5,
+  "off_rating": 109.8,
+  "def_rating": 116.1,
+  "net_rating": -6.3,
+  "pace": 101.7,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Pascal Siakam",
+      "value": 22.2
+    },
+    "rebounds_leader": {
+      "name": "Jakob Poeltl",
+      "value": 8.6
+    },
+    "assists_leader": {
+      "name": "Immanuel Quickley",
+      "value": 6.8
+    },
+    "steals_leader": {
+      "name": "Kobi Simmons",
+      "value": 1.5
+    },
+    "blocks_leader": {
+      "name": "Mouhamadou Gueye",
+      "value": 1.6
+    }
+  },
+  "roster": [
+    {
+      "name": "Scottie Barnes",
+      "number": "4",
+      "position": "F-G",
+      "age": 22
+    },
+    {
+      "name": "RJ Barrett",
+      "number": "9",
+      "position": "F-G",
+      "age": 24
+    },
+    {
+      "name": "Immanuel Quickley",
+      "number": "5",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Gary Trent Jr.",
+      "number": "33",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Jakob Poeltl",
+      "number": "19",
+      "position": "C",
+      "age": 28
+    },
+    {
+      "name": "Kelly Olynyk",
+      "number": "41",
+      "position": "F-C",
+      "age": 33
+    },
+    {
+      "name": "Bruce Brown",
+      "number": "11",
+      "position": "G-F",
+      "age": 27
+    },
+    {
+      "name": "Ochai Agbaji",
+      "number": "30",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Gradey Dick",
+      "number": "1",
+      "position": "G-F",
+      "age": 20
+    },
+    {
+      "name": "Javon Freeman-Liberty",
+      "number": "0",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Jordan Nwora",
+      "number": "13",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Malik Williams",
+      "number": "nan",
+      "position": "C",
+      "age": 25
+    },
+    {
+      "name": "Chris Boucher",
+      "number": "25",
+      "position": "F",
+      "age": 31
+    },
+    {
+      "name": "Mouhamadou Gueye",
+      "number": "16",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Jalen McDaniels",
+      "number": "2",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Garrett Temple",
+      "number": "17",
+      "position": "G-F",
+      "age": 38
+    },
+    {
+      "name": "D.J. Carton",
+      "number": "3",
+      "position": "G",
+      "age": 23
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 13,
+      "overall_pick": 13,
+      "player": "Gradey Dick",
+      "organization": "Kansas"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

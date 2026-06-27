@@ -1,0 +1,178 @@
+{
+  "team": "Dallas Mavericks",
+  "slug": "dallas-mavericks",
+  "season": "2023-24",
+  "record": {
+    "wins": 50,
+    "losses": 32
+  },
+  "conference_rank": 5,
+  "division_rank": 1,
+  "off_rating": 115.2,
+  "def_rating": 113.0,
+  "net_rating": 2.2,
+  "pace": 102.2,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Luka Don\u010di\u0107",
+      "value": 33.9
+    },
+    "rebounds_leader": {
+      "name": "Luka Don\u010di\u0107",
+      "value": 9.2
+    },
+    "assists_leader": {
+      "name": "Luka Don\u010di\u0107",
+      "value": 9.8
+    },
+    "steals_leader": {
+      "name": "Alex Fudge",
+      "value": 1.5
+    },
+    "blocks_leader": {
+      "name": "Daniel Gafford",
+      "value": 1.9
+    }
+  },
+  "roster": [
+    {
+      "name": "Luka Don\u010di\u0107",
+      "number": "77",
+      "position": "F-G",
+      "age": 25
+    },
+    {
+      "name": "Kyrie Irving",
+      "number": "11",
+      "position": "G",
+      "age": 32
+    },
+    {
+      "name": "P.J. Washington",
+      "number": "25",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Tim Hardaway Jr.",
+      "number": "10",
+      "position": "G-F",
+      "age": 32
+    },
+    {
+      "name": "Josh Green",
+      "number": "8",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Dereck Lively II",
+      "number": "2",
+      "position": "C",
+      "age": 20
+    },
+    {
+      "name": "Derrick Jones Jr.",
+      "number": "55",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Daniel Gafford",
+      "number": "21",
+      "position": "F-C",
+      "age": 25
+    },
+    {
+      "name": "Maxi Kleber",
+      "number": "42",
+      "position": "F",
+      "age": 32
+    },
+    {
+      "name": "Dant\u00e9 Exum",
+      "number": "0",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Jaden Hardy",
+      "number": "1",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Dwight Powell",
+      "number": "7",
+      "position": "F-C",
+      "age": 32
+    },
+    {
+      "name": "Alex Fudge",
+      "number": "17",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Olivier-Maxence Prosper",
+      "number": "18",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Markieff Morris",
+      "number": "88",
+      "position": "F",
+      "age": 34
+    },
+    {
+      "name": "A.J. Lawson",
+      "number": "9",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Brandon Williams",
+      "number": "00",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Greg Brown III",
+      "number": "36",
+      "position": "F",
+      "age": 22
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 10,
+      "overall_pick": 10,
+      "player": "Cason Wallace",
+      "organization": "Kentucky"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Finals exit",
+    "series": [
+      {
+        "opponent": "BOS",
+        "result": "L 1-4"
+      },
+      {
+        "opponent": "MIN",
+        "result": "W 4-1"
+      },
+      {
+        "opponent": "OKC",
+        "result": "W 4-2"
+      },
+      {
+        "opponent": "LAC",
+        "result": "W 4-2"
+      }
+    ]
+  }
+}

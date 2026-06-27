@@ -1,0 +1,173 @@
+{
+  "team": "Sacramento Kings",
+  "slug": "sacramento-kings",
+  "season": "2023-24",
+  "record": {
+    "wins": 46,
+    "losses": 36
+  },
+  "conference_rank": 9,
+  "division_rank": 4,
+  "off_rating": 113.8,
+  "def_rating": 112.1,
+  "net_rating": 1.7,
+  "pace": 101.5,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "De'Aaron Fox",
+      "value": 26.6
+    },
+    "rebounds_leader": {
+      "name": "Domantas Sabonis",
+      "value": 13.7
+    },
+    "assists_leader": {
+      "name": "Domantas Sabonis",
+      "value": 8.2
+    },
+    "steals_leader": {
+      "name": "De'Aaron Fox",
+      "value": 2.0
+    },
+    "blocks_leader": {
+      "name": "Keegan Murray",
+      "value": 0.8
+    }
+  },
+  "roster": [
+    {
+      "name": "De'Aaron Fox",
+      "number": "5",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Domantas Sabonis",
+      "number": "10",
+      "position": "F-C",
+      "age": 28
+    },
+    {
+      "name": "Keegan Murray",
+      "number": "13",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Harrison Barnes",
+      "number": "40",
+      "position": "F",
+      "age": 32
+    },
+    {
+      "name": "Malik Monk",
+      "number": "0",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Kevin Huerter",
+      "number": "9",
+      "position": "G-F",
+      "age": 25
+    },
+    {
+      "name": "Trey Lyles",
+      "number": "41",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Keon Ellis",
+      "number": "23",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Davion Mitchell",
+      "number": "15",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Chris Duarte",
+      "number": "3",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Sasha Vezenkov",
+      "number": "7",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Alex Len",
+      "number": "25",
+      "position": "C",
+      "age": 31
+    },
+    {
+      "name": "JaVale McGee",
+      "number": "00",
+      "position": "C-F",
+      "age": 36
+    },
+    {
+      "name": "Colby Jones",
+      "number": "20",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Mason Jones",
+      "number": "8",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Kessler Edwards",
+      "number": "17",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Jordan Ford",
+      "number": "31",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Jalen Slawson",
+      "number": "18",
+      "position": "F",
+      "age": 24
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 24,
+      "overall_pick": 24,
+      "player": "Olivier-Maxence Prosper",
+      "organization": "Marquette"
+    },
+    {
+      "round": 2,
+      "pick": 8,
+      "overall_pick": 38,
+      "player": "Jordan Walsh",
+      "organization": "Arkansas"
+    },
+    {
+      "round": 2,
+      "pick": 24,
+      "overall_pick": 54,
+      "player": "Jalen Slawson",
+      "organization": "Furman"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

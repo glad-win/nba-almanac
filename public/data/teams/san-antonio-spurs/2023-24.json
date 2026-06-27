@@ -1,0 +1,173 @@
+{
+  "team": "San Antonio Spurs",
+  "slug": "san-antonio-spurs",
+  "season": "2023-24",
+  "record": {
+    "wins": 22,
+    "losses": 60
+  },
+  "conference_rank": 14,
+  "division_rank": 5,
+  "off_rating": 107.5,
+  "def_rating": 113.7,
+  "net_rating": -6.2,
+  "pace": 103.5,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Victor Wembanyama",
+      "value": 21.4
+    },
+    "rebounds_leader": {
+      "name": "Victor Wembanyama",
+      "value": 10.6
+    },
+    "assists_leader": {
+      "name": "Tre Jones",
+      "value": 6.2
+    },
+    "steals_leader": {
+      "name": "Victor Wembanyama",
+      "value": 1.2
+    },
+    "blocks_leader": {
+      "name": "Victor Wembanyama",
+      "value": 3.6
+    }
+  },
+  "roster": [
+    {
+      "name": "Devin Vassell",
+      "number": "24",
+      "position": "G-F",
+      "age": 23
+    },
+    {
+      "name": "Victor Wembanyama",
+      "number": "1",
+      "position": "F-C",
+      "age": 20
+    },
+    {
+      "name": "Jeremy Sochan",
+      "number": "10",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Keldon Johnson",
+      "number": "3",
+      "position": "F-G",
+      "age": 24
+    },
+    {
+      "name": "Tre Jones",
+      "number": "33",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Zach Collins",
+      "number": "23",
+      "position": "F-C",
+      "age": 26
+    },
+    {
+      "name": "Malaki Branham",
+      "number": "22",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Julian Champagnie",
+      "number": "30",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Cedi Osman",
+      "number": "16",
+      "position": "F",
+      "age": 29
+    },
+    {
+      "name": "Blake Wesley",
+      "number": "14",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Devonte' Graham",
+      "number": "4",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "RaiQuan Gray",
+      "number": "0",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "David Duke Jr.",
+      "number": "28",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Dominick Barlow",
+      "number": "26",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Jamaree Bouyea",
+      "number": "21",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Sidy Cissoko",
+      "number": "25",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Charles Bassey",
+      "number": "28",
+      "position": "C-F",
+      "age": 23
+    },
+    {
+      "name": "Sandro Mamukelashvili",
+      "number": "54",
+      "position": "F-C",
+      "age": 25
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 1,
+      "overall_pick": 1,
+      "player": "Victor Wembanyama",
+      "organization": "Metropolitans 92 (France)"
+    },
+    {
+      "round": 2,
+      "pick": 3,
+      "overall_pick": 33,
+      "player": "Leonard Miller",
+      "organization": "Ignite (G League)"
+    },
+    {
+      "round": 2,
+      "pick": 14,
+      "overall_pick": 44,
+      "player": "Sidy Cissoko",
+      "organization": "Ignite (G League)"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

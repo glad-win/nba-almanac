@@ -1,0 +1,174 @@
+{
+  "team": "Orlando Magic",
+  "slug": "orlando-magic",
+  "season": "2025-26",
+  "record": {
+    "wins": 45,
+    "losses": 37
+  },
+  "conference_rank": 8,
+  "division_rank": 2,
+  "off_rating": 111.7,
+  "def_rating": 111.1,
+  "net_rating": 0.6,
+  "pace": 102.9,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Paolo Banchero",
+      "value": 22.2
+    },
+    "rebounds_leader": {
+      "name": "Paolo Banchero",
+      "value": 8.4
+    },
+    "assists_leader": {
+      "name": "Jalen Suggs",
+      "value": 5.5
+    },
+    "steals_leader": {
+      "name": "Jalen Suggs",
+      "value": 1.8
+    },
+    "blocks_leader": {
+      "name": "Goga Bitadze",
+      "value": 1.0
+    }
+  },
+  "roster": [
+    {
+      "name": "Paolo Banchero",
+      "number": "5",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Desmond Bane",
+      "number": "3",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Franz Wagner",
+      "number": "22",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Anthony Black",
+      "number": "0",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Wendell Carter Jr.",
+      "number": "34",
+      "position": "C-F",
+      "age": 27
+    },
+    {
+      "name": "Jalen Suggs",
+      "number": "4",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Tristan da Silva",
+      "number": "23",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Jevon Carter",
+      "number": "2",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "Goga Bitadze",
+      "number": "35",
+      "position": "C-F",
+      "age": 26
+    },
+    {
+      "name": "Noah Penda",
+      "number": "93",
+      "position": "G-F",
+      "age": 21
+    },
+    {
+      "name": "Jett Howard",
+      "number": "13",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Jamal Cain",
+      "number": "8",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Moritz Wagner",
+      "number": "21",
+      "position": "F-C",
+      "age": 29
+    },
+    {
+      "name": "Jase Richardson",
+      "number": "11",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Jonathan Isaac",
+      "number": "1",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Alex Morales",
+      "number": "nan",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Colin Castleton",
+      "number": "14",
+      "position": "C",
+      "age": 26
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 25,
+      "overall_pick": 25,
+      "player": "Jase Richardson",
+      "organization": "Michigan State"
+    },
+    {
+      "round": 2,
+      "pick": 16,
+      "overall_pick": 46,
+      "player": "Amari Williams",
+      "organization": "Kentucky"
+    },
+    {
+      "round": 2,
+      "pick": 27,
+      "overall_pick": 57,
+      "player": "Max Shulga",
+      "organization": "Virginia Commonwealth"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "First Round exit",
+    "series": [
+      {
+        "opponent": "DET",
+        "result": "L 3-4"
+      }
+    ]
+  }
+}

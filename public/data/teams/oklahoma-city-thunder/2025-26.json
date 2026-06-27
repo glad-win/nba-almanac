@@ -1,0 +1,188 @@
+{
+  "team": "Oklahoma City Thunder",
+  "slug": "oklahoma-city-thunder",
+  "season": "2025-26",
+  "record": {
+    "wins": 64,
+    "losses": 18
+  },
+  "conference_rank": 1,
+  "division_rank": 1,
+  "off_rating": 116.3,
+  "def_rating": 105.4,
+  "net_rating": 10.9,
+  "pace": 101.4,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Shai Gilgeous-Alexander",
+      "value": 31.1
+    },
+    "rebounds_leader": {
+      "name": "Isaiah Hartenstein",
+      "value": 9.4
+    },
+    "assists_leader": {
+      "name": "Shai Gilgeous-Alexander",
+      "value": 6.6
+    },
+    "steals_leader": {
+      "name": "Cason Wallace",
+      "value": 1.9
+    },
+    "blocks_leader": {
+      "name": "Chet Holmgren",
+      "value": 1.9
+    }
+  },
+  "roster": [
+    {
+      "name": "Shai Gilgeous-Alexander",
+      "number": "2",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Chet Holmgren",
+      "number": "7",
+      "position": "C-F",
+      "age": 24
+    },
+    {
+      "name": "Jalen Williams",
+      "number": "8",
+      "position": "G-F",
+      "age": 25
+    },
+    {
+      "name": "Luguentz Dort",
+      "number": "5",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Cason Wallace",
+      "number": "22",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Ajay Mitchell",
+      "number": "25",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Isaiah Hartenstein",
+      "number": "55",
+      "position": "C-F",
+      "age": 28
+    },
+    {
+      "name": "Aaron Wiggins",
+      "number": "21",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Isaiah Joe",
+      "number": "11",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Jaylin Williams",
+      "number": "6",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Alex Caruso",
+      "number": "9",
+      "position": "G",
+      "age": 32
+    },
+    {
+      "name": "Jared McCain",
+      "number": "3",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Nikola Topi\u0107",
+      "number": "44",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Payton Sandfort",
+      "number": "14",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Kenrich Williams",
+      "number": "34",
+      "position": "G-F",
+      "age": 31
+    },
+    {
+      "name": "Branden Carlson",
+      "number": "15",
+      "position": "C",
+      "age": 27
+    },
+    {
+      "name": "Brooks Barnhizer",
+      "number": "23",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Thomas Sorber",
+      "number": "12",
+      "position": "C",
+      "age": 20
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 15,
+      "overall_pick": 15,
+      "player": "Thomas Sorber",
+      "organization": "Georgetown"
+    },
+    {
+      "round": 1,
+      "pick": 24,
+      "overall_pick": 24,
+      "player": "Nique Clifford",
+      "organization": "Colorado State"
+    },
+    {
+      "round": 2,
+      "pick": 14,
+      "overall_pick": 44,
+      "player": "Brooks Barnhizer",
+      "organization": "Northwestern"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Conference Finals exit",
+    "series": [
+      {
+        "opponent": "SAS",
+        "result": "L 3-4"
+      },
+      {
+        "opponent": "LAL",
+        "result": "W 4-0"
+      },
+      {
+        "opponent": "PHX",
+        "result": "W 4-0"
+      }
+    ]
+  }
+}

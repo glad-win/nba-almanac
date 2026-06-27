@@ -1,0 +1,187 @@
+{
+  "team": "Brooklyn Nets",
+  "slug": "brooklyn-nets",
+  "season": "2025-26",
+  "record": {
+    "wins": 20,
+    "losses": 62
+  },
+  "conference_rank": 13,
+  "division_rank": 5,
+  "off_rating": 105.8,
+  "def_rating": 115.8,
+  "net_rating": -10.0,
+  "pace": 99.7,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Michael Porter Jr.",
+      "value": 24.2
+    },
+    "rebounds_leader": {
+      "name": "Michael Porter Jr.",
+      "value": 7.1
+    },
+    "assists_leader": {
+      "name": "Nolan Traore",
+      "value": 3.8
+    },
+    "steals_leader": {
+      "name": "Ziaire Williams",
+      "value": 1.4
+    },
+    "blocks_leader": {
+      "name": "Grant Nelson",
+      "value": 1.3
+    }
+  },
+  "roster": [
+    {
+      "name": "Michael Porter Jr.",
+      "number": "17",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Nic Claxton",
+      "number": "33",
+      "position": "C",
+      "age": 27
+    },
+    {
+      "name": "Noah Clowney",
+      "number": "21",
+      "position": "F-C",
+      "age": 21
+    },
+    {
+      "name": "Egor D\u00ebmin",
+      "number": "8",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Terance Mann",
+      "number": "14",
+      "position": "G-F",
+      "age": 29
+    },
+    {
+      "name": "Malachi Smith",
+      "number": "18",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Ziaire Williams",
+      "number": "1",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Nolan Traore",
+      "number": "88",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Drake Powell",
+      "number": "4",
+      "position": "G-F",
+      "age": 20
+    },
+    {
+      "name": "Danny Wolf",
+      "number": "2",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Ben Saraf",
+      "number": "77",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Chaney Johnson",
+      "number": "31",
+      "position": "G-F",
+      "age": 24
+    },
+    {
+      "name": "Josh Minott",
+      "number": "00",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Day'Ron Sharpe",
+      "number": "20",
+      "position": "C",
+      "age": 24
+    },
+    {
+      "name": "Ochai Agbaji",
+      "number": "30",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Jalen Wilson",
+      "number": "22",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Tyson Etienne",
+      "number": "10",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "E.J. Liddell",
+      "number": "9",
+      "position": "F",
+      "age": 25
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 8,
+      "overall_pick": 8,
+      "player": "Egor D\u00ebmin",
+      "organization": "Brigham Young"
+    },
+    {
+      "round": 1,
+      "pick": 19,
+      "overall_pick": 19,
+      "player": "Nolan Traore",
+      "organization": "Saint-Quentin BB (France)"
+    },
+    {
+      "round": 1,
+      "pick": 26,
+      "overall_pick": 26,
+      "player": "Ben Saraf",
+      "organization": "Ratiopharm Ulm (Germany)"
+    },
+    {
+      "round": 1,
+      "pick": 27,
+      "overall_pick": 27,
+      "player": "Danny Wolf",
+      "organization": "Michigan"
+    },
+    {
+      "round": 2,
+      "pick": 6,
+      "overall_pick": 36,
+      "player": "Adou Thiero",
+      "organization": "Arkansas"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

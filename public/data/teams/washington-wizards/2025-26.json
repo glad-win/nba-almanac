@@ -1,0 +1,180 @@
+{
+  "team": "Washington Wizards",
+  "slug": "washington-wizards",
+  "season": "2025-26",
+  "record": {
+    "wins": 17,
+    "losses": 65
+  },
+  "conference_rank": 15,
+  "division_rank": 5,
+  "off_rating": 108.2,
+  "def_rating": 119.7,
+  "net_rating": -11.5,
+  "pace": 104.0,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "CJ McCollum",
+      "value": 18.8
+    },
+    "rebounds_leader": {
+      "name": "Julian Reese",
+      "value": 10.5
+    },
+    "assists_leader": {
+      "name": "Trae Young",
+      "value": 6.2
+    },
+    "steals_leader": {
+      "name": "Kadary Richmond",
+      "value": 2.7
+    },
+    "blocks_leader": {
+      "name": "Alex Sarr",
+      "value": 2.0
+    }
+  },
+  "roster": [
+    {
+      "name": "Julian Reese",
+      "number": "nan",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Kyshawn George",
+      "number": "18",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Leaky Black",
+      "number": "12",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Bub Carrington",
+      "number": "7",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Alex Sarr",
+      "number": "20",
+      "position": "C",
+      "age": 21
+    },
+    {
+      "name": "Bilal Coulibaly",
+      "number": "0",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Tre Johnson",
+      "number": "12",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Will Riley",
+      "number": "27",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "Trae Young",
+      "number": "3",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Jamir Watkins",
+      "number": "5",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Jaden Hardy",
+      "number": "8",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Justin Champagnie",
+      "number": "9",
+      "position": "G-F",
+      "age": 24
+    },
+    {
+      "name": "Anthony Gill",
+      "number": "16",
+      "position": "F",
+      "age": 33
+    },
+    {
+      "name": "Sharife Cooper",
+      "number": "13",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Cam Whitmore",
+      "number": "1",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Tristan Vukcevic",
+      "number": "00",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "D'Angelo Russell",
+      "number": "5",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "Anthony Davis",
+      "number": "23",
+      "position": "F-C",
+      "age": 33
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 6,
+      "overall_pick": 6,
+      "player": "Tre Johnson",
+      "organization": "Texas"
+    },
+    {
+      "round": 1,
+      "pick": 18,
+      "overall_pick": 18,
+      "player": "Walter Clayton Jr.",
+      "organization": "Florida"
+    },
+    {
+      "round": 2,
+      "pick": 10,
+      "overall_pick": 40,
+      "player": "Micah Peavy",
+      "organization": "Georgetown"
+    },
+    {
+      "round": 2,
+      "pick": 13,
+      "overall_pick": 43,
+      "player": "Jamir Watkins",
+      "organization": "Florida State"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

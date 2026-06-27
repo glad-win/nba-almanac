@@ -1,0 +1,180 @@
+{
+  "team": "Orlando Magic",
+  "slug": "orlando-magic",
+  "season": "2023-24",
+  "record": {
+    "wins": 47,
+    "losses": 35
+  },
+  "conference_rank": 5,
+  "division_rank": 1,
+  "off_rating": 110.6,
+  "def_rating": 108.6,
+  "net_rating": 2.0,
+  "pace": 99.4,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Paolo Banchero",
+      "value": 22.6
+    },
+    "rebounds_leader": {
+      "name": "Paolo Banchero",
+      "value": 6.9
+    },
+    "assists_leader": {
+      "name": "Paolo Banchero",
+      "value": 5.4
+    },
+    "steals_leader": {
+      "name": "Jalen Suggs",
+      "value": 1.4
+    },
+    "blocks_leader": {
+      "name": "Goga Bitadze",
+      "value": 1.2
+    }
+  },
+  "roster": [
+    {
+      "name": "Paolo Banchero",
+      "number": "5",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Franz Wagner",
+      "number": "22",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Jalen Suggs",
+      "number": "4",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Wendell Carter Jr.",
+      "number": "34",
+      "position": "C-F",
+      "age": 25
+    },
+    {
+      "name": "Gary Harris",
+      "number": "14",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Cole Anthony",
+      "number": "50",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Markelle Fultz",
+      "number": "20",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Moritz Wagner",
+      "number": "21",
+      "position": "F-C",
+      "age": 27
+    },
+    {
+      "name": "Joe Ingles",
+      "number": "7",
+      "position": "F-G",
+      "age": 36
+    },
+    {
+      "name": "Anthony Black",
+      "number": "0",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Jonathan Isaac",
+      "number": "1",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Goga Bitadze",
+      "number": "35",
+      "position": "C-F",
+      "age": 24
+    },
+    {
+      "name": "Caleb Houstan",
+      "number": "2",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Trevelin Queen",
+      "number": "12",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Chuma Okeke",
+      "number": "3",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Jett Howard",
+      "number": "13",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Admiral Schofield",
+      "number": "25",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Kevon Harris",
+      "number": "8",
+      "position": "G",
+      "age": 27
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 6,
+      "overall_pick": 6,
+      "player": "Anthony Black",
+      "organization": "Arkansas"
+    },
+    {
+      "round": 1,
+      "pick": 11,
+      "overall_pick": 11,
+      "player": "Jett Howard",
+      "organization": "Michigan"
+    },
+    {
+      "round": 2,
+      "pick": 6,
+      "overall_pick": 36,
+      "player": "Andre Jackson Jr.",
+      "organization": "Connecticut"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "First Round exit",
+    "series": [
+      {
+        "opponent": "CLE",
+        "result": "L 3-4"
+      }
+    ]
+  }
+}

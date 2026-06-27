@@ -1,0 +1,173 @@
+{
+  "team": "Utah Jazz",
+  "slug": "utah-jazz",
+  "season": "2025-26",
+  "record": {
+    "wins": 22,
+    "losses": 60
+  },
+  "conference_rank": 15,
+  "division_rank": 5,
+  "off_rating": 111.2,
+  "def_rating": 119.2,
+  "net_rating": -8.0,
+  "pace": 104.9,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Lauri Markkanen",
+      "value": 26.7
+    },
+    "rebounds_leader": {
+      "name": "Walker Kessler",
+      "value": 10.8
+    },
+    "assists_leader": {
+      "name": "Isaiah Collier",
+      "value": 7.2
+    },
+    "steals_leader": {
+      "name": "Bez Mbeng",
+      "value": 2.3
+    },
+    "blocks_leader": {
+      "name": "Walker Kessler",
+      "value": 1.8
+    }
+  },
+  "roster": [
+    {
+      "name": "Lauri Markkanen",
+      "number": "23",
+      "position": "F-C",
+      "age": 29
+    },
+    {
+      "name": "Keyonte George",
+      "number": "3",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Bez Mbeng",
+      "number": "21",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Walker Kessler",
+      "number": "24",
+      "position": "C",
+      "age": 24
+    },
+    {
+      "name": "Ace Bailey",
+      "number": "19",
+      "position": "F",
+      "age": 19
+    },
+    {
+      "name": "Jusuf Nurki\u0107",
+      "number": "30",
+      "position": "C",
+      "age": 31
+    },
+    {
+      "name": "John Konchar",
+      "number": "55",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "Isaiah Collier",
+      "number": "8",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Hayden Gray",
+      "number": "nan",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Cody Williams",
+      "number": "5",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Jaren Jackson Jr.",
+      "number": "20",
+      "position": "F-C",
+      "age": 26
+    },
+    {
+      "name": "Brice Sensabaugh",
+      "number": "28",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Kyle Filipowski",
+      "number": "22",
+      "position": "C",
+      "age": 22
+    },
+    {
+      "name": "Svi Mykhailiuk",
+      "number": "10",
+      "position": "G-F",
+      "age": 29
+    },
+    {
+      "name": "Elijah Harkless",
+      "number": "16",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Blake Hinson",
+      "number": "2",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Oscar Tshiebwe",
+      "number": "34",
+      "position": "F-C",
+      "age": 26
+    },
+    {
+      "name": "Kevin Love",
+      "number": "42",
+      "position": "F-C",
+      "age": 37
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 5,
+      "overall_pick": 5,
+      "player": "Ace Bailey",
+      "organization": "Rutgers"
+    },
+    {
+      "round": 1,
+      "pick": 21,
+      "overall_pick": 21,
+      "player": "Will Riley",
+      "organization": "Illinois"
+    },
+    {
+      "round": 2,
+      "pick": 23,
+      "overall_pick": 53,
+      "player": "John Tonje",
+      "organization": "Wisconsin"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

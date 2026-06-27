@@ -1,0 +1,170 @@
+{
+  "team": "Cleveland Cavaliers",
+  "slug": "cleveland-cavaliers",
+  "season": "2023-24",
+  "record": {
+    "wins": 48,
+    "losses": 34
+  },
+  "conference_rank": 4,
+  "division_rank": 2,
+  "off_rating": 112.8,
+  "def_rating": 110.4,
+  "net_rating": 2.4,
+  "pace": 99.2,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Donovan Mitchell",
+      "value": 26.6
+    },
+    "rebounds_leader": {
+      "name": "Jarrett Allen",
+      "value": 10.5
+    },
+    "assists_leader": {
+      "name": "Darius Garland",
+      "value": 6.5
+    },
+    "steals_leader": {
+      "name": "Donovan Mitchell",
+      "value": 1.8
+    },
+    "blocks_leader": {
+      "name": "Evan Mobley",
+      "value": 1.4
+    }
+  },
+  "roster": [
+    {
+      "name": "Donovan Mitchell",
+      "number": "45",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Darius Garland",
+      "number": "10",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Max Strus",
+      "number": "1",
+      "position": "G-F",
+      "age": 28
+    },
+    {
+      "name": "Jarrett Allen",
+      "number": "31",
+      "position": "C",
+      "age": 26
+    },
+    {
+      "name": "Evan Mobley",
+      "number": "4",
+      "position": "C",
+      "age": 23
+    },
+    {
+      "name": "Caris LeVert",
+      "number": "3",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Isaac Okoro",
+      "number": "35",
+      "position": "F-G",
+      "age": 23
+    },
+    {
+      "name": "Georges Niang",
+      "number": "20",
+      "position": "F",
+      "age": 31
+    },
+    {
+      "name": "Dean Wade",
+      "number": "32",
+      "position": "F-C",
+      "age": 27
+    },
+    {
+      "name": "Sam Merrill",
+      "number": "5",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Marcus Morris Sr.",
+      "number": "24",
+      "position": "F",
+      "age": 34
+    },
+    {
+      "name": "Craig Porter Jr.",
+      "number": "9",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Tristan Thompson",
+      "number": "13",
+      "position": "C-F",
+      "age": 33
+    },
+    {
+      "name": "Emoni Bates",
+      "number": "21",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "Ty Jerome",
+      "number": "2",
+      "position": "G-F",
+      "age": 26
+    },
+    {
+      "name": "Isaiah Mobley",
+      "number": "15",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Damian Jones",
+      "number": "30",
+      "position": "C",
+      "age": 29
+    },
+    {
+      "name": "Pete Nance",
+      "number": "8",
+      "position": "F",
+      "age": 24
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 2,
+      "pick": 19,
+      "overall_pick": 49,
+      "player": "Emoni Bates",
+      "organization": "Eastern Michigan"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Semifinals exit",
+    "series": [
+      {
+        "opponent": "BOS",
+        "result": "L 1-4"
+      },
+      {
+        "opponent": "ORL",
+        "result": "W 4-3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "team": "Los Angeles Lakers",
+  "slug": "los-angeles-lakers",
+  "season": "2025-26",
+  "record": {
+    "wins": 53,
+    "losses": 29
+  },
+  "conference_rank": 4,
+  "division_rank": 1,
+  "off_rating": 115.7,
+  "def_rating": 114.0,
+  "net_rating": 1.7,
+  "pace": 100.4,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Luka Don\u010di\u0107",
+      "value": 33.5
+    },
+    "rebounds_leader": {
+      "name": "Deandre Ayton",
+      "value": 8.0
+    },
+    "assists_leader": {
+      "name": "Luka Don\u010di\u0107",
+      "value": 8.3
+    },
+    "steals_leader": {
+      "name": "Luka Don\u010di\u0107",
+      "value": 1.6
+    },
+    "blocks_leader": {
+      "name": "Deandre Ayton",
+      "value": 1.0
+    }
+  },
+  "roster": [
+    {
+      "name": "Luka Don\u010di\u0107",
+      "number": "77",
+      "position": "F-G",
+      "age": 27
+    },
+    {
+      "name": "Austin Reaves",
+      "number": "15",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "LeBron James",
+      "number": "23",
+      "position": "F",
+      "age": 41
+    },
+    {
+      "name": "Marcus Smart",
+      "number": "36",
+      "position": "G",
+      "age": 32
+    },
+    {
+      "name": "Rui Hachimura",
+      "number": "28",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Deandre Ayton",
+      "number": "5",
+      "position": "C",
+      "age": 27
+    },
+    {
+      "name": "Jake LaRavia",
+      "number": "12",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Luke Kennard",
+      "number": "10",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "Jaxson Hayes",
+      "number": "11",
+      "position": "C-F",
+      "age": 26
+    },
+    {
+      "name": "Jarred Vanderbilt",
+      "number": "2",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Nick Smith Jr.",
+      "number": "20",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Maxi Kleber",
+      "number": "14",
+      "position": "F",
+      "age": 34
+    },
+    {
+      "name": "Dalton Knecht",
+      "number": "4",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Bronny James",
+      "number": "9",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Drew Timme",
+      "number": "17",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Adou Thiero",
+      "number": "1",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Chris Ma\u00f1on",
+      "number": "30",
+      "position": "G",
+      "age": 24
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 2,
+      "pick": 25,
+      "overall_pick": 55,
+      "player": "Lachlan Olbrich",
+      "organization": "Illawarra (Australia)"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Semifinals exit",
+    "series": [
+      {
+        "opponent": "OKC",
+        "result": "L 0-4"
+      },
+      {
+        "opponent": "HOU",
+        "result": "W 4-2"
+      }
+    ]
+  }
+}

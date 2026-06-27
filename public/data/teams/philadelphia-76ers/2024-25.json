@@ -1,0 +1,166 @@
+{
+  "team": "Philadelphia 76ers",
+  "slug": "philadelphia-76ers",
+  "season": "2024-25",
+  "record": {
+    "wins": 24,
+    "losses": 58
+  },
+  "conference_rank": 13,
+  "division_rank": 5,
+  "off_rating": 109.0,
+  "def_rating": 115.2,
+  "net_rating": -6.2,
+  "pace": 99.9,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Tyrese Maxey",
+      "value": 26.3
+    },
+    "rebounds_leader": {
+      "name": "Joel Embiid",
+      "value": 8.2
+    },
+    "assists_leader": {
+      "name": "Tyrese Maxey",
+      "value": 6.1
+    },
+    "steals_leader": {
+      "name": "Paul George",
+      "value": 1.8
+    },
+    "blocks_leader": {
+      "name": "Adem Bona",
+      "value": 1.2
+    }
+  },
+  "roster": [
+    {
+      "name": "Tyrese Maxey",
+      "number": "0",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Kelly Oubre Jr.",
+      "number": "9",
+      "position": "F-G",
+      "age": 29
+    },
+    {
+      "name": "Quentin Grimes",
+      "number": "5",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Paul George",
+      "number": "8",
+      "position": "F",
+      "age": 35
+    },
+    {
+      "name": "Joel Embiid",
+      "number": "21",
+      "position": "C-F",
+      "age": 31
+    },
+    {
+      "name": "Guerschon Yabusele",
+      "number": "28",
+      "position": "F",
+      "age": 29
+    },
+    {
+      "name": "Justin Edwards",
+      "number": "19",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Jared McCain",
+      "number": "20",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Jared Butler",
+      "number": "12",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Lonnie Walker IV",
+      "number": "16",
+      "position": "G-F",
+      "age": 26
+    },
+    {
+      "name": "Jalen Hood-Schifino",
+      "number": "17",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Eric Gordon",
+      "number": "23",
+      "position": "G",
+      "age": 36
+    },
+    {
+      "name": "Andre Drummond",
+      "number": "1",
+      "position": "C",
+      "age": 31
+    },
+    {
+      "name": "Kyle Lowry",
+      "number": "7",
+      "position": "G",
+      "age": 39
+    },
+    {
+      "name": "Ricky Council IV",
+      "number": "14",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Adem Bona",
+      "number": "30",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Alex Reese",
+      "number": "65",
+      "position": "F-C",
+      "age": 26
+    },
+    {
+      "name": "Jeff Dowtin Jr.",
+      "number": "11",
+      "position": "G",
+      "age": 28
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 16,
+      "overall_pick": 16,
+      "player": "Jared McCain",
+      "organization": "Duke"
+    },
+    {
+      "round": 2,
+      "pick": 11,
+      "overall_pick": 41,
+      "player": "Adem Bona",
+      "organization": "California-Los Angeles"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

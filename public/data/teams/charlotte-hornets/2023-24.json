@@ -1,0 +1,187 @@
+{
+  "team": "Charlotte Hornets",
+  "slug": "charlotte-hornets",
+  "season": "2023-24",
+  "record": {
+    "wins": 21,
+    "losses": 61
+  },
+  "conference_rank": 13,
+  "division_rank": 4,
+  "off_rating": 107.1,
+  "def_rating": 117.4,
+  "net_rating": -10.3,
+  "pace": 99.3,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "LaMelo Ball",
+      "value": 23.9
+    },
+    "rebounds_leader": {
+      "name": "Mark Williams",
+      "value": 9.7
+    },
+    "assists_leader": {
+      "name": "LaMelo Ball",
+      "value": 8.0
+    },
+    "steals_leader": {
+      "name": "LaMelo Ball",
+      "value": 1.8
+    },
+    "blocks_leader": {
+      "name": "Mark Williams",
+      "value": 1.1
+    }
+  },
+  "roster": [
+    {
+      "name": "Miles Bridges",
+      "number": "0",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "LaMelo Ball",
+      "number": "1",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Brandon Miller",
+      "number": "24",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Tre Mann",
+      "number": "23",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Grant Williams",
+      "number": "2",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Vasilije Micic",
+      "number": "22",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "Cody Martin",
+      "number": "11",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Mark Williams",
+      "number": "5",
+      "position": "C",
+      "age": 22
+    },
+    {
+      "name": "Nick Richards",
+      "number": "4",
+      "position": "C",
+      "age": 26
+    },
+    {
+      "name": "Davis Bertans",
+      "number": "9",
+      "position": "F",
+      "age": 31
+    },
+    {
+      "name": "Seth Curry",
+      "number": "30",
+      "position": "G",
+      "age": 33
+    },
+    {
+      "name": "Aleksej Pokusevski",
+      "number": "17",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Bryce McGowens",
+      "number": "7",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Nick Smith Jr.",
+      "number": "8",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Marques Bolden",
+      "number": "12",
+      "position": "C",
+      "age": 26
+    },
+    {
+      "name": "JT Thor",
+      "number": "21",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Leaky Black",
+      "number": "12",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Amari Bailey",
+      "number": "10",
+      "position": "G",
+      "age": 20
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 2,
+      "overall_pick": 2,
+      "player": "Brandon Miller",
+      "organization": "Alabama"
+    },
+    {
+      "round": 1,
+      "pick": 27,
+      "overall_pick": 27,
+      "player": "Nick Smith Jr.",
+      "organization": "Arkansas"
+    },
+    {
+      "round": 2,
+      "pick": 4,
+      "overall_pick": 34,
+      "player": "Colby Jones",
+      "organization": "Xavier"
+    },
+    {
+      "round": 2,
+      "pick": 9,
+      "overall_pick": 39,
+      "player": "Mouhamed Gueye",
+      "organization": "Washington State"
+    },
+    {
+      "round": 2,
+      "pick": 11,
+      "overall_pick": 41,
+      "player": "Amari Bailey",
+      "organization": "California-Los Angeles"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

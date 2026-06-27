@@ -1,0 +1,166 @@
+{
+  "team": "Los Angeles Clippers",
+  "slug": "los-angeles-clippers",
+  "season": "2024-25",
+  "record": {
+    "wins": 50,
+    "losses": 32
+  },
+  "conference_rank": 5,
+  "division_rank": 2,
+  "off_rating": 112.4,
+  "def_rating": 107.8,
+  "net_rating": 4.6,
+  "pace": 99.8,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "James Harden",
+      "value": 22.8
+    },
+    "rebounds_leader": {
+      "name": "Ivica Zubac",
+      "value": 12.6
+    },
+    "assists_leader": {
+      "name": "James Harden",
+      "value": 8.7
+    },
+    "steals_leader": {
+      "name": "Kris Dunn",
+      "value": 1.7
+    },
+    "blocks_leader": {
+      "name": "Ivica Zubac",
+      "value": 1.1
+    }
+  },
+  "roster": [
+    {
+      "name": "James Harden",
+      "number": "1",
+      "position": "G",
+      "age": 35
+    },
+    {
+      "name": "Ivica Zubac",
+      "number": "40",
+      "position": "C",
+      "age": 28
+    },
+    {
+      "name": "Norman Powell",
+      "number": "24",
+      "position": "G",
+      "age": 32
+    },
+    {
+      "name": "Kawhi Leonard",
+      "number": "2",
+      "position": "F",
+      "age": 34
+    },
+    {
+      "name": "Bogdan Bogdanovi\u0107",
+      "number": "10",
+      "position": "G",
+      "age": 32
+    },
+    {
+      "name": "Amir Coffey",
+      "number": "7",
+      "position": "G-F",
+      "age": 28
+    },
+    {
+      "name": "Derrick Jones Jr.",
+      "number": "55",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Kris Dunn",
+      "number": "8",
+      "position": "G",
+      "age": 31
+    },
+    {
+      "name": "Nicolas Batum",
+      "number": "33",
+      "position": "G-F",
+      "age": 36
+    },
+    {
+      "name": "Ben Simmons",
+      "number": "25",
+      "position": "G-F",
+      "age": 28
+    },
+    {
+      "name": "Jordan Miller",
+      "number": "11",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Drew Eubanks",
+      "number": "15",
+      "position": "F-C",
+      "age": 28
+    },
+    {
+      "name": "Kobe Brown",
+      "number": "21",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Patty Mills",
+      "number": "88",
+      "position": "G",
+      "age": 36
+    },
+    {
+      "name": "Cam Christie",
+      "number": "12",
+      "position": "G",
+      "age": 19
+    },
+    {
+      "name": "Trentyn Flowers",
+      "number": "9",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "Patrick Baldwin Jr.",
+      "number": "23",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Seth Lundy",
+      "number": "5",
+      "position": "G-F",
+      "age": 25
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 2,
+      "pick": 16,
+      "overall_pick": 46,
+      "player": "Cam Christie",
+      "organization": "Minnesota"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "First Round exit",
+    "series": [
+      {
+        "opponent": "DEN",
+        "result": "L 3-4"
+      }
+    ]
+  }
+}

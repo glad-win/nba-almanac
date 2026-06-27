@@ -1,0 +1,173 @@
+{
+  "team": "Los Angeles Clippers",
+  "slug": "los-angeles-clippers",
+  "season": "2023-24",
+  "record": {
+    "wins": 51,
+    "losses": 31
+  },
+  "conference_rank": 4,
+  "division_rank": 1,
+  "off_rating": 116.1,
+  "def_rating": 112.8,
+  "net_rating": 3.3,
+  "pace": 99.4,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Kawhi Leonard",
+      "value": 23.7
+    },
+    "rebounds_leader": {
+      "name": "Ivica Zubac",
+      "value": 9.2
+    },
+    "assists_leader": {
+      "name": "James Harden",
+      "value": 8.5
+    },
+    "steals_leader": {
+      "name": "Robert Covington",
+      "value": 2.0
+    },
+    "blocks_leader": {
+      "name": "Nicolas Batum",
+      "value": 1.3
+    }
+  },
+  "roster": [
+    {
+      "name": "James Harden",
+      "number": "1",
+      "position": "G",
+      "age": 34
+    },
+    {
+      "name": "Kawhi Leonard",
+      "number": "2",
+      "position": "F",
+      "age": 33
+    },
+    {
+      "name": "Paul George",
+      "number": "13",
+      "position": "F",
+      "age": 34
+    },
+    {
+      "name": "Ivica Zubac",
+      "number": "40",
+      "position": "C",
+      "age": 27
+    },
+    {
+      "name": "Norman Powell",
+      "number": "24",
+      "position": "G",
+      "age": 31
+    },
+    {
+      "name": "Terance Mann",
+      "number": "14",
+      "position": "G-F",
+      "age": 27
+    },
+    {
+      "name": "Russell Westbrook",
+      "number": "0",
+      "position": "G",
+      "age": 35
+    },
+    {
+      "name": "Amir Coffey",
+      "number": "7",
+      "position": "G-F",
+      "age": 27
+    },
+    {
+      "name": "Daniel Theis",
+      "number": "10",
+      "position": "F-C",
+      "age": 32
+    },
+    {
+      "name": "P.J. Tucker",
+      "number": "17",
+      "position": "F",
+      "age": 39
+    },
+    {
+      "name": "Mason Plumlee",
+      "number": "44",
+      "position": "F-C",
+      "age": 34
+    },
+    {
+      "name": "Bones Hyland",
+      "number": "5",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Brandon Boston",
+      "number": "4",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Kobe Brown",
+      "number": "21",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Xavier Moon",
+      "number": "22",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Moussa Diabat\u00e9",
+      "number": "25",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Jordan Miller",
+      "number": "11",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Kai Jones",
+      "number": "23",
+      "position": "C-F",
+      "age": 23
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 30,
+      "overall_pick": 30,
+      "player": "Kobe Brown",
+      "organization": "Missouri"
+    },
+    {
+      "round": 2,
+      "pick": 18,
+      "overall_pick": 48,
+      "player": "Jordan Miller",
+      "organization": "Miami (FL)"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "First Round exit",
+    "series": [
+      {
+        "opponent": "DAL",
+        "result": "L 2-4"
+      }
+    ]
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "team": "San Antonio Spurs",
+  "slug": "san-antonio-spurs",
+  "season": "2024-25",
+  "record": {
+    "wins": 34,
+    "losses": 48
+  },
+  "conference_rank": 13,
+  "division_rank": 4,
+  "off_rating": 111.7,
+  "def_rating": 114.4,
+  "net_rating": -2.7,
+  "pace": 101.7,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Victor Wembanyama",
+      "value": 24.3
+    },
+    "rebounds_leader": {
+      "name": "Victor Wembanyama",
+      "value": 11.0
+    },
+    "assists_leader": {
+      "name": "Chris Paul",
+      "value": 7.4
+    },
+    "steals_leader": {
+      "name": "De'Aaron Fox",
+      "value": 1.5
+    },
+    "blocks_leader": {
+      "name": "Victor Wembanyama",
+      "value": 3.8
+    }
+  },
+  "roster": [
+    {
+      "name": "De'Aaron Fox",
+      "number": "4",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Victor Wembanyama",
+      "number": "1",
+      "position": "F-C",
+      "age": 21
+    },
+    {
+      "name": "Devin Vassell",
+      "number": "24",
+      "position": "G-F",
+      "age": 24
+    },
+    {
+      "name": "Chris Paul",
+      "number": "3",
+      "position": "G",
+      "age": 40
+    },
+    {
+      "name": "Harrison Barnes",
+      "number": "40",
+      "position": "F",
+      "age": 33
+    },
+    {
+      "name": "Stephon Castle",
+      "number": "5",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Jeremy Sochan",
+      "number": "10",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Keldon Johnson",
+      "number": "0",
+      "position": "F-G",
+      "age": 25
+    },
+    {
+      "name": "Julian Champagnie",
+      "number": "30",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Bismack Biyombo",
+      "number": "15",
+      "position": "C",
+      "age": 32
+    },
+    {
+      "name": "Blake Wesley",
+      "number": "14",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Sandro Mamukelashvili",
+      "number": "54",
+      "position": "F-C",
+      "age": 26
+    },
+    {
+      "name": "Charles Bassey",
+      "number": "28",
+      "position": "C-F",
+      "age": 24
+    },
+    {
+      "name": "Malaki Branham",
+      "number": "22",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Harrison Ingram",
+      "number": "55",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Jordan McLaughlin",
+      "number": "11",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Riley Minix",
+      "number": "27",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "David Duke Jr.",
+      "number": "7",
+      "position": "G",
+      "age": 25
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 4,
+      "overall_pick": 4,
+      "player": "Stephon Castle",
+      "organization": "Connecticut"
+    },
+    {
+      "round": 1,
+      "pick": 8,
+      "overall_pick": 8,
+      "player": "Rob Dillingham",
+      "organization": "Kentucky"
+    },
+    {
+      "round": 2,
+      "pick": 5,
+      "overall_pick": 35,
+      "player": "Johnny Furphy",
+      "organization": "Kansas"
+    },
+    {
+      "round": 2,
+      "pick": 18,
+      "overall_pick": 48,
+      "player": "Harrison Ingram",
+      "organization": "North Carolina"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

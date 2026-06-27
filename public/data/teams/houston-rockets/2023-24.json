@@ -1,0 +1,166 @@
+{
+  "team": "Houston Rockets",
+  "slug": "houston-rockets",
+  "season": "2023-24",
+  "record": {
+    "wins": 41,
+    "losses": 41
+  },
+  "conference_rank": 11,
+  "division_rank": 3,
+  "off_rating": 111.5,
+  "def_rating": 110.4,
+  "net_rating": 1.1,
+  "pace": 101.6,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Alperen Sengun",
+      "value": 21.1
+    },
+    "rebounds_leader": {
+      "name": "Alperen Sengun",
+      "value": 9.3
+    },
+    "assists_leader": {
+      "name": "Fred VanVleet",
+      "value": 8.1
+    },
+    "steals_leader": {
+      "name": "Fred VanVleet",
+      "value": 1.4
+    },
+    "blocks_leader": {
+      "name": "Tari Eason",
+      "value": 0.9
+    }
+  },
+  "roster": [
+    {
+      "name": "Fred VanVleet",
+      "number": "5",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "Alperen Sengun",
+      "number": "28",
+      "position": "C",
+      "age": 21
+    },
+    {
+      "name": "Jabari Smith Jr.",
+      "number": "10",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Jalen Green",
+      "number": "4",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Dillon Brooks",
+      "number": "9",
+      "position": "G-F",
+      "age": 28
+    },
+    {
+      "name": "Amen Thompson",
+      "number": "1",
+      "position": "G-F",
+      "age": 21
+    },
+    {
+      "name": "Tari Eason",
+      "number": "17",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Cam Whitmore",
+      "number": "7",
+      "position": "F",
+      "age": 19
+    },
+    {
+      "name": "Jeff Green",
+      "number": "32",
+      "position": "F",
+      "age": 37
+    },
+    {
+      "name": "Aaron Holiday",
+      "number": "0",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Jae'Sean Tate",
+      "number": "8",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Jock Landale",
+      "number": "2",
+      "position": "C",
+      "age": 28
+    },
+    {
+      "name": "Reggie Bullock Jr.",
+      "number": "25",
+      "position": "G-F",
+      "age": 33
+    },
+    {
+      "name": "Nate Williams",
+      "number": "19",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Boban Marjanovic",
+      "number": "51",
+      "position": "C",
+      "age": 35
+    },
+    {
+      "name": "Nate Hinton",
+      "number": "14",
+      "position": "G-F",
+      "age": 25
+    },
+    {
+      "name": "Jermaine Samuels Jr.",
+      "number": "00",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Steven Adams",
+      "number": "12",
+      "position": "C",
+      "age": 30
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 4,
+      "overall_pick": 4,
+      "player": "Amen Thompson",
+      "organization": "Overtime Elite"
+    },
+    {
+      "round": 1,
+      "pick": 20,
+      "overall_pick": 20,
+      "player": "Cam Whitmore",
+      "organization": "Villanova"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

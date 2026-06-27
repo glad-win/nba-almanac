@@ -1,0 +1,171 @@
+{
+  "team": "Philadelphia 76ers",
+  "slug": "philadelphia-76ers",
+  "season": "2025-26",
+  "record": {
+    "wins": 45,
+    "losses": 37
+  },
+  "conference_rank": 7,
+  "division_rank": 4,
+  "off_rating": 112.5,
+  "def_rating": 112.6,
+  "net_rating": -0.2,
+  "pace": 102.0,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Tyrese Maxey",
+      "value": 28.3
+    },
+    "rebounds_leader": {
+      "name": "Andre Drummond",
+      "value": 8.4
+    },
+    "assists_leader": {
+      "name": "Tyrese Maxey",
+      "value": 6.6
+    },
+    "steals_leader": {
+      "name": "Tyrese Maxey",
+      "value": 1.9
+    },
+    "blocks_leader": {
+      "name": "Adem Bona",
+      "value": 1.2
+    }
+  },
+  "roster": [
+    {
+      "name": "Tyrese Maxey",
+      "number": "0",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "VJ Edgecombe",
+      "number": "77",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Joel Embiid",
+      "number": "21",
+      "position": "C-F",
+      "age": 32
+    },
+    {
+      "name": "Kelly Oubre Jr.",
+      "number": "9",
+      "position": "F-G",
+      "age": 30
+    },
+    {
+      "name": "Paul George",
+      "number": "8",
+      "position": "F",
+      "age": 36
+    },
+    {
+      "name": "Quentin Grimes",
+      "number": "5",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Dominick Barlow",
+      "number": "25",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Andre Drummond",
+      "number": "1",
+      "position": "C",
+      "age": 32
+    },
+    {
+      "name": "Adem Bona",
+      "number": "30",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Trendon Watford",
+      "number": "12",
+      "position": "G-F",
+      "age": 25
+    },
+    {
+      "name": "Justin Edwards",
+      "number": "11",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "MarJon Beauchamp",
+      "number": "16",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Dalen Terry",
+      "number": "14",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Jabari Walker",
+      "number": "33",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Tyrese Martin",
+      "number": "23",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Kyle Lowry",
+      "number": "7",
+      "position": "G",
+      "age": 40
+    },
+    {
+      "name": "Johni Broome",
+      "number": "22",
+      "position": "F",
+      "age": 23
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 3,
+      "overall_pick": 3,
+      "player": "VJ Edgecombe",
+      "organization": "Baylor"
+    },
+    {
+      "round": 2,
+      "pick": 5,
+      "overall_pick": 35,
+      "player": "Johni Broome",
+      "organization": "Auburn"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Semifinals exit",
+    "series": [
+      {
+        "opponent": "NYK",
+        "result": "L 0-4"
+      },
+      {
+        "opponent": "BOS",
+        "result": "W 4-3"
+      }
+    ]
+  }
+}

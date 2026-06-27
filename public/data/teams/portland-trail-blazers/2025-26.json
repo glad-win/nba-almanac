@@ -1,0 +1,166 @@
+{
+  "team": "Portland Trail Blazers",
+  "slug": "portland-trail-blazers",
+  "season": "2025-26",
+  "record": {
+    "wins": 42,
+    "losses": 40
+  },
+  "conference_rank": 8,
+  "division_rank": 4,
+  "off_rating": 110.6,
+  "def_rating": 110.9,
+  "net_rating": -0.3,
+  "pace": 104.0,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Deni Avdija",
+      "value": 24.2
+    },
+    "rebounds_leader": {
+      "name": "Donovan Clingan",
+      "value": 11.6
+    },
+    "assists_leader": {
+      "name": "Deni Avdija",
+      "value": 6.7
+    },
+    "steals_leader": {
+      "name": "Matisse Thybulle",
+      "value": 2.0
+    },
+    "blocks_leader": {
+      "name": "Donovan Clingan",
+      "value": 1.7
+    }
+  },
+  "roster": [
+    {
+      "name": "Deni Avdija",
+      "number": "8",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Toumani Camara",
+      "number": "33",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Jerami Grant",
+      "number": "9",
+      "position": "F",
+      "age": 32
+    },
+    {
+      "name": "Jrue Holiday",
+      "number": "5",
+      "position": "G",
+      "age": 36
+    },
+    {
+      "name": "Shaedon Sharpe",
+      "number": "17",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Donovan Clingan",
+      "number": "23",
+      "position": "C",
+      "age": 22
+    },
+    {
+      "name": "Scoot Henderson",
+      "number": "00",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Kris Murray",
+      "number": "24",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Caleb Love",
+      "number": "2",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "V\u00edt Krej\u010d\u00ed",
+      "number": "27",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Sidy Cissoko",
+      "number": "91",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Robert Williams III",
+      "number": "35",
+      "position": "C-F",
+      "age": 28
+    },
+    {
+      "name": "Matisse Thybulle",
+      "number": "4",
+      "position": "G-F",
+      "age": 29
+    },
+    {
+      "name": "Blake Wesley",
+      "number": "1",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Yang Hansen",
+      "number": "16",
+      "position": "C",
+      "age": 20
+    },
+    {
+      "name": "Chris Youngblood",
+      "number": "3",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Jayson Kent",
+      "number": "nan",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Damian Lillard",
+      "number": "0",
+      "position": "G",
+      "age": 35
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 11,
+      "overall_pick": 11,
+      "player": "Cedric Coward",
+      "organization": "Washington State"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "First Round exit",
+    "series": [
+      {
+        "opponent": "SAS",
+        "result": "L 1-4"
+      }
+    ]
+  }
+}

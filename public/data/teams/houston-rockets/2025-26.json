@@ -1,0 +1,167 @@
+{
+  "team": "Houston Rockets",
+  "slug": "houston-rockets",
+  "season": "2025-26",
+  "record": {
+    "wins": 52,
+    "losses": 30
+  },
+  "conference_rank": 5,
+  "division_rank": 2,
+  "off_rating": 114.8,
+  "def_rating": 109.6,
+  "net_rating": 5.2,
+  "pace": 99.3,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Kevin Durant",
+      "value": 26.0
+    },
+    "rebounds_leader": {
+      "name": "Alperen Sengun",
+      "value": 8.9
+    },
+    "assists_leader": {
+      "name": "Alperen Sengun",
+      "value": 6.2
+    },
+    "steals_leader": {
+      "name": "Amen Thompson",
+      "value": 1.5
+    },
+    "blocks_leader": {
+      "name": "Alperen Sengun",
+      "value": 1.1
+    }
+  },
+  "roster": [
+    {
+      "name": "Amen Thompson",
+      "number": "1",
+      "position": "G-F",
+      "age": 23
+    },
+    {
+      "name": "Kevin Durant",
+      "number": "7",
+      "position": "F",
+      "age": 37
+    },
+    {
+      "name": "Jabari Smith Jr.",
+      "number": "10",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Alperen Sengun",
+      "number": "28",
+      "position": "C",
+      "age": 23
+    },
+    {
+      "name": "Reed Sheppard",
+      "number": "15",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Tari Eason",
+      "number": "17",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Steven Adams",
+      "number": "12",
+      "position": "C",
+      "age": 32
+    },
+    {
+      "name": "Josh Okogie",
+      "number": "20",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Dorian Finney-Smith",
+      "number": "2",
+      "position": "F",
+      "age": 33
+    },
+    {
+      "name": "Aaron Holiday",
+      "number": "0",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Clint Capela",
+      "number": "30",
+      "position": "C",
+      "age": 32
+    },
+    {
+      "name": "Tristen Newton",
+      "number": "13",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Jae'Sean Tate",
+      "number": "8",
+      "position": "F",
+      "age": 30
+    },
+    {
+      "name": "JD Davison",
+      "number": "4",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Isaiah Crawford",
+      "number": "27",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Jeff Green",
+      "number": "32",
+      "position": "F",
+      "age": 39
+    },
+    {
+      "name": "Fred VanVleet",
+      "number": "5",
+      "position": "G",
+      "age": 32
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 10,
+      "overall_pick": 10,
+      "player": "Khaman Maluach",
+      "organization": "Duke"
+    },
+    {
+      "round": 2,
+      "pick": 29,
+      "overall_pick": 59,
+      "player": "Jahmai Mashack",
+      "organization": "Tennessee"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "First Round exit",
+    "series": [
+      {
+        "opponent": "LAL",
+        "result": "L 2-4"
+      }
+    ]
+  }
+}

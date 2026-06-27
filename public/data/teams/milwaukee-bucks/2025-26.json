@@ -1,0 +1,153 @@
+{
+  "team": "Milwaukee Bucks",
+  "slug": "milwaukee-bucks",
+  "season": "2025-26",
+  "record": {
+    "wins": 32,
+    "losses": 50
+  },
+  "conference_rank": 11,
+  "division_rank": 3,
+  "off_rating": 110.4,
+  "def_rating": 116.6,
+  "net_rating": -6.2,
+  "pace": 99.8,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Giannis Antetokounmpo",
+      "value": 27.6
+    },
+    "rebounds_leader": {
+      "name": "Giannis Antetokounmpo",
+      "value": 9.8
+    },
+    "assists_leader": {
+      "name": "Kevin Porter Jr.",
+      "value": 7.4
+    },
+    "steals_leader": {
+      "name": "Kevin Porter Jr.",
+      "value": 2.2
+    },
+    "blocks_leader": {
+      "name": "Myles Turner",
+      "value": 1.6
+    }
+  },
+  "roster": [
+    {
+      "name": "Kevin Porter Jr.",
+      "number": "7",
+      "position": "G-F",
+      "age": 26
+    },
+    {
+      "name": "Ryan Rollins",
+      "number": "13",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "AJ Green",
+      "number": "20",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Giannis Antetokounmpo",
+      "number": "34",
+      "position": "F",
+      "age": 31
+    },
+    {
+      "name": "Myles Turner",
+      "number": "3",
+      "position": "C-F",
+      "age": 30
+    },
+    {
+      "name": "Ousmane Dieng",
+      "number": "21",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Kyle Kuzma",
+      "number": "18",
+      "position": "F",
+      "age": 30
+    },
+    {
+      "name": "Cormac Ryan",
+      "number": "30",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Bobby Portis",
+      "number": "9",
+      "position": "F",
+      "age": 31
+    },
+    {
+      "name": "Taurean Prince",
+      "number": "12",
+      "position": "F",
+      "age": 32
+    },
+    {
+      "name": "Gary Trent Jr.",
+      "number": "5",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Jericho Sims",
+      "number": "00",
+      "position": "C",
+      "age": 27
+    },
+    {
+      "name": "Pete Nance",
+      "number": "35",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Gary Harris",
+      "number": "11",
+      "position": "G",
+      "age": 31
+    },
+    {
+      "name": "Andre Jackson Jr.",
+      "number": "44",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Thanasis Antetokounmpo",
+      "number": "43",
+      "position": "F",
+      "age": 33
+    },
+    {
+      "name": "Alex Antetokounmpo",
+      "number": "29",
+      "position": "F",
+      "age": 24
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 2,
+      "pick": 17,
+      "overall_pick": 47,
+      "player": "Bogoljub Markovic",
+      "organization": "KK Mega Leks (Serbia)"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "team": "Toronto Raptors",
+  "slug": "toronto-raptors",
+  "season": "2025-26",
+  "record": {
+    "wins": 46,
+    "losses": 36
+  },
+  "conference_rank": 5,
+  "division_rank": 3,
+  "off_rating": 113.0,
+  "def_rating": 110.2,
+  "net_rating": 2.8,
+  "pace": 101.0,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Brandon Ingram",
+      "value": 21.5
+    },
+    "rebounds_leader": {
+      "name": "Scottie Barnes",
+      "value": 7.5
+    },
+    "assists_leader": {
+      "name": "Immanuel Quickley",
+      "value": 5.9
+    },
+    "steals_leader": {
+      "name": "Scottie Barnes",
+      "value": 1.4
+    },
+    "blocks_leader": {
+      "name": "Scottie Barnes",
+      "value": 1.5
+    }
+  },
+  "roster": [
+    {
+      "name": "Brandon Ingram",
+      "number": "3",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Scottie Barnes",
+      "number": "4",
+      "position": "F-G",
+      "age": 24
+    },
+    {
+      "name": "Immanuel Quickley",
+      "number": "5",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "RJ Barrett",
+      "number": "9",
+      "position": "F-G",
+      "age": 26
+    },
+    {
+      "name": "Jakob Poeltl",
+      "number": "19",
+      "position": "C",
+      "age": 30
+    },
+    {
+      "name": "Jamal Shead",
+      "number": "23",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Collin Murray-Boyles",
+      "number": "12",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Sandro Mamukelashvili",
+      "number": "54",
+      "position": "F-C",
+      "age": 27
+    },
+    {
+      "name": "Ja'Kobe Walter",
+      "number": "14",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Gradey Dick",
+      "number": "1",
+      "position": "G-F",
+      "age": 22
+    },
+    {
+      "name": "A.J. Lawson",
+      "number": "0",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Jamison Battle",
+      "number": "77",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Chucky Hepburn",
+      "number": "24",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Alijah Martin",
+      "number": "55",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Jonathan Mogbo",
+      "number": "2",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Trayce Jackson-Davis",
+      "number": "32",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Garrett Temple",
+      "number": "17",
+      "position": "G-F",
+      "age": 40
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 9,
+      "overall_pick": 9,
+      "player": "Collin Murray-Boyles",
+      "organization": "South Carolina"
+    },
+    {
+      "round": 2,
+      "pick": 9,
+      "overall_pick": 39,
+      "player": "Alijah Martin",
+      "organization": "Florida"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "First Round exit",
+    "series": [
+      {
+        "opponent": "CLE",
+        "result": "L 3-4"
+      }
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "team": "Portland Trail Blazers",
+  "slug": "portland-trail-blazers",
+  "season": "2023-24",
+  "record": {
+    "wins": 21,
+    "losses": 61
+  },
+  "conference_rank": 15,
+  "division_rank": 5,
+  "off_rating": 105.0,
+  "def_rating": 113.9,
+  "net_rating": -8.9,
+  "pace": 100.3,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Anfernee Simons",
+      "value": 22.6
+    },
+    "rebounds_leader": {
+      "name": "Deandre Ayton",
+      "value": 11.1
+    },
+    "assists_leader": {
+      "name": "Anfernee Simons",
+      "value": 5.5
+    },
+    "steals_leader": {
+      "name": "Matisse Thybulle",
+      "value": 1.7
+    },
+    "blocks_leader": {
+      "name": "Robert Williams III",
+      "value": 1.2
+    }
+  },
+  "roster": [
+    {
+      "name": "Anfernee Simons",
+      "number": "1",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Jerami Grant",
+      "number": "9",
+      "position": "F",
+      "age": 30
+    },
+    {
+      "name": "Shaedon Sharpe",
+      "number": "17",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Deandre Ayton",
+      "number": "2",
+      "position": "C",
+      "age": 25
+    },
+    {
+      "name": "Dalano Banton",
+      "number": "5",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Malcolm Brogdon",
+      "number": "11",
+      "position": "G",
+      "age": 31
+    },
+    {
+      "name": "Scoot Henderson",
+      "number": "00",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Toumani Camara",
+      "number": "33",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Jabari Walker",
+      "number": "34",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Matisse Thybulle",
+      "number": "4",
+      "position": "G-F",
+      "age": 27
+    },
+    {
+      "name": "Kris Murray",
+      "number": "8",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Robert Williams III",
+      "number": "35",
+      "position": "C-F",
+      "age": 26
+    },
+    {
+      "name": "Duop Reath",
+      "number": "26",
+      "position": "C",
+      "age": 28
+    },
+    {
+      "name": "Ashton Hagans",
+      "number": "19",
+      "position": "G-F",
+      "age": 24
+    },
+    {
+      "name": "Rayan Rupert",
+      "number": "72",
+      "position": "G-F",
+      "age": 20
+    },
+    {
+      "name": "Justin Minaya",
+      "number": "24",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Ibou Badji",
+      "number": "41",
+      "position": "C",
+      "age": 21
+    },
+    {
+      "name": "Moses Brown",
+      "number": "10",
+      "position": "C",
+      "age": 24
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 3,
+      "overall_pick": 3,
+      "player": "Scoot Henderson",
+      "organization": "Ignite (G League)"
+    },
+    {
+      "round": 1,
+      "pick": 23,
+      "overall_pick": 23,
+      "player": "Kris Murray",
+      "organization": "Iowa"
+    },
+    {
+      "round": 2,
+      "pick": 13,
+      "overall_pick": 43,
+      "player": "Rayan Rupert",
+      "organization": "Breakers (New Zealand)"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "team": "Golden State Warriors",
+  "slug": "golden-state-warriors",
+  "season": "2025-26",
+  "record": {
+    "wins": 37,
+    "losses": 45
+  },
+  "conference_rank": 10,
+  "division_rank": 4,
+  "off_rating": 112.0,
+  "def_rating": 112.5,
+  "net_rating": -0.5,
+  "pace": 101.7,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Stephen Curry",
+      "value": 26.6
+    },
+    "rebounds_leader": {
+      "name": "Charles Bassey",
+      "value": 7.2
+    },
+    "assists_leader": {
+      "name": "Draymond Green",
+      "value": 5.5
+    },
+    "steals_leader": {
+      "name": "De'Anthony Melton",
+      "value": 1.6
+    },
+    "blocks_leader": {
+      "name": "Charles Bassey",
+      "value": 1.4
+    }
+  },
+  "roster": [
+    {
+      "name": "Jimmy Butler III",
+      "number": "10",
+      "position": "F",
+      "age": 36
+    },
+    {
+      "name": "Stephen Curry",
+      "number": "30",
+      "position": "G",
+      "age": 38
+    },
+    {
+      "name": "Brandin Podziemski",
+      "number": "2",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Draymond Green",
+      "number": "23",
+      "position": "F",
+      "age": 36
+    },
+    {
+      "name": "Moses Moody",
+      "number": "4",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Kristaps Porzi\u0146\u0123is",
+      "number": "7",
+      "position": "F-C",
+      "age": 30
+    },
+    {
+      "name": "De'Anthony Melton",
+      "number": "8",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Al Horford",
+      "number": "20",
+      "position": "C-F",
+      "age": 40
+    },
+    {
+      "name": "Gui Santos",
+      "number": "15",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Charles Bassey",
+      "number": "28",
+      "position": "C-F",
+      "age": 25
+    },
+    {
+      "name": "Will Richard",
+      "number": "3",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Pat Spencer",
+      "number": "61",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Quinten Post",
+      "number": "21",
+      "position": "C",
+      "age": 26
+    },
+    {
+      "name": "Nate Williams",
+      "number": "19",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "LJ Cryer",
+      "number": "18",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Gary Payton II",
+      "number": "0",
+      "position": "G",
+      "age": 33
+    },
+    {
+      "name": "Seth Curry",
+      "number": "31",
+      "position": "G",
+      "age": 35
+    },
+    {
+      "name": "Malevy Leons",
+      "number": "33",
+      "position": "F",
+      "age": 26
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 2,
+      "pick": 11,
+      "overall_pick": 41,
+      "player": "Koby Brea",
+      "organization": "Kentucky"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

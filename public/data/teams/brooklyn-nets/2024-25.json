@@ -1,0 +1,151 @@
+{
+  "team": "Brooklyn Nets",
+  "slug": "brooklyn-nets",
+  "season": "2024-25",
+  "record": {
+    "wins": 26,
+    "losses": 56
+  },
+  "conference_rank": 12,
+  "division_rank": 4,
+  "off_rating": 105.7,
+  "def_rating": 112.8,
+  "net_rating": -7.1,
+  "pace": 99.0,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Cam Thomas",
+      "value": 24.0
+    },
+    "rebounds_leader": {
+      "name": "Nic Claxton",
+      "value": 7.4
+    },
+    "assists_leader": {
+      "name": "Ben Simmons",
+      "value": 6.9
+    },
+    "steals_leader": {
+      "name": "D'Angelo Russell",
+      "value": 1.1
+    },
+    "blocks_leader": {
+      "name": "Nic Claxton",
+      "value": 1.4
+    }
+  },
+  "roster": [
+    {
+      "name": "Cameron Johnson",
+      "number": "2",
+      "position": "F",
+      "age": 29
+    },
+    {
+      "name": "Cam Thomas",
+      "number": "24",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Drew Timme",
+      "number": "26",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Nic Claxton",
+      "number": "33",
+      "position": "C",
+      "age": 26
+    },
+    {
+      "name": "Jalen Wilson",
+      "number": "22",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "D'Angelo Russell",
+      "number": "1",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Ziaire Williams",
+      "number": "8",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Keon Johnson",
+      "number": "45",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Tosan Evbuomwan",
+      "number": "12",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Noah Clowney",
+      "number": "21",
+      "position": "F-C",
+      "age": 20
+    },
+    {
+      "name": "Tyrese Martin",
+      "number": "13",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Tyson Etienne",
+      "number": "10",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Trendon Watford",
+      "number": "9",
+      "position": "G-F",
+      "age": 24
+    },
+    {
+      "name": "Day'Ron Sharpe",
+      "number": "20",
+      "position": "C",
+      "age": 23
+    },
+    {
+      "name": "Maxwell Lewis",
+      "number": "27",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Reece Beekman",
+      "number": "4",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Dariq Whitehead",
+      "number": "0",
+      "position": "G-F",
+      "age": 20
+    },
+    {
+      "name": "De'Anthony Melton",
+      "number": "14",
+      "position": "G",
+      "age": 27
+    }
+  ],
+  "draft_picks": [],
+  "playoff_result": {
+    "reached": false
+  }
+}

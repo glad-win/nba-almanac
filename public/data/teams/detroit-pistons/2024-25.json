@@ -1,0 +1,173 @@
+{
+  "team": "Detroit Pistons",
+  "slug": "detroit-pistons",
+  "season": "2024-25",
+  "record": {
+    "wins": 44,
+    "losses": 38
+  },
+  "conference_rank": 6,
+  "division_rank": 4,
+  "off_rating": 112.0,
+  "def_rating": 110.2,
+  "net_rating": 1.8,
+  "pace": 102.5,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Cade Cunningham",
+      "value": 26.1
+    },
+    "rebounds_leader": {
+      "name": "Jalen Duren",
+      "value": 10.3
+    },
+    "assists_leader": {
+      "name": "Cade Cunningham",
+      "value": 9.1
+    },
+    "steals_leader": {
+      "name": "Ausar Thompson",
+      "value": 1.7
+    },
+    "blocks_leader": {
+      "name": "Isaiah Stewart",
+      "value": 1.4
+    }
+  },
+  "roster": [
+    {
+      "name": "Cade Cunningham",
+      "number": "2",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Tobias Harris",
+      "number": "12",
+      "position": "F",
+      "age": 32
+    },
+    {
+      "name": "Jaden Ivey",
+      "number": "23",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Tim Hardaway Jr.",
+      "number": "8",
+      "position": "G-F",
+      "age": 33
+    },
+    {
+      "name": "Malik Beasley",
+      "number": "5",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Jalen Duren",
+      "number": "0",
+      "position": "C",
+      "age": 21
+    },
+    {
+      "name": "Dennis Schr\u00f6der",
+      "number": "17",
+      "position": "G",
+      "age": 31
+    },
+    {
+      "name": "Ausar Thompson",
+      "number": "9",
+      "position": "G-F",
+      "age": 22
+    },
+    {
+      "name": "Tolu Smith",
+      "number": "35",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Isaiah Stewart",
+      "number": "28",
+      "position": "F-C",
+      "age": 24
+    },
+    {
+      "name": "Ron Harper Jr.",
+      "number": "13",
+      "position": "G-F",
+      "age": 25
+    },
+    {
+      "name": "Simone Fontecchio",
+      "number": "19",
+      "position": "F",
+      "age": 29
+    },
+    {
+      "name": "Ronald Holland II",
+      "number": "00",
+      "position": "F",
+      "age": 19
+    },
+    {
+      "name": "Marcus Sasser",
+      "number": "25",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Paul Reed",
+      "number": "7",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Lindy Waters III",
+      "number": "43",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Bobi Klintman",
+      "number": "34",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Daniss Jenkins",
+      "number": "24",
+      "position": "G",
+      "age": 23
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 5,
+      "overall_pick": 5,
+      "player": "Ronald Holland II",
+      "organization": "Ignite (G League)"
+    },
+    {
+      "round": 2,
+      "pick": 23,
+      "overall_pick": 53,
+      "player": "Cam Spencer",
+      "organization": "Connecticut"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "First Round exit",
+    "series": [
+      {
+        "opponent": "NYK",
+        "result": "L 2-4"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "team": "Minnesota Timberwolves",
+  "slug": "minnesota-timberwolves",
+  "season": "2023-24",
+  "record": {
+    "wins": 56,
+    "losses": 26
+  },
+  "conference_rank": 3,
+  "division_rank": 3,
+  "off_rating": 113.1,
+  "def_rating": 106.6,
+  "net_rating": 6.5,
+  "pace": 99.3,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Anthony Edwards",
+      "value": 25.9
+    },
+    "rebounds_leader": {
+      "name": "Rudy Gobert",
+      "value": 12.9
+    },
+    "assists_leader": {
+      "name": "Mike Conley",
+      "value": 5.9
+    },
+    "steals_leader": {
+      "name": "Anthony Edwards",
+      "value": 1.3
+    },
+    "blocks_leader": {
+      "name": "Rudy Gobert",
+      "value": 2.1
+    }
+  },
+  "roster": [
+    {
+      "name": "Anthony Edwards",
+      "number": "5",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Rudy Gobert",
+      "number": "27",
+      "position": "C",
+      "age": 32
+    },
+    {
+      "name": "Karl-Anthony Towns",
+      "number": "32",
+      "position": "C-F",
+      "age": 28
+    },
+    {
+      "name": "Jaden McDaniels",
+      "number": "3",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Mike Conley",
+      "number": "10",
+      "position": "G",
+      "age": 36
+    },
+    {
+      "name": "Naz Reid",
+      "number": "11",
+      "position": "C-F",
+      "age": 24
+    },
+    {
+      "name": "Nickeil Alexander-Walker",
+      "number": "9",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Kyle Anderson",
+      "number": "1",
+      "position": "F-G",
+      "age": 30
+    },
+    {
+      "name": "Mont\u00e9 Morris",
+      "number": "23",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "T.J. Warren",
+      "number": "24",
+      "position": "F",
+      "age": 30
+    },
+    {
+      "name": "Jordan McLaughlin",
+      "number": "6",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Luka Garza",
+      "number": "55",
+      "position": "C",
+      "age": 25
+    },
+    {
+      "name": "Daishen Nix",
+      "number": "12",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Leonard Miller",
+      "number": "33",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "Wendell Moore Jr.",
+      "number": "7",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Josh Minott",
+      "number": "8",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Jaylen Clark",
+      "number": "0",
+      "position": "G",
+      "age": 22
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 2,
+      "pick": 23,
+      "overall_pick": 53,
+      "player": "Jaylen Clark",
+      "organization": "California-Los Angeles"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Conference Finals exit",
+    "series": [
+      {
+        "opponent": "DAL",
+        "result": "L 1-4"
+      },
+      {
+        "opponent": "DEN",
+        "result": "W 4-3"
+      },
+      {
+        "opponent": "PHX",
+        "result": "W 4-0"
+      }
+    ]
+  }
+}

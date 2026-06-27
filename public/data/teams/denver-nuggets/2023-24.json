@@ -1,0 +1,170 @@
+{
+  "team": "Denver Nuggets",
+  "slug": "denver-nuggets",
+  "season": "2023-24",
+  "record": {
+    "wins": 57,
+    "losses": 25
+  },
+  "conference_rank": 2,
+  "division_rank": 2,
+  "off_rating": 115.6,
+  "def_rating": 110.3,
+  "net_rating": 5.3,
+  "pace": 99.3,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Nikola Joki\u0107",
+      "value": 26.4
+    },
+    "rebounds_leader": {
+      "name": "Nikola Joki\u0107",
+      "value": 12.4
+    },
+    "assists_leader": {
+      "name": "Nikola Joki\u0107",
+      "value": 9.0
+    },
+    "steals_leader": {
+      "name": "Nikola Joki\u0107",
+      "value": 1.4
+    },
+    "blocks_leader": {
+      "name": "Peyton Watson",
+      "value": 1.1
+    }
+  },
+  "roster": [
+    {
+      "name": "Nikola Joki\u0107",
+      "number": "15",
+      "position": "C",
+      "age": 29
+    },
+    {
+      "name": "Michael Porter Jr.",
+      "number": "1",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Kentavious Caldwell-Pope",
+      "number": "5",
+      "position": "G",
+      "age": 31
+    },
+    {
+      "name": "Jamal Murray",
+      "number": "27",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Aaron Gordon",
+      "number": "50",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Reggie Jackson",
+      "number": "7",
+      "position": "G",
+      "age": 34
+    },
+    {
+      "name": "Christian Braun",
+      "number": "0",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Peyton Watson",
+      "number": "8",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Justin Holiday",
+      "number": "9",
+      "position": "F-G",
+      "age": 35
+    },
+    {
+      "name": "DeAndre Jordan",
+      "number": "6",
+      "position": "C",
+      "age": 35
+    },
+    {
+      "name": "Julian Strawther",
+      "number": "3",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Zeke Nnaji",
+      "number": "22",
+      "position": "F-C",
+      "age": 23
+    },
+    {
+      "name": "Collin Gillespie",
+      "number": "21",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Jalen Pickett",
+      "number": "24",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Braxton Key",
+      "number": "11",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Hunter Tyson",
+      "number": "4",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Jay Huff",
+      "number": "30",
+      "position": "C",
+      "age": 26
+    },
+    {
+      "name": "Vlatko \u010can\u010dar",
+      "number": "31",
+      "position": "F",
+      "age": 27
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 2,
+      "pick": 10,
+      "overall_pick": 40,
+      "player": "Maxwell Lewis",
+      "organization": "Pepperdine"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Semifinals exit",
+    "series": [
+      {
+        "opponent": "MIN",
+        "result": "L 3-4"
+      },
+      {
+        "opponent": "LAL",
+        "result": "W 4-1"
+      }
+    ]
+  }
+}

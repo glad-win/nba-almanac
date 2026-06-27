@@ -1,0 +1,151 @@
+{
+  "team": "Chicago Bulls",
+  "slug": "chicago-bulls",
+  "season": "2023-24",
+  "record": {
+    "wins": 39,
+    "losses": 43
+  },
+  "conference_rank": 9,
+  "division_rank": 4,
+  "off_rating": 112.4,
+  "def_rating": 113.9,
+  "net_rating": -1.4,
+  "pace": 98.4,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "DeMar DeRozan",
+      "value": 24.0
+    },
+    "rebounds_leader": {
+      "name": "Nikola Vu\u010devi\u0107",
+      "value": 10.5
+    },
+    "assists_leader": {
+      "name": "DeMar DeRozan",
+      "value": 5.3
+    },
+    "steals_leader": {
+      "name": "Alex Caruso",
+      "value": 1.7
+    },
+    "blocks_leader": {
+      "name": "Alex Caruso",
+      "value": 1.0
+    }
+  },
+  "roster": [
+    {
+      "name": "DeMar DeRozan",
+      "number": "11",
+      "position": "G-F",
+      "age": 34
+    },
+    {
+      "name": "Coby White",
+      "number": "0",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Zach LaVine",
+      "number": "8",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Nikola Vu\u010devi\u0107",
+      "number": "9",
+      "position": "C",
+      "age": 33
+    },
+    {
+      "name": "Ayo Dosunmu",
+      "number": "12",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Alex Caruso",
+      "number": "6",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "Patrick Williams",
+      "number": "44",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Javonte Green",
+      "number": "24",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "Torrey Craig",
+      "number": "13",
+      "position": "F",
+      "age": 33
+    },
+    {
+      "name": "Andre Drummond",
+      "number": "3",
+      "position": "C",
+      "age": 30
+    },
+    {
+      "name": "Jevon Carter",
+      "number": "5",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Onuralp Bitim",
+      "number": "17",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Dalen Terry",
+      "number": "25",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Julian Phillips",
+      "number": "15",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "Henri Drell",
+      "number": "77",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Adama Sanogo",
+      "number": "21",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Andrew Funk",
+      "number": "nan",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Lonzo Ball",
+      "number": "2",
+      "position": "G",
+      "age": 26
+    }
+  ],
+  "draft_picks": [],
+  "playoff_result": {
+    "reached": false
+  }
+}

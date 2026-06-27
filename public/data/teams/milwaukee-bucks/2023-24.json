@@ -1,0 +1,166 @@
+{
+  "team": "Milwaukee Bucks",
+  "slug": "milwaukee-bucks",
+  "season": "2023-24",
+  "record": {
+    "wins": 49,
+    "losses": 33
+  },
+  "conference_rank": 3,
+  "division_rank": 1,
+  "off_rating": 116.0,
+  "def_rating": 113.5,
+  "net_rating": 2.6,
+  "pace": 101.9,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Giannis Antetokounmpo",
+      "value": 30.4
+    },
+    "rebounds_leader": {
+      "name": "Giannis Antetokounmpo",
+      "value": 11.5
+    },
+    "assists_leader": {
+      "name": "Damian Lillard",
+      "value": 7.0
+    },
+    "steals_leader": {
+      "name": "Giannis Antetokounmpo",
+      "value": 1.2
+    },
+    "blocks_leader": {
+      "name": "Brook Lopez",
+      "value": 2.4
+    }
+  },
+  "roster": [
+    {
+      "name": "Damian Lillard",
+      "number": "0",
+      "position": "G",
+      "age": 33
+    },
+    {
+      "name": "Giannis Antetokounmpo",
+      "number": "34",
+      "position": "F",
+      "age": 29
+    },
+    {
+      "name": "Brook Lopez",
+      "number": "11",
+      "position": "C",
+      "age": 36
+    },
+    {
+      "name": "Malik Beasley",
+      "number": "5",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Khris Middleton",
+      "number": "22",
+      "position": "F",
+      "age": 32
+    },
+    {
+      "name": "Bobby Portis",
+      "number": "9",
+      "position": "F",
+      "age": 29
+    },
+    {
+      "name": "Jae Crowder",
+      "number": "99",
+      "position": "F",
+      "age": 33
+    },
+    {
+      "name": "Pat Connaughton",
+      "number": "24",
+      "position": "G",
+      "age": 31
+    },
+    {
+      "name": "Patrick Beverley",
+      "number": "21",
+      "position": "G",
+      "age": 35
+    },
+    {
+      "name": "MarJon Beauchamp",
+      "number": "3",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "AJ Green",
+      "number": "20",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Andre Jackson Jr.",
+      "number": "44",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Danilo Gallinari",
+      "number": "12",
+      "position": "F",
+      "age": 35
+    },
+    {
+      "name": "TyTy Washington Jr.",
+      "number": "23",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Thanasis Antetokounmpo",
+      "number": "43",
+      "position": "F",
+      "age": 31
+    },
+    {
+      "name": "Chris Livingston",
+      "number": "7",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "Ryan Rollins",
+      "number": "55",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Jaylin Galloway",
+      "number": "nan",
+      "position": "F",
+      "age": 21
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 2,
+      "pick": 28,
+      "overall_pick": 58,
+      "player": "Chris Livingston",
+      "organization": "Kentucky"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "First Round exit",
+    "series": [
+      {
+        "opponent": "IND",
+        "result": "L 2-4"
+      }
+    ]
+  }
+}

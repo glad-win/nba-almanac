@@ -1,0 +1,173 @@
+{
+  "team": "Miami Heat",
+  "slug": "miami-heat",
+  "season": "2024-25",
+  "record": {
+    "wins": 37,
+    "losses": 45
+  },
+  "conference_rank": 10,
+  "division_rank": 3,
+  "off_rating": 110.8,
+  "def_rating": 110.3,
+  "net_rating": 0.6,
+  "pace": 98.5,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Tyler Herro",
+      "value": 23.9
+    },
+    "rebounds_leader": {
+      "name": "Bam Adebayo",
+      "value": 9.6
+    },
+    "assists_leader": {
+      "name": "Tyler Herro",
+      "value": 5.5
+    },
+    "steals_leader": {
+      "name": "Dru Smith",
+      "value": 1.5
+    },
+    "blocks_leader": {
+      "name": "Kel'el Ware",
+      "value": 1.1
+    }
+  },
+  "roster": [
+    {
+      "name": "Tyler Herro",
+      "number": "14",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Bam Adebayo",
+      "number": "13",
+      "position": "C-F",
+      "age": 27
+    },
+    {
+      "name": "Andrew Wiggins",
+      "number": "22",
+      "position": "F",
+      "age": 30
+    },
+    {
+      "name": "Davion Mitchell",
+      "number": "45",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Terry Rozier",
+      "number": "2",
+      "position": "G",
+      "age": 31
+    },
+    {
+      "name": "Nikola Jovi\u0107",
+      "number": "5",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Haywood Highsmith",
+      "number": "24",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Duncan Robinson",
+      "number": "55",
+      "position": "F",
+      "age": 31
+    },
+    {
+      "name": "Kel'el Ware",
+      "number": "7",
+      "position": "C",
+      "age": 21
+    },
+    {
+      "name": "Jaime Jaquez Jr.",
+      "number": "11",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Dru Smith",
+      "number": "12",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Kyle Anderson",
+      "number": "20",
+      "position": "F-G",
+      "age": 31
+    },
+    {
+      "name": "Alec Burks",
+      "number": "18",
+      "position": "G",
+      "age": 33
+    },
+    {
+      "name": "Pelle Larsson",
+      "number": "9",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Kevin Love",
+      "number": "42",
+      "position": "F-C",
+      "age": 36
+    },
+    {
+      "name": "Keshad Johnson",
+      "number": "16",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Josh Christopher",
+      "number": "8",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Isaiah Stevens",
+      "number": "nan",
+      "position": "G",
+      "age": 24
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 15,
+      "overall_pick": 15,
+      "player": "Kel'el Ware",
+      "organization": "Indiana"
+    },
+    {
+      "round": 2,
+      "pick": 13,
+      "overall_pick": 43,
+      "player": "Nikola Djurisic",
+      "organization": "KK Mega Leks (Serbia)"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "First Round exit",
+    "series": [
+      {
+        "opponent": "CLE",
+        "result": "L 0-4"
+      }
+    ]
+  }
+}

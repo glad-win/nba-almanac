@@ -1,0 +1,159 @@
+{
+  "team": "Atlanta Hawks",
+  "slug": "atlanta-hawks",
+  "season": "2024-25",
+  "record": {
+    "wins": 40,
+    "losses": 42
+  },
+  "conference_rank": 8,
+  "division_rank": 2,
+  "off_rating": 111.9,
+  "def_rating": 112.9,
+  "net_rating": -1.1,
+  "pace": 105.1,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Trae Young",
+      "value": 24.2
+    },
+    "rebounds_leader": {
+      "name": "Jalen Johnson",
+      "value": 10.0
+    },
+    "assists_leader": {
+      "name": "Trae Young",
+      "value": 11.6
+    },
+    "steals_leader": {
+      "name": "Dyson Daniels",
+      "value": 3.0
+    },
+    "blocks_leader": {
+      "name": "Clint Capela",
+      "value": 1.0
+    }
+  },
+  "roster": [
+    {
+      "name": "Trae Young",
+      "number": "11",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Jalen Johnson",
+      "number": "1",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Dyson Daniels",
+      "number": "5",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Onyeka Okongwu",
+      "number": "17",
+      "position": "F-C",
+      "age": 24
+    },
+    {
+      "name": "Jacob Toppin",
+      "number": "00",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Caris LeVert",
+      "number": "3",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "Zaccharie Risacher",
+      "number": "10",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "Georges Niang",
+      "number": "20",
+      "position": "F",
+      "age": 32
+    },
+    {
+      "name": "Terance Mann",
+      "number": "14",
+      "position": "G-F",
+      "age": 28
+    },
+    {
+      "name": "Clint Capela",
+      "number": "15",
+      "position": "C",
+      "age": 31
+    },
+    {
+      "name": "V\u00edt Krej\u010d\u00ed",
+      "number": "27",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Larry Nance Jr.",
+      "number": "22",
+      "position": "F-C",
+      "age": 32
+    },
+    {
+      "name": "Garrison Mathews",
+      "number": "24",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Keaton Wallace",
+      "number": "2",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Mouhamed Gueye",
+      "number": "18",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Kobe Bufkin",
+      "number": "4",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Daeqwon Plowden",
+      "number": "29",
+      "position": "G-F",
+      "age": 26
+    },
+    {
+      "name": "Dominick Barlow",
+      "number": "26",
+      "position": "F",
+      "age": 22
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 1,
+      "overall_pick": 1,
+      "player": "Zaccharie Risacher",
+      "organization": "JL Bourg (France)"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

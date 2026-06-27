@@ -1,0 +1,159 @@
+{
+  "team": "Chicago Bulls",
+  "slug": "chicago-bulls",
+  "season": "2024-25",
+  "record": {
+    "wins": 39,
+    "losses": 43
+  },
+  "conference_rank": 9,
+  "division_rank": 5,
+  "off_rating": 111.9,
+  "def_rating": 113.4,
+  "net_rating": -1.5,
+  "pace": 104.9,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Zach LaVine",
+      "value": 24.0
+    },
+    "rebounds_leader": {
+      "name": "Nikola Vu\u010devi\u0107",
+      "value": 10.1
+    },
+    "assists_leader": {
+      "name": "Josh Giddey",
+      "value": 7.2
+    },
+    "steals_leader": {
+      "name": "Lonzo Ball",
+      "value": 1.3
+    },
+    "blocks_leader": {
+      "name": "Matas Buzelis",
+      "value": 0.9
+    }
+  },
+  "roster": [
+    {
+      "name": "Coby White",
+      "number": "0",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Nikola Vu\u010devi\u0107",
+      "number": "9",
+      "position": "C",
+      "age": 34
+    },
+    {
+      "name": "Ayo Dosunmu",
+      "number": "11",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Josh Giddey",
+      "number": "3",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Kevin Huerter",
+      "number": "13",
+      "position": "G-F",
+      "age": 26
+    },
+    {
+      "name": "Tre Jones",
+      "number": "30",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Patrick Williams",
+      "number": "44",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Lonzo Ball",
+      "number": "2",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Zach Collins",
+      "number": "12",
+      "position": "F-C",
+      "age": 27
+    },
+    {
+      "name": "Matas Buzelis",
+      "number": "14",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "Jalen Smith",
+      "number": "7",
+      "position": "F-C",
+      "age": 25
+    },
+    {
+      "name": "Julian Phillips",
+      "number": "15",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Dalen Terry",
+      "number": "25",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Talen Horton-Tucker",
+      "number": "22",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Jevon Carter",
+      "number": "5",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Jahmir Young",
+      "number": "11",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "E.J. Liddell",
+      "number": "32",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Emanuel Miller",
+      "number": "20",
+      "position": "F",
+      "age": 25
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 11,
+      "overall_pick": 11,
+      "player": "Matas Buzelis",
+      "organization": "Ignite (G League)"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "team": "Charlotte Hornets",
+  "slug": "charlotte-hornets",
+  "season": "2024-25",
+  "record": {
+    "wins": 19,
+    "losses": 63
+  },
+  "conference_rank": 14,
+  "division_rank": 4,
+  "off_rating": 104.0,
+  "def_rating": 113.0,
+  "net_rating": -9.0,
+  "pace": 100.7,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "LaMelo Ball",
+      "value": 25.2
+    },
+    "rebounds_leader": {
+      "name": "Mark Williams",
+      "value": 10.2
+    },
+    "assists_leader": {
+      "name": "LaMelo Ball",
+      "value": 7.4
+    },
+    "steals_leader": {
+      "name": "Josh Okogie",
+      "value": 1.8
+    },
+    "blocks_leader": {
+      "name": "Mark Williams",
+      "value": 1.2
+    }
+  },
+  "roster": [
+    {
+      "name": "Brandon Miller",
+      "number": "24",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "LaMelo Ball",
+      "number": "1",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Miles Bridges",
+      "number": "0",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Grant Williams",
+      "number": "2",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Josh Green",
+      "number": "10",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Mark Williams",
+      "number": "5",
+      "position": "C",
+      "age": 23
+    },
+    {
+      "name": "Damion Baugh",
+      "number": "7",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Tre Mann",
+      "number": "23",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "KJ Simpson",
+      "number": "25",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "DaQuan Jeffries",
+      "number": "3",
+      "position": "G-F",
+      "age": 27
+    },
+    {
+      "name": "Nick Smith Jr.",
+      "number": "8",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Tidjane Sala\u00fcn",
+      "number": "31",
+      "position": "F",
+      "age": 19
+    },
+    {
+      "name": "Josh Okogie",
+      "number": "12",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Jusuf Nurki\u0107",
+      "number": "11",
+      "position": "C",
+      "age": 30
+    },
+    {
+      "name": "Wendell Moore Jr.",
+      "number": "9",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Moussa Diabat\u00e9",
+      "number": "14",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Seth Curry",
+      "number": "30",
+      "position": "G",
+      "age": 34
+    },
+    {
+      "name": "Taj Gibson",
+      "number": "67",
+      "position": "F",
+      "age": 40
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 6,
+      "overall_pick": 6,
+      "player": "Tidjane Sala\u00fcn",
+      "organization": "Cholet Basket (France)"
+    },
+    {
+      "round": 2,
+      "pick": 12,
+      "overall_pick": 42,
+      "player": "KJ Simpson",
+      "organization": "Colorado"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

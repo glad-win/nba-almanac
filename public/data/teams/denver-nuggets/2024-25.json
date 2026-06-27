@@ -1,0 +1,170 @@
+{
+  "team": "Denver Nuggets",
+  "slug": "denver-nuggets",
+  "season": "2024-25",
+  "record": {
+    "wins": 50,
+    "losses": 32
+  },
+  "conference_rank": 4,
+  "division_rank": 2,
+  "off_rating": 117.2,
+  "def_rating": 113.4,
+  "net_rating": 3.8,
+  "pace": 102.1,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Nikola Joki\u0107",
+      "value": 29.6
+    },
+    "rebounds_leader": {
+      "name": "Nikola Joki\u0107",
+      "value": 12.7
+    },
+    "assists_leader": {
+      "name": "Nikola Joki\u0107",
+      "value": 10.2
+    },
+    "steals_leader": {
+      "name": "Nikola Joki\u0107",
+      "value": 1.8
+    },
+    "blocks_leader": {
+      "name": "Peyton Watson",
+      "value": 1.4
+    }
+  },
+  "roster": [
+    {
+      "name": "Nikola Joki\u0107",
+      "number": "15",
+      "position": "C",
+      "age": 30
+    },
+    {
+      "name": "Jamal Murray",
+      "number": "27",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Christian Braun",
+      "number": "0",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Michael Porter Jr.",
+      "number": "1",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Aaron Gordon",
+      "number": "32",
+      "position": "F",
+      "age": 29
+    },
+    {
+      "name": "Russell Westbrook",
+      "number": "4",
+      "position": "G",
+      "age": 36
+    },
+    {
+      "name": "Peyton Watson",
+      "number": "8",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Julian Strawther",
+      "number": "3",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Jalen Pickett",
+      "number": "24",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Dario \u0160ari\u0107",
+      "number": "9",
+      "position": "F-C",
+      "age": 31
+    },
+    {
+      "name": "DeAndre Jordan",
+      "number": "6",
+      "position": "C",
+      "age": 36
+    },
+    {
+      "name": "Zeke Nnaji",
+      "number": "22",
+      "position": "F-C",
+      "age": 24
+    },
+    {
+      "name": "Vlatko \u010can\u010dar",
+      "number": "31",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Hunter Tyson",
+      "number": "5",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Spencer Jones",
+      "number": "21",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Trey Alexander",
+      "number": "23",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "PJ Hall",
+      "number": "13",
+      "position": "C",
+      "age": 23
+    },
+    {
+      "name": "DaRon Holmes II",
+      "number": "14",
+      "position": "F",
+      "age": 22
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 28,
+      "overall_pick": 28,
+      "player": "Ryan Dunn",
+      "organization": "Virginia"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Semifinals exit",
+    "series": [
+      {
+        "opponent": "OKC",
+        "result": "L 3-4"
+      },
+      {
+        "opponent": "LAC",
+        "result": "W 4-3"
+      }
+    ]
+  }
+}

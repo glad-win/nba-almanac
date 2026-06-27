@@ -1,0 +1,162 @@
+{
+  "team": "New York Knicks",
+  "slug": "new-york-knicks",
+  "season": "2023-24",
+  "record": {
+    "wins": 50,
+    "losses": 32
+  },
+  "conference_rank": 2,
+  "division_rank": 2,
+  "off_rating": 114.1,
+  "def_rating": 109.5,
+  "net_rating": 4.6,
+  "pace": 98.6,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Jalen Brunson",
+      "value": 28.7
+    },
+    "rebounds_leader": {
+      "name": "Julius Randle",
+      "value": 9.2
+    },
+    "assists_leader": {
+      "name": "Jalen Brunson",
+      "value": 6.7
+    },
+    "steals_leader": {
+      "name": "OG Anunoby",
+      "value": 1.7
+    },
+    "blocks_leader": {
+      "name": "Isaiah Hartenstein",
+      "value": 1.1
+    }
+  },
+  "roster": [
+    {
+      "name": "Jalen Brunson",
+      "number": "11",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Julius Randle",
+      "number": "30",
+      "position": "F-C",
+      "age": 29
+    },
+    {
+      "name": "OG Anunoby",
+      "number": "8",
+      "position": "F-G",
+      "age": 26
+    },
+    {
+      "name": "Josh Hart",
+      "number": "3",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Donte DiVincenzo",
+      "number": "0",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Isaiah Hartenstein",
+      "number": "55",
+      "position": "C-F",
+      "age": 26
+    },
+    {
+      "name": "Mitchell Robinson",
+      "number": "23",
+      "position": "C-F",
+      "age": 26
+    },
+    {
+      "name": "Precious Achiuwa",
+      "number": "5",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Miles McBride",
+      "number": "2",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Bojan Bogdanovic",
+      "number": "44",
+      "position": "F",
+      "age": 35
+    },
+    {
+      "name": "Alec Burks",
+      "number": "18",
+      "position": "G",
+      "age": 32
+    },
+    {
+      "name": "Jericho Sims",
+      "number": "45",
+      "position": "C",
+      "age": 25
+    },
+    {
+      "name": "Charlie Brown Jr.",
+      "number": "4",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Shake Milton",
+      "number": "13",
+      "position": "G-F",
+      "age": 27
+    },
+    {
+      "name": "Jacob Toppin",
+      "number": "00",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Mamadi Diakite",
+      "number": "21",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "DaQuan Jeffries",
+      "number": "8",
+      "position": "G-F",
+      "age": 26
+    },
+    {
+      "name": "Duane Washington Jr.",
+      "number": "1",
+      "position": "G",
+      "age": 24
+    }
+  ],
+  "draft_picks": [],
+  "playoff_result": {
+    "reached": true,
+    "result": "Semifinals exit",
+    "series": [
+      {
+        "opponent": "IND",
+        "result": "L 3-4"
+      },
+      {
+        "opponent": "PHI",
+        "result": "W 4-2"
+      }
+    ]
+  }
+}

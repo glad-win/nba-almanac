@@ -1,0 +1,173 @@
+{
+  "team": "Atlanta Hawks",
+  "slug": "atlanta-hawks",
+  "season": "2025-26",
+  "record": {
+    "wins": 46,
+    "losses": 36
+  },
+  "conference_rank": 6,
+  "division_rank": 1,
+  "off_rating": 113.2,
+  "def_rating": 110.9,
+  "net_rating": 2.3,
+  "pace": 104.2,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Jalen Johnson",
+      "value": 22.5
+    },
+    "rebounds_leader": {
+      "name": "Jalen Johnson",
+      "value": 10.3
+    },
+    "assists_leader": {
+      "name": "Keshon Gilbert",
+      "value": 9.0
+    },
+    "steals_leader": {
+      "name": "Dyson Daniels",
+      "value": 2.0
+    },
+    "blocks_leader": {
+      "name": "Kristaps Porzi\u0146\u0123is",
+      "value": 1.3
+    }
+  },
+  "roster": [
+    {
+      "name": "Jalen Johnson",
+      "number": "1",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Nickeil Alexander-Walker",
+      "number": "7",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Dyson Daniels",
+      "number": "5",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Onyeka Okongwu",
+      "number": "17",
+      "position": "F-C",
+      "age": 25
+    },
+    {
+      "name": "CJ McCollum",
+      "number": "3",
+      "position": "G",
+      "age": 34
+    },
+    {
+      "name": "Keshon Gilbert",
+      "number": "nan",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Zaccharie Risacher",
+      "number": "10",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Jonathan Kuminga",
+      "number": "0",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Jock Landale",
+      "number": "31",
+      "position": "C",
+      "age": 30
+    },
+    {
+      "name": "Corey Kispert",
+      "number": "24",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Mouhamed Gueye",
+      "number": "18",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Gabe Vincent",
+      "number": "4",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "RayJ Dennis",
+      "number": "00",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Tony Bradley",
+      "number": "13",
+      "position": "C-F",
+      "age": 28
+    },
+    {
+      "name": "Asa Newell",
+      "number": "14",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "Christian Koloko",
+      "number": "10",
+      "position": "C",
+      "age": 26
+    },
+    {
+      "name": "Keaton Wallace",
+      "number": "2",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Buddy Hield",
+      "number": "8",
+      "position": "G",
+      "age": 33
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 13,
+      "overall_pick": 13,
+      "player": "Derik Queen",
+      "organization": "Maryland"
+    },
+    {
+      "round": 1,
+      "pick": 22,
+      "overall_pick": 22,
+      "player": "Drake Powell",
+      "organization": "North Carolina"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "First Round exit",
+    "series": [
+      {
+        "opponent": "NYK",
+        "result": "L 2-4"
+      }
+    ]
+  }
+}

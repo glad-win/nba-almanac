@@ -1,0 +1,159 @@
+{
+  "team": "Sacramento Kings",
+  "slug": "sacramento-kings",
+  "season": "2025-26",
+  "record": {
+    "wins": 22,
+    "losses": 60
+  },
+  "conference_rank": 14,
+  "division_rank": 5,
+  "off_rating": 109.0,
+  "def_rating": 118.8,
+  "net_rating": -9.8,
+  "pace": 101.5,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Zach LaVine",
+      "value": 19.2
+    },
+    "rebounds_leader": {
+      "name": "Domantas Sabonis",
+      "value": 11.4
+    },
+    "assists_leader": {
+      "name": "Russell Westbrook",
+      "value": 6.7
+    },
+    "steals_leader": {
+      "name": "Isaiah Stevens",
+      "value": 1.7
+    },
+    "blocks_leader": {
+      "name": "Keegan Murray",
+      "value": 1.6
+    }
+  },
+  "roster": [
+    {
+      "name": "Keegan Murray",
+      "number": "13",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Zach LaVine",
+      "number": "8",
+      "position": "G",
+      "age": 31
+    },
+    {
+      "name": "DeMar DeRozan",
+      "number": "10",
+      "position": "G-F",
+      "age": 36
+    },
+    {
+      "name": "Domantas Sabonis",
+      "number": "11",
+      "position": "F-C",
+      "age": 30
+    },
+    {
+      "name": "Russell Westbrook",
+      "number": "18",
+      "position": "G",
+      "age": 37
+    },
+    {
+      "name": "Maxime Raynaud",
+      "number": "42",
+      "position": "C",
+      "age": 23
+    },
+    {
+      "name": "Daeqwon Plowden",
+      "number": "29",
+      "position": "G-F",
+      "age": 27
+    },
+    {
+      "name": "De'Andre Hunter",
+      "number": "15",
+      "position": "F-G",
+      "age": 28
+    },
+    {
+      "name": "Nique Clifford",
+      "number": "5",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Precious Achiuwa",
+      "number": "9",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Malik Monk",
+      "number": "0",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Dylan Cardwell",
+      "number": "32",
+      "position": "C",
+      "age": 24
+    },
+    {
+      "name": "Devin Carter",
+      "number": "22",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Killian Hayes",
+      "number": "7",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Doug McDermott",
+      "number": "7",
+      "position": "F",
+      "age": 34
+    },
+    {
+      "name": "Patrick Baldwin Jr.",
+      "number": "23",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Isaiah Stevens",
+      "number": "24",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Drew Eubanks",
+      "number": "19",
+      "position": "F-C",
+      "age": 29
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 2,
+      "pick": 12,
+      "overall_pick": 42,
+      "player": "Maxime Raynaud",
+      "organization": "Stanford"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

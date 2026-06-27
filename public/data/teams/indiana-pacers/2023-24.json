@@ -1,0 +1,202 @@
+{
+  "team": "Indiana Pacers",
+  "slug": "indiana-pacers",
+  "season": "2023-24",
+  "record": {
+    "wins": 47,
+    "losses": 35
+  },
+  "conference_rank": 6,
+  "division_rank": 3,
+  "off_rating": 117.9,
+  "def_rating": 115.0,
+  "net_rating": 2.9,
+  "pace": 104.4,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Pascal Siakam",
+      "value": 21.3
+    },
+    "rebounds_leader": {
+      "name": "Pascal Siakam",
+      "value": 7.8
+    },
+    "assists_leader": {
+      "name": "Tyrese Haliburton",
+      "value": 10.9
+    },
+    "steals_leader": {
+      "name": "Tyrese Haliburton",
+      "value": 1.2
+    },
+    "blocks_leader": {
+      "name": "Myles Turner",
+      "value": 1.9
+    }
+  },
+  "roster": [
+    {
+      "name": "Tyrese Haliburton",
+      "number": "0",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Pascal Siakam",
+      "number": "43",
+      "position": "F",
+      "age": 30
+    },
+    {
+      "name": "Aaron Nesmith",
+      "number": "23",
+      "position": "G-F",
+      "age": 24
+    },
+    {
+      "name": "Myles Turner",
+      "number": "33",
+      "position": "C-F",
+      "age": 28
+    },
+    {
+      "name": "Bennedict Mathurin",
+      "number": "00",
+      "position": "G-F",
+      "age": 22
+    },
+    {
+      "name": "Andrew Nembhard",
+      "number": "2",
+      "position": "G-F",
+      "age": 24
+    },
+    {
+      "name": "Obi Toppin",
+      "number": "1",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "T.J. McConnell",
+      "number": "9",
+      "position": "G",
+      "age": 32
+    },
+    {
+      "name": "Jalen Smith",
+      "number": "25",
+      "position": "F-C",
+      "age": 24
+    },
+    {
+      "name": "Ben Sheppard",
+      "number": "26",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Isaiah Jackson",
+      "number": "22",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Doug McDermott",
+      "number": "20",
+      "position": "F",
+      "age": 32
+    },
+    {
+      "name": "Jarace Walker",
+      "number": "5",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "James Johnson",
+      "number": "16",
+      "position": "F",
+      "age": 37
+    },
+    {
+      "name": "Oscar Tshiebwe",
+      "number": "44",
+      "position": "F-C",
+      "age": 24
+    },
+    {
+      "name": "Isaiah Wong",
+      "number": "21",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Kendall Brown",
+      "number": "10",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Quenton Jackson",
+      "number": "29",
+      "position": "G",
+      "age": 25
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 7,
+      "overall_pick": 7,
+      "player": "Bilal Coulibaly",
+      "organization": "Metropolitans 92 (France)"
+    },
+    {
+      "round": 1,
+      "pick": 26,
+      "overall_pick": 26,
+      "player": "Ben Sheppard",
+      "organization": "Belmont"
+    },
+    {
+      "round": 1,
+      "pick": 29,
+      "overall_pick": 29,
+      "player": "Julian Strawther",
+      "organization": "Gonzaga"
+    },
+    {
+      "round": 2,
+      "pick": 2,
+      "overall_pick": 32,
+      "player": "Jalen Pickett",
+      "organization": "Penn State"
+    },
+    {
+      "round": 2,
+      "pick": 25,
+      "overall_pick": 55,
+      "player": "Isaiah Wong",
+      "organization": "Miami (FL)"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Conference Finals exit",
+    "series": [
+      {
+        "opponent": "BOS",
+        "result": "L 0-4"
+      },
+      {
+        "opponent": "NYK",
+        "result": "W 4-3"
+      },
+      {
+        "opponent": "MIL",
+        "result": "W 4-2"
+      }
+    ]
+  }
+}

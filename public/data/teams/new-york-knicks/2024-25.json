@@ -1,0 +1,195 @@
+{
+  "team": "New York Knicks",
+  "slug": "new-york-knicks",
+  "season": "2024-25",
+  "record": {
+    "wins": 51,
+    "losses": 31
+  },
+  "conference_rank": 3,
+  "division_rank": 2,
+  "off_rating": 115.0,
+  "def_rating": 110.9,
+  "net_rating": 4.1,
+  "pace": 99.7,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Jalen Brunson",
+      "value": 26.0
+    },
+    "rebounds_leader": {
+      "name": "Karl-Anthony Towns",
+      "value": 12.8
+    },
+    "assists_leader": {
+      "name": "Jalen Brunson",
+      "value": 7.3
+    },
+    "steals_leader": {
+      "name": "Josh Hart",
+      "value": 1.5
+    },
+    "blocks_leader": {
+      "name": "Mitchell Robinson",
+      "value": 1.1
+    }
+  },
+  "roster": [
+    {
+      "name": "Josh Hart",
+      "number": "3",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "Mikal Bridges",
+      "number": "25",
+      "position": "G-F",
+      "age": 28
+    },
+    {
+      "name": "OG Anunoby",
+      "number": "8",
+      "position": "F-G",
+      "age": 27
+    },
+    {
+      "name": "Jalen Brunson",
+      "number": "11",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Karl-Anthony Towns",
+      "number": "32",
+      "position": "C-F",
+      "age": 29
+    },
+    {
+      "name": "Miles McBride",
+      "number": "2",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Precious Achiuwa",
+      "number": "5",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "P.J. Tucker",
+      "number": "",
+      "position": "F",
+      "age": 40
+    },
+    {
+      "name": "Mitchell Robinson",
+      "number": "23",
+      "position": "C-F",
+      "age": 27
+    },
+    {
+      "name": "Delon Wright",
+      "number": "0",
+      "position": "G",
+      "age": 33
+    },
+    {
+      "name": "Landry Shamet",
+      "number": "44",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Cameron Payne",
+      "number": "1",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "Ariel Hukporti",
+      "number": "55",
+      "position": "C",
+      "age": 23
+    },
+    {
+      "name": "Kevin McCullar Jr.",
+      "number": "9",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Tyler Kolek",
+      "number": "13",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Pac\u00f4me Dadiet",
+      "number": "4",
+      "position": "F",
+      "age": 19
+    },
+    {
+      "name": "MarJon Beauchamp",
+      "number": "0",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Anton Watson",
+      "number": "28",
+      "position": "F",
+      "age": 24
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 24,
+      "overall_pick": 24,
+      "player": "Kyshawn George",
+      "organization": "Miami (FL)"
+    },
+    {
+      "round": 1,
+      "pick": 25,
+      "overall_pick": 25,
+      "player": "Pac\u00f4me Dadiet",
+      "organization": "Ratiopharm Ulm (Germany)"
+    },
+    {
+      "round": 2,
+      "pick": 8,
+      "overall_pick": 38,
+      "player": "Ajay Mitchell",
+      "organization": "California-Santa Barbara"
+    },
+    {
+      "round": 2,
+      "pick": 21,
+      "overall_pick": 51,
+      "player": "Melvin Ajinca",
+      "organization": "Saint-Quentin BB (France)"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Conference Finals exit",
+    "series": [
+      {
+        "opponent": "IND",
+        "result": "L 2-4"
+      },
+      {
+        "opponent": "BOS",
+        "result": "W 4-2"
+      },
+      {
+        "opponent": "DET",
+        "result": "W 4-2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "team": "Cleveland Cavaliers",
+  "slug": "cleveland-cavaliers",
+  "season": "2025-26",
+  "record": {
+    "wins": 52,
+    "losses": 30
+  },
+  "conference_rank": 4,
+  "division_rank": 2,
+  "off_rating": 116.3,
+  "def_rating": 112.3,
+  "net_rating": 4.0,
+  "pace": 102.4,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Donovan Mitchell",
+      "value": 27.9
+    },
+    "rebounds_leader": {
+      "name": "Evan Mobley",
+      "value": 9.0
+    },
+    "assists_leader": {
+      "name": "James Harden",
+      "value": 7.7
+    },
+    "steals_leader": {
+      "name": "Donovan Mitchell",
+      "value": 1.5
+    },
+    "blocks_leader": {
+      "name": "Evan Mobley",
+      "value": 1.7
+    }
+  },
+  "roster": [
+    {
+      "name": "James Harden",
+      "number": "1",
+      "position": "G",
+      "age": 36
+    },
+    {
+      "name": "Donovan Mitchell",
+      "number": "45",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Evan Mobley",
+      "number": "4",
+      "position": "C",
+      "age": 25
+    },
+    {
+      "name": "Jarrett Allen",
+      "number": "31",
+      "position": "C",
+      "age": 28
+    },
+    {
+      "name": "Jaylon Tyson",
+      "number": "20",
+      "position": "G-F",
+      "age": 23
+    },
+    {
+      "name": "Sam Merrill",
+      "number": "5",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "Keon Ellis",
+      "number": "14",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Max Strus",
+      "number": "2",
+      "position": "G-F",
+      "age": 30
+    },
+    {
+      "name": "Dean Wade",
+      "number": "32",
+      "position": "F-C",
+      "age": 29
+    },
+    {
+      "name": "Dennis Schr\u00f6der",
+      "number": "8",
+      "position": "G",
+      "age": 32
+    },
+    {
+      "name": "Craig Porter Jr.",
+      "number": "9",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Nae'Qwan Tomlin",
+      "number": "35",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Larry Nance Jr.",
+      "number": "22",
+      "position": "F-C",
+      "age": 33
+    },
+    {
+      "name": "Thomas Bryant",
+      "number": "3",
+      "position": "C-F",
+      "age": 28
+    },
+    {
+      "name": "Tyrese Proctor",
+      "number": "24",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Olivier Sarr",
+      "number": "33",
+      "position": "C",
+      "age": 27
+    },
+    {
+      "name": "Tristan Enaruna",
+      "number": "21",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Riley Minix",
+      "number": "12",
+      "position": "F",
+      "age": 25
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 2,
+      "pick": 19,
+      "overall_pick": 49,
+      "player": "Tyrese Proctor",
+      "organization": "Duke"
+    },
+    {
+      "round": 2,
+      "pick": 28,
+      "overall_pick": 58,
+      "player": "Saliou Niang",
+      "organization": "Trento (Italy)"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Conference Finals exit",
+    "series": [
+      {
+        "opponent": "NYK",
+        "result": "L 0-4"
+      },
+      {
+        "opponent": "DET",
+        "result": "W 4-3"
+      },
+      {
+        "opponent": "TOR",
+        "result": "W 4-3"
+      }
+    ]
+  }
+}

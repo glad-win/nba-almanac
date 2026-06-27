@@ -1,0 +1,159 @@
+{
+  "team": "New Orleans Pelicans",
+  "slug": "new-orleans-pelicans",
+  "season": "2024-25",
+  "record": {
+    "wins": 21,
+    "losses": 61
+  },
+  "conference_rank": 14,
+  "division_rank": 5,
+  "off_rating": 107.6,
+  "def_rating": 116.9,
+  "net_rating": -9.2,
+  "pace": 101.7,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Zion Williamson",
+      "value": 24.6
+    },
+    "rebounds_leader": {
+      "name": "Yves Missi",
+      "value": 8.2
+    },
+    "assists_leader": {
+      "name": "Elfrid Payton",
+      "value": 8.1
+    },
+    "steals_leader": {
+      "name": "Dejounte Murray",
+      "value": 2.0
+    },
+    "blocks_leader": {
+      "name": "Yves Missi",
+      "value": 1.3
+    }
+  },
+  "roster": [
+    {
+      "name": "Trey Murphy III",
+      "number": "25",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "CJ McCollum",
+      "number": "3",
+      "position": "G",
+      "age": 33
+    },
+    {
+      "name": "Dejounte Murray",
+      "number": "5",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Herbert Jones",
+      "number": "2",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Zion Williamson",
+      "number": "1",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Yves Missi",
+      "number": "21",
+      "position": "C",
+      "age": 21
+    },
+    {
+      "name": "Kelly Olynyk",
+      "number": "13",
+      "position": "F-C",
+      "age": 34
+    },
+    {
+      "name": "Bruce Brown",
+      "number": "00",
+      "position": "G-F",
+      "age": 28
+    },
+    {
+      "name": "Jose Alvarado",
+      "number": "15",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Keion Brooks Jr.",
+      "number": "nan",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Brandon Boston",
+      "number": "11",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Jordan Hawkins",
+      "number": "24",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Elfrid Payton",
+      "number": "4",
+      "position": "G",
+      "age": 31
+    },
+    {
+      "name": "Karlo Matkovi\u0107",
+      "number": "17",
+      "position": "F-C",
+      "age": 24
+    },
+    {
+      "name": "Jeremiah Robinson-Earl",
+      "number": "50",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Lester Quinones",
+      "number": "22",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Antonio Reeves",
+      "number": "12",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Jamal Cain",
+      "number": "8",
+      "position": "F",
+      "age": 26
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 21,
+      "overall_pick": 21,
+      "player": "Yves Missi",
+      "organization": "Baylor"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

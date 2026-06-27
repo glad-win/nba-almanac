@@ -1,0 +1,153 @@
+{
+  "team": "Miami Heat",
+  "slug": "miami-heat",
+  "season": "2025-26",
+  "record": {
+    "wins": 43,
+    "losses": 39
+  },
+  "conference_rank": 10,
+  "division_rank": 4,
+  "off_rating": 113.9,
+  "def_rating": 111.7,
+  "net_rating": 2.2,
+  "pace": 106.0,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Norman Powell",
+      "value": 21.7
+    },
+    "rebounds_leader": {
+      "name": "Bam Adebayo",
+      "value": 10.0
+    },
+    "assists_leader": {
+      "name": "Davion Mitchell",
+      "value": 6.5
+    },
+    "steals_leader": {
+      "name": "Dru Smith",
+      "value": 1.4
+    },
+    "blocks_leader": {
+      "name": "Kel'el Ware",
+      "value": 1.1
+    }
+  },
+  "roster": [
+    {
+      "name": "Bam Adebayo",
+      "number": "13",
+      "position": "C-F",
+      "age": 28
+    },
+    {
+      "name": "Tyler Herro",
+      "number": "14",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Andrew Wiggins",
+      "number": "22",
+      "position": "F",
+      "age": 31
+    },
+    {
+      "name": "Norman Powell",
+      "number": "24",
+      "position": "G",
+      "age": 33
+    },
+    {
+      "name": "Davion Mitchell",
+      "number": "45",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Jaime Jaquez Jr.",
+      "number": "11",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Pelle Larsson",
+      "number": "9",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Kel'el Ware",
+      "number": "7",
+      "position": "C",
+      "age": 22
+    },
+    {
+      "name": "Kasparas Jaku\u010dionis",
+      "number": "25",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Nikola Jovi\u0107",
+      "number": "5",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Simone Fontecchio",
+      "number": "0",
+      "position": "F",
+      "age": 30
+    },
+    {
+      "name": "Dru Smith",
+      "number": "12",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Myron Gardner",
+      "number": "15",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Keshad Johnson",
+      "number": "16",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Jahmir Young",
+      "number": "17",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Vladislav Goldin",
+      "number": "50",
+      "position": "C",
+      "age": 25
+    },
+    {
+      "name": "Trevor Keels",
+      "number": "3",
+      "position": "G",
+      "age": 22
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 20,
+      "overall_pick": 20,
+      "player": "Kasparas Jaku\u010dionis",
+      "organization": "Illinois"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

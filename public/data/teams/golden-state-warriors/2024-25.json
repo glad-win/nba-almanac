@@ -1,0 +1,164 @@
+{
+  "team": "Golden State Warriors",
+  "slug": "golden-state-warriors",
+  "season": "2024-25",
+  "record": {
+    "wins": 48,
+    "losses": 34
+  },
+  "conference_rank": 7,
+  "division_rank": 3,
+  "off_rating": 112.0,
+  "def_rating": 108.7,
+  "net_rating": 3.3,
+  "pace": 101.4,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Stephen Curry",
+      "value": 24.5
+    },
+    "rebounds_leader": {
+      "name": "Draymond Green",
+      "value": 6.1
+    },
+    "assists_leader": {
+      "name": "Stephen Curry",
+      "value": 6.0
+    },
+    "steals_leader": {
+      "name": "Jimmy Butler III",
+      "value": 1.7
+    },
+    "blocks_leader": {
+      "name": "Draymond Green",
+      "value": 1.0
+    }
+  },
+  "roster": [
+    {
+      "name": "Jimmy Butler III",
+      "number": "10",
+      "position": "F",
+      "age": 35
+    },
+    {
+      "name": "Stephen Curry",
+      "number": "30",
+      "position": "G",
+      "age": 37
+    },
+    {
+      "name": "Draymond Green",
+      "number": "23",
+      "position": "F",
+      "age": 35
+    },
+    {
+      "name": "Brandin Podziemski",
+      "number": "2",
+      "position": "G",
+      "age": 22
+    },
+    {
+      "name": "Jonathan Kuminga",
+      "number": "00",
+      "position": "F",
+      "age": 22
+    },
+    {
+      "name": "Buddy Hield",
+      "number": "7",
+      "position": "G",
+      "age": 32
+    },
+    {
+      "name": "Moses Moody",
+      "number": "4",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Quinten Post",
+      "number": "21",
+      "position": "C",
+      "age": 25
+    },
+    {
+      "name": "Trayce Jackson-Davis",
+      "number": "32",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Gary Payton II",
+      "number": "0",
+      "position": "G",
+      "age": 32
+    },
+    {
+      "name": "Kevon Looney",
+      "number": "5",
+      "position": "F",
+      "age": 29
+    },
+    {
+      "name": "Gui Santos",
+      "number": "15",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Jackson Rowe",
+      "number": "44",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Pat Spencer",
+      "number": "61",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Kevin Knox II",
+      "number": "31",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Braxton Key",
+      "number": "12",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Taran Armstrong",
+      "number": "1",
+      "position": "G",
+      "age": 23
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 2,
+      "pick": 22,
+      "overall_pick": 52,
+      "player": "Quinten Post",
+      "organization": "Boston College"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "Semifinals exit",
+    "series": [
+      {
+        "opponent": "MIN",
+        "result": "L 1-4"
+      },
+      {
+        "opponent": "HOU",
+        "result": "W 4-3"
+      }
+    ]
+  }
+}

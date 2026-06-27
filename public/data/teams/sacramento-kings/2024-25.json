@@ -1,0 +1,160 @@
+{
+  "team": "Sacramento Kings",
+  "slug": "sacramento-kings",
+  "season": "2024-25",
+  "record": {
+    "wins": 40,
+    "losses": 42
+  },
+  "conference_rank": 9,
+  "division_rank": 4,
+  "off_rating": 113.8,
+  "def_rating": 113.3,
+  "net_rating": 0.5,
+  "pace": 100.7,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "De'Aaron Fox",
+      "value": 25.0
+    },
+    "rebounds_leader": {
+      "name": "Domantas Sabonis",
+      "value": 13.9
+    },
+    "assists_leader": {
+      "name": "De'Aaron Fox",
+      "value": 6.1
+    },
+    "steals_leader": {
+      "name": "De'Aaron Fox",
+      "value": 1.5
+    },
+    "blocks_leader": {
+      "name": "Keegan Murray",
+      "value": 0.9
+    }
+  },
+  "roster": [
+    {
+      "name": "Zach LaVine",
+      "number": "8",
+      "position": "G",
+      "age": 30
+    },
+    {
+      "name": "DeMar DeRozan",
+      "number": "10",
+      "position": "G-F",
+      "age": 35
+    },
+    {
+      "name": "Domantas Sabonis",
+      "number": "11",
+      "position": "F-C",
+      "age": 29
+    },
+    {
+      "name": "Keegan Murray",
+      "number": "13",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Malik Monk",
+      "number": "0",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Keon Ellis",
+      "number": "23",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Trey Lyles",
+      "number": "41",
+      "position": "F",
+      "age": 29
+    },
+    {
+      "name": "Jake LaRavia",
+      "number": "33",
+      "position": "F",
+      "age": 23
+    },
+    {
+      "name": "Jonas Valan\u010di\u016bnas",
+      "number": "17",
+      "position": "C",
+      "age": 33
+    },
+    {
+      "name": "Jae Crowder",
+      "number": "99",
+      "position": "F",
+      "age": 34
+    },
+    {
+      "name": "Devin Carter",
+      "number": "22",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Markelle Fultz",
+      "number": "20",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Doug McDermott",
+      "number": "7",
+      "position": "F",
+      "age": 33
+    },
+    {
+      "name": "Terence Davis",
+      "number": "3",
+      "position": "G",
+      "age": 28
+    },
+    {
+      "name": "Isaac Jones",
+      "number": "3",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Mason Jones",
+      "number": "15",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Isaiah Crawford",
+      "number": "24",
+      "position": "F",
+      "age": 23
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 13,
+      "overall_pick": 13,
+      "player": "Devin Carter",
+      "organization": "Providence"
+    },
+    {
+      "round": 2,
+      "pick": 15,
+      "overall_pick": 45,
+      "player": "Jamal Shead",
+      "organization": "Houston"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "team": "Utah Jazz",
+  "slug": "utah-jazz",
+  "season": "2024-25",
+  "record": {
+    "wins": 17,
+    "losses": 65
+  },
+  "conference_rank": 15,
+  "division_rank": 5,
+  "off_rating": 107.8,
+  "def_rating": 116.8,
+  "net_rating": -9.0,
+  "pace": 103.1,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "John Collins",
+      "value": 19.0
+    },
+    "rebounds_leader": {
+      "name": "Walker Kessler",
+      "value": 12.2
+    },
+    "assists_leader": {
+      "name": "Isaiah Collier",
+      "value": 6.3
+    },
+    "steals_leader": {
+      "name": "Taylor Hendricks",
+      "value": 1.7
+    },
+    "blocks_leader": {
+      "name": "Walker Kessler",
+      "value": 2.4
+    }
+  },
+  "roster": [
+    {
+      "name": "Keyonte George",
+      "number": "3",
+      "position": "G",
+      "age": 21
+    },
+    {
+      "name": "Lauri Markkanen",
+      "number": "23",
+      "position": "F-C",
+      "age": 28
+    },
+    {
+      "name": "John Collins",
+      "number": "20",
+      "position": "F-C",
+      "age": 27
+    },
+    {
+      "name": "Walker Kessler",
+      "number": "24",
+      "position": "C",
+      "age": 23
+    },
+    {
+      "name": "Collin Sexton",
+      "number": "2",
+      "position": "G",
+      "age": 26
+    },
+    {
+      "name": "Jordan Clarkson",
+      "number": "00",
+      "position": "G",
+      "age": 33
+    },
+    {
+      "name": "Isaiah Collier",
+      "number": "13",
+      "position": "G",
+      "age": 20
+    },
+    {
+      "name": "Taylor Hendricks",
+      "number": "0",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "KJ Martin",
+      "number": "99",
+      "position": "F",
+      "age": 24
+    },
+    {
+      "name": "Cody Williams",
+      "number": "5",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "Kyle Filipowski",
+      "number": "22",
+      "position": "C",
+      "age": 21
+    },
+    {
+      "name": "Brice Sensabaugh",
+      "number": "28",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Svi Mykhailiuk",
+      "number": "19",
+      "position": "G-F",
+      "age": 28
+    },
+    {
+      "name": "Johnny Juzang",
+      "number": "33",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Micah Potter",
+      "number": "25",
+      "position": "C",
+      "age": 27
+    },
+    {
+      "name": "Oscar Tshiebwe",
+      "number": "34",
+      "position": "F-C",
+      "age": 25
+    },
+    {
+      "name": "Elijah Harkless",
+      "number": "16",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Jaden Springer",
+      "number": "11",
+      "position": "G",
+      "age": 22
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 10,
+      "overall_pick": 10,
+      "player": "Cody Williams",
+      "organization": "Colorado"
+    },
+    {
+      "round": 1,
+      "pick": 29,
+      "overall_pick": 29,
+      "player": "Isaiah Collier",
+      "organization": "Southern California"
+    },
+    {
+      "round": 2,
+      "pick": 2,
+      "overall_pick": 32,
+      "player": "Kyle Filipowski",
+      "organization": "Duke"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}

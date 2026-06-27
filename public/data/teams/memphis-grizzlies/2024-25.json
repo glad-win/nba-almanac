@@ -1,0 +1,186 @@
+{
+  "team": "Memphis Grizzlies",
+  "slug": "memphis-grizzlies",
+  "season": "2024-25",
+  "record": {
+    "wins": 48,
+    "losses": 34
+  },
+  "conference_rank": 8,
+  "division_rank": 2,
+  "off_rating": 114.4,
+  "def_rating": 109.9,
+  "net_rating": 4.6,
+  "pace": 106.2,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Ja Morant",
+      "value": 23.2
+    },
+    "rebounds_leader": {
+      "name": "Zach Edey",
+      "value": 8.3
+    },
+    "assists_leader": {
+      "name": "Ja Morant",
+      "value": 7.3
+    },
+    "steals_leader": {
+      "name": "Scotty Pippen Jr.",
+      "value": 1.3
+    },
+    "blocks_leader": {
+      "name": "Jaren Jackson Jr.",
+      "value": 1.5
+    }
+  },
+  "roster": [
+    {
+      "name": "Ja Morant",
+      "number": "12",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Jaren Jackson Jr.",
+      "number": "13",
+      "position": "F-C",
+      "age": 25
+    },
+    {
+      "name": "Jaylen Wells",
+      "number": "0",
+      "position": "F",
+      "age": 21
+    },
+    {
+      "name": "Santi Aldama",
+      "number": "7",
+      "position": "F-C",
+      "age": 24
+    },
+    {
+      "name": "Luke Kennard",
+      "number": "10",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Zach Edey",
+      "number": "14",
+      "position": "C",
+      "age": 23
+    },
+    {
+      "name": "Scotty Pippen Jr.",
+      "number": "1",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Brandon Clarke",
+      "number": "15",
+      "position": "F",
+      "age": 28
+    },
+    {
+      "name": "Vince Williams Jr.",
+      "number": "5",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "GG Jackson",
+      "number": "45",
+      "position": "F",
+      "age": 20
+    },
+    {
+      "name": "John Konchar",
+      "number": "46",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Jay Huff",
+      "number": "30",
+      "position": "C",
+      "age": 27
+    },
+    {
+      "name": "Cam Spencer",
+      "number": "24",
+      "position": "G",
+      "age": 25
+    },
+    {
+      "name": "Lamar Stevens",
+      "number": "8",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Marvin Bagley III",
+      "number": "35",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Yuki Kawamura",
+      "number": "17",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Zyon Pullin",
+      "number": "nan",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Kentavious Caldwell-Pope",
+      "number": "3",
+      "position": "G",
+      "age": 32
+    },
+    {
+      "name": "Cole Anthony",
+      "number": "50",
+      "position": "G",
+      "age": 25
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 9,
+      "overall_pick": 9,
+      "player": "Zach Edey",
+      "organization": "Purdue"
+    },
+    {
+      "round": 2,
+      "pick": 9,
+      "overall_pick": 39,
+      "player": "Jaylen Wells",
+      "organization": "Washington State"
+    },
+    {
+      "round": 2,
+      "pick": 27,
+      "overall_pick": 57,
+      "player": "Ulrich Chomche",
+      "organization": "APR BBC (Rwanda)"
+    }
+  ],
+  "playoff_result": {
+    "reached": true,
+    "result": "First Round exit",
+    "series": [
+      {
+        "opponent": "OKC",
+        "result": "L 0-4"
+      }
+    ]
+  }
+}

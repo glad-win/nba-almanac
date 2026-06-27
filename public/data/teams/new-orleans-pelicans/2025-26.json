@@ -1,0 +1,166 @@
+{
+  "team": "New Orleans Pelicans",
+  "slug": "new-orleans-pelicans",
+  "season": "2025-26",
+  "record": {
+    "wins": 26,
+    "losses": 56
+  },
+  "conference_rank": 11,
+  "division_rank": 3,
+  "off_rating": 111.4,
+  "def_rating": 115.7,
+  "net_rating": -4.3,
+  "pace": 103.1,
+  "stat_leaders": {
+    "scoring_leader": {
+      "name": "Trey Murphy III",
+      "value": 21.5
+    },
+    "rebounds_leader": {
+      "name": "Josh Oduro",
+      "value": 7.7
+    },
+    "assists_leader": {
+      "name": "Dejounte Murray",
+      "value": 6.4
+    },
+    "steals_leader": {
+      "name": "Dejounte Murray",
+      "value": 1.6
+    },
+    "blocks_leader": {
+      "name": "Yves Missi",
+      "value": 1.5
+    }
+  },
+  "roster": [
+    {
+      "name": "Trey Murphy III",
+      "number": "25",
+      "position": "F",
+      "age": 26
+    },
+    {
+      "name": "Saddiq Bey",
+      "number": "41",
+      "position": "G-F",
+      "age": 27
+    },
+    {
+      "name": "Zion Williamson",
+      "number": "1",
+      "position": "F",
+      "age": 25
+    },
+    {
+      "name": "Herbert Jones",
+      "number": "2",
+      "position": "F",
+      "age": 27
+    },
+    {
+      "name": "Dejounte Murray",
+      "number": "5",
+      "position": "G",
+      "age": 29
+    },
+    {
+      "name": "Josh Oduro",
+      "number": "nan",
+      "position": "C",
+      "age": 25
+    },
+    {
+      "name": "Jeremiah Fears",
+      "number": "0",
+      "position": "G",
+      "age": 19
+    },
+    {
+      "name": "Derik Queen",
+      "number": "22",
+      "position": "C",
+      "age": 21
+    },
+    {
+      "name": "Jordan Poole",
+      "number": "3",
+      "position": "G",
+      "age": 27
+    },
+    {
+      "name": "Bryce McGowens",
+      "number": "11",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Yves Missi",
+      "number": "21",
+      "position": "C",
+      "age": 22
+    },
+    {
+      "name": "DeAndre Jordan",
+      "number": "9",
+      "position": "C",
+      "age": 37
+    },
+    {
+      "name": "Micah Peavy",
+      "number": "14",
+      "position": "G-F",
+      "age": 24
+    },
+    {
+      "name": "Karlo Matkovi\u0107",
+      "number": "17",
+      "position": "F-C",
+      "age": 25
+    },
+    {
+      "name": "Kevon Looney",
+      "number": "55",
+      "position": "F",
+      "age": 30
+    },
+    {
+      "name": "Jordan Hawkins",
+      "number": "24",
+      "position": "G",
+      "age": 24
+    },
+    {
+      "name": "Trey Alexander",
+      "number": "23",
+      "position": "G",
+      "age": 23
+    },
+    {
+      "name": "Hunter Dickinson",
+      "number": "4",
+      "position": "C",
+      "age": 25
+    }
+  ],
+  "draft_picks": [
+    {
+      "round": 1,
+      "pick": 7,
+      "overall_pick": 7,
+      "player": "Jeremiah Fears",
+      "organization": "Oklahoma"
+    },
+    {
+      "round": 1,
+      "pick": 23,
+      "overall_pick": 23,
+      "player": "Asa Newell",
+      "organization": "Georgia"
+    }
+  ],
+  "playoff_result": {
+    "reached": false
+  }
+}
