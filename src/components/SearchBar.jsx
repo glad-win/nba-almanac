@@ -2,6 +2,7 @@ import { useState, useEffect, useRef, useCallback } from "react";
 import { useNavigate } from "react-router-dom";
 import { IconSearch } from "@tabler/icons-react";
 import { fetchTeams, fetchSeasons } from "../lib/dataCache";
+import { SECONDARY_COLORS } from "../lib/teamColors";
 
 function HighlightedText({ text, query }) {
   if (!query || !text) return <span>{text}</span>;
@@ -110,6 +111,7 @@ export default function SearchBar() {
             sublabel: season,
             to: `/teams/${t.slug}/${season}`,
             color: t.primary_color,
+            slug: t.slug,
           }));
       } else {
         yearOnlyHint = true;
@@ -124,6 +126,7 @@ export default function SearchBar() {
           sublabel: `${confLabel(t.conference)} · ${t.division}`,
           to: `/teams/${t.slug}`,
           color: t.primary_color,
+          slug: t.slug,
         }));
     }
   }
@@ -209,8 +212,11 @@ export default function SearchBar() {
                     activeIndex === i ? "bg-(--bg-ha)" : "hover:bg-(--bg-hb)"
                   }`}>
                   <span
-                    className="w-2 h-2 rounded-full shrink-0"
-                    style={{ backgroundColor: item.color }}
+                    className="w-2.5 h-2.5 rounded-full shrink-0"
+                    style={{
+                      backgroundColor: item.color,
+                      boxShadow: `0 0 0 2px ${SECONDARY_COLORS[item.slug] ?? "#888"}`,
+                    }}
                   />
                   <span className="flex-1 min-w-0">
                     <span className="text-sm text-(--tx-3) truncate block">
